@@ -1,0 +1,35 @@
+name: release
+# Publishes a versioned data release when a maintainer pushes a tag vX.Y.Z.
+# Nothing is published unless the tests and the validator pass on the tagged commit.
+on:
+  push: { tags: ["v*.*.*"] }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test test/*.test.mjs
+      - run: node scripts/validate.mjs data
+      - name: Release notes must exist for this version
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          test -f "releases/$V/NOTES.md" || { echo "missing releases/$V/NOTES.md"; exit 1; }
+      - name: Pack data
+        run: |
+          set -euo pipefail
+          V="${GITHUB_REF_NAME#v}"; mkdir -p dist
+          zip -qr "dist/williams-compass-open-data-$GITHUB_REF_NAME.zip" data schema DATA_LICENSE.md ATTRIBUTION.md PROVENANCE.md PRIVACY.md "releases/$V" README.md
+          find data -type f \( -name '*.geojson' -o -name '*.csv' -o -name '*.json' \) -path '*/places/*' -exec cp {} dist/ \;
+          for st in data/*/; do s=$(basename "$st"); for ext in geojson csv json; do [ -f "$st$s.$ext" ] && cp "$st$s.$ext" "dist/$s-resources.$ext"; done; done
+          cp data/places-manifest.json dist/ 2>/dev/null || true
+          cp schema/*.schema.json dist/
+          (cd dist && sha256sum * > SHA256SUMS.txt)
+          ls -l dist
+      - name: Publish GitHub release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" dist/* --title "Williams Compass Open Data $GITHUB_REF_NAME" --notes-file "releases/$V/NOTES.md" --verify-tag

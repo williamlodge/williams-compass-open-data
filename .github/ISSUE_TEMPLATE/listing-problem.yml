@@ -3,6 +3,10 @@ description: A listing is closed, moved, or has wrong hours or contact details.
 labels: [listing-problem]
 body:
   - type: input
+    id: state
+    attributes: { label: State (two-letter code, for example CO) }
+    validations: { required: true }
+  - type: input
     id: resource
     attributes: { label: Resource id or name }
     validations: { required: true }

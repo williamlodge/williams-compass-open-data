@@ -1,0 +1,30 @@
+name: Provider feed
+description: Offer a machine-readable feed (HSDS, CSV, JSON or an API) of your organization's services.
+labels: [provider-feed]
+body:
+  - type: input
+    id: org
+    attributes: { label: Organization }
+    validations: { required: true }
+  - type: input
+    id: state
+    attributes: { label: State(s) served (two-letter codes) }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Feed URL or documentation }
+    validations: { required: true }
+  - type: input
+    id: licence
+    attributes: { label: Licence or terms for reuse (link) }
+    validations: { required: true }
+  - type: input
+    id: contact
+    attributes: { label: Public contact page for your organization, description: We confirm using your organization's published contact details. Please do not post personal phone numbers. }
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Confirmations
+      options:
+        - label: The feed contains no client information and no confidential addresses.
+          required: true

@@ -3,6 +3,10 @@ description: You run or work for a service and a listing is wrong or missing.
 labels: [provider-correction]
 body:
   - type: input
+    id: state
+    attributes: { label: State (two-letter code, for example CO) }
+    validations: { required: true }
+  - type: input
     id: resource
     attributes: { label: Resource id or name, description: "e.g. wc-co-100543, or the service's name" }
     validations: { required: true }

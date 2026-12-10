@@ -15,7 +15,7 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { SCHEMA, check, safety, toRow, csvLine, CSV_COLUMNS } from "./lib.mjs";
+import { SCHEMA, SCHEMA_VERSION, check, safety, toRow, csvLine, CSV_COLUMNS, toFeature } from "./lib.mjs";
 import { CO_COUNTY_FIPS, slug } from "./geo.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -31,6 +31,15 @@ if (RELEASE) {
 import { RESTRICTED_SOURCES as RESTRICTED } from "./lib.mjs";
 const e164 = p => { const d = String(p || "").replace(/\D/g, "").replace(/^1(?=\d{10}$)/, ""); return d.length === 10 ? "+1" + d : null; };
 const url = u => /^https?:\/\/\S+$/.test(u || "") ? u : null;
+const day = d => d ? new Date(d).toISOString().slice(0, 10) : null;
+// Human and automated checks, kept apart (same meanings as the API's verificationState). Automated re-reads never count as a person check.
+function verificationOf(r) {
+  const person = day(r.last_person_check_at), provider = r.verification_state === "provider_confirmed" ? (person || day(r.last_checked_at)) : null;
+  const auto = r.last_method === "automated_recheck" && r.last_checked_at ? new Date(r.last_checked_at).toISOString() : null;
+  const result = !auto ? null : r.last_result === "confirmed" ? "confirmed" : r.last_result === "changed" ? "changed" : "unreachable";
+  const status = provider ? "provider_confirmed" : person ? "person_checked" : auto ? "automated_check" : "source_only";
+  return { status, person_checked_on: person, provider_confirmed_on: provider, automated_checked_at: auto, automated_result: result };
+}
 const zip = z => /^\d{5}/.test(z || "") ? String(z).slice(0, 5) : null;
 
 const { default: pg } = await import("pg");
@@ -42,7 +51,7 @@ const { rows } = await pool.query(`
          o.id AS org_id, o.name AS org_name, o.website AS org_website,
          (SELECT array_agg(category_slug ORDER BY position) FROM service_categories WHERE service_id = s.id) AS categories,
          l.address_line1, l.city, l.zip, l.county, l.state, l.lat, l.lng, l.geocode_source, coalesce(l.confidential_location, false) AS confidential,
-         p.primary_url, p.source_type, p.fetched_at, vs.last_person_check_at
+         p.primary_url, p.source_type, p.fetched_at, vs.last_person_check_at, vs.last_checked_at, vs.last_method, vs.last_result, vs.verification_state
     FROM services s
     JOIN organizations o ON o.id = s.organization_id
     LEFT JOIN service_locations l ON l.service_id = s.id
@@ -62,7 +71,7 @@ for (const r of rows) {
   // Only real counties: "Statewide" and other area words belong in coverage, not location.county.
   const county = rawCounty && (st !== "CO" || CO_COUNTY_FIPS[rawCounty]) ? rawCounty : null;
   const rec = {
-    id: `wc-${st.toLowerCase()}-${r.id}`, schema_version: "1.0.0", name: r.name,
+    id: `wc-${st.toLowerCase()}-${r.id}`, schema_version: SCHEMA_VERSION, name: r.name,
     organization: { id: `wc-org-${r.org_id}`, name: r.org_name, website: url(r.org_website) },
     categories: r.categories, service_types: r.service_types || [], phone: e164(r.phone), phone_display: r.phone_display || null, url: url(r.url),
     location: r.confidential ? null : (r.address_line1 || r.city || r.lat != null) ? {
@@ -74,7 +83,8 @@ for (const r of rows) {
     delivery_methods: (r.delivery_methods || []).filter(d => ["in_person", "online", "phone", "mobile", "home_delivery", "remote_consultation"].includes(d)),
     schedule_text: r.schedule_text || null, eligibility: r.eligibility || null, cost: r.cost || null,
     languages: Array.isArray(r.languages) ? r.languages.map(String) : [], status: "active",
-    last_checked: r.last_person_check_at ? new Date(r.last_person_check_at).toISOString().slice(0, 10) : null,
+    last_checked: day(r.last_person_check_at),
+    verification: verificationOf(r),
     source: { url: url(r.primary_url), type: r.source_type === "gov_site" ? "government_website" : "provider_website", licence: null,
       attribution: null, fetched_at: r.fetched_at ? new Date(r.fetched_at).toISOString() : null },
     updated_at: new Date(r.updated_at).toISOString() };
@@ -91,6 +101,7 @@ const both = (rel, list) => { put(rel + ".jsonl", list.map(r => JSON.stringify(r
 const byState = Object.groupBy(recs, r => r.state);
 for (const [st, list] of Object.entries(byState)) {
   both(`data/${st}/${st}`, list); put(`data/${st}/${st}.json`, JSON.stringify(list, null, 1));
+  put(`data/${st}/${st}.geojson`, JSON.stringify({ type: "FeatureCollection", name: `williams-compass-resources-${st}`, features: list.map(toFeature) }));
   for (const [c, l] of Object.entries(Object.groupBy(list.filter(r => r.location?.county), r => r.location.county))) both(`data/${st}/county/${slug(c)}`, l);
   for (const [m, l] of Object.entries(Object.groupBy(list.filter(r => r.location?.city), r => r.location.city))) both(`data/${st}/municipality/${slug(m)}`, l);
   both(`data/${st}/area-wide`, list.filter(r => !r.location));
@@ -110,8 +121,9 @@ if (PREV && existsSync(PREV)) {
 }
 const version = RELEASE || "candidate";
 put(`releases/${version}/changelog.jsonl`, changes.map(c => JSON.stringify({ version, ...c })).join("\n") + (changes.length ? "\n" : ""));
-const manifest = { dataset: "Williams Compass Open Resource Network", version, schema_version: "1.0.0", generated_at: new Date().toISOString(),
+const manifest = { dataset: "Williams Compass Open Data: community resource listings", version, schema_version: SCHEMA_VERSION, generated_at: new Date().toISOString(),
   approved_by: APPROVER || null, is_release: !!RELEASE, records: recs.length, excluded: dropped, previous: PREV || null,
-  changes: changes.reduce((a, c) => (a[c.change] = (a[c.change] || 0) + 1, a), {}), files };
+  changes: changes.reduce((a, c) => (a[c.change] = (a[c.change] || 0) + 1, a), {}),
+  verification: recs.reduce((a, r) => (a[r.verification.status] = (a[r.verification.status] || 0) + 1, a), {}), files };
 put(`releases/${version}/manifest.json`, JSON.stringify(manifest, null, 1));
 console.log(JSON.stringify({ version, out: OUT, records: recs.length, excluded: dropped, files: files.length, changes: manifest.changes }));

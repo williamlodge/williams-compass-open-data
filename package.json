@@ -1,8 +1,23 @@
 {
-  "name": "wc-open-resource-network",
+  "name": "williams-compass-open-data",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=21" },
-  "scripts": { "validate": "node scripts/validate.mjs", "test": "node --test test/*.test.mjs" },
-  "optionalDependencies": { "pg": "^8.23.1" }
+  "engines": {
+    "node": ">=21"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test test/*.test.mjs",
+    "export:places": "node scripts/export-places.mjs --out ."
+  },
+  "optionalDependencies": {
+    "pg": "^8.23.1"
+  },
+  "version": "1.1.0",
+  "description": "Open community resource data, schemas and validators from Williams Compass",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/williamlodge/williams-compass-open-data.git"
+  }
 }
