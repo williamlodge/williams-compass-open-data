@@ -2,6 +2,10 @@
 
 When you use data from this repository, please credit **Williams Compass Open Data** and link to <https://github.com/williamlodge/williams-compass-open-data>, and keep each record's own attribution where its licence requires it.
 
+Example for the resource listings (CC BY 4.0):
+
+> Resource listings: Williams Compass Open Data (CC BY 4.0), github.com/williamlodge/williams-compass-open-data
+
 Example for an app or map using the places files:
 
 > Community places: Williams Compass Open Data. Source: City and County of Denver Open Data (CC BY 3.0); City of Boulder Open Data (CC0 1.0).

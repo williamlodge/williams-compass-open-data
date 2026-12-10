@@ -33,5 +33,5 @@ Slugs are lower case ASCII with hyphens (`El Paso` becomes `el-paso`).
 ## Coverage today
 | State | Listings | Places | Notes |
 |---|---|---|---|
-| Colorado | 972 (61 of 64 counties; release pending licence decision) | 382 (Boulder and Denver) | Live in the Williams Compass app |
+| Colorado | 972 (61 of 64 counties; released in 1.2.0) | 382 (Boulder and Denver) | Live in the Williams Compass app |
 | Other states | 0 | 0 | Contributions welcome; nothing outside Colorado is live yet |

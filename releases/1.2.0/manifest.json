@@ -1,0 +1,2335 @@
+{
+ "dataset": "Williams Compass Open Data: community resource listings",
+ "version": "1.2.0",
+ "schema_version": "1.1.0",
+ "generated_at": "2026-12-10T13:59:44.548Z",
+ "approved_by": "William Lodge",
+ "is_release": true,
+ "records": 972,
+ "excluded": {
+  "location_withheld(kept, no address)": 22
+ },
+ "previous": null,
+ "changes": {},
+ "verification": {
+  "source_only": 961,
+  "automated_check": 11
+ },
+ "files": [
+  {
+   "path": "data/CO/CO.jsonl",
+   "sha256": "1197429e571baa0f58d460aaf0451f030b7406a112b09a9e7c7b03c21e18f9b7",
+   "bytes": 1136084
+  },
+  {
+   "path": "data/CO/CO.csv",
+   "sha256": "e0969c057eb03de449a6ff7e8b2fd17c020400fc1e26cc72e7663b7862161542",
+   "bytes": 506724
+  },
+  {
+   "path": "data/CO/CO.json",
+   "sha256": "a1d061ad078cb305aac8bfe2e4a84906f77323f461215f62d29581a80948b9e9",
+   "bytes": 1353196
+  },
+  {
+   "path": "data/CO/CO.geojson",
+   "sha256": "c45e9da7e601758affc4c09b3605ee192e2f4c2271cd53c8e099290829ceb220",
+   "bytes": 1235701
+  },
+  {
+   "path": "data/CO/county/denver.jsonl",
+   "sha256": "b642350e9b74c54dc12fcace0ccc4b944b0c2eb79a62805f7d5ac50ff338ccc9",
+   "bytes": 195692
+  },
+  {
+   "path": "data/CO/county/denver.csv",
+   "sha256": "8348b21a200c3565852ab285bd0adf52c0a973658b9dc333838983ad57d952aa",
+   "bytes": 88471
+  },
+  {
+   "path": "data/CO/county/adams.jsonl",
+   "sha256": "9a3abf4e74774bb1a6f606e0d4b781bf9b1140b91fedb79101f7aabc862c46d5",
+   "bytes": 77089
+  },
+  {
+   "path": "data/CO/county/adams.csv",
+   "sha256": "31ee6b63e28684690e5d4387a6dcb9a0b69b4fee7124a30d22b19de2a3e226dc",
+   "bytes": 35855
+  },
+  {
+   "path": "data/CO/county/boulder.jsonl",
+   "sha256": "b0d5ac04874376804bbcf07f8693698f3af770825b1cf70ba840eccae6086838",
+   "bytes": 150883
+  },
+  {
+   "path": "data/CO/county/boulder.csv",
+   "sha256": "e7f8a1dde755be2ded6c7cd18b4fdb432200fe1c10eb43db6229785411165857",
+   "bytes": 66486
+  },
+  {
+   "path": "data/CO/county/el-paso.jsonl",
+   "sha256": "a3ba1585ca0d95c472d68572d1a94be7c49b1d7ea20d4aaf7af122890d3df42b",
+   "bytes": 64837
+  },
+  {
+   "path": "data/CO/county/el-paso.csv",
+   "sha256": "e3eade3ffd246117dfa9e785e3499171ac9c64af0d214214a70f2a71cf52ef71",
+   "bytes": 28317
+  },
+  {
+   "path": "data/CO/county/teller.jsonl",
+   "sha256": "e3d4b8b7c64047de52d797c8c0c4197f33868d921f5105748aaa249582febcd3",
+   "bytes": 7864
+  },
+  {
+   "path": "data/CO/county/teller.csv",
+   "sha256": "b45777271e078d20d08aaa2266176f1c5e492aa568d68c993061dc9c530eb08a",
+   "bytes": 3786
+  },
+  {
+   "path": "data/CO/county/mesa.jsonl",
+   "sha256": "117612ce7768075a59047816c784cc4f5fe3d23e6df1fae839b9c91db6adccc2",
+   "bytes": 16755
+  },
+  {
+   "path": "data/CO/county/mesa.csv",
+   "sha256": "4e5bc8b819c57546fedd7ccbd1f4b9ec6453d78219f0264c91afa9b2cac0083e",
+   "bytes": 8110
+  },
+  {
+   "path": "data/CO/county/arapahoe.jsonl",
+   "sha256": "c0b13b88766e3bb181a695a98da4aa7057c8fb698803b9580250d6649644bd3c",
+   "bytes": 62316
+  },
+  {
+   "path": "data/CO/county/arapahoe.csv",
+   "sha256": "4eb2de3ec4534d516a17905d9d3f8cfb8b0009e84e8b1f7b6f3007f34ec7412a",
+   "bytes": 27024
+  },
+  {
+   "path": "data/CO/county/douglas.jsonl",
+   "sha256": "3b8fe6c4026d6fa239f255afe41b6a513d8f547462f457741e084020220f1031",
+   "bytes": 66498
+  },
+  {
+   "path": "data/CO/county/douglas.csv",
+   "sha256": "73c201bc5ed6a2f227cb93dd71cfb9784ac8fdb75643a5ce82fcb55d4ff3099c",
+   "bytes": 31159
+  },
+  {
+   "path": "data/CO/county/weld.jsonl",
+   "sha256": "40efd6825a43d88311e2b32dff2d377e6e7e6ae2eb62640484983794a91c7d32",
+   "bytes": 42028
+  },
+  {
+   "path": "data/CO/county/weld.csv",
+   "sha256": "d1408ec0285430989cfaf522003e34e6f77e1f2b9c4647da4a6c770215b8fdb9",
+   "bytes": 19149
+  },
+  {
+   "path": "data/CO/county/eagle.jsonl",
+   "sha256": "642ec918d7190debcfac4535d7130b01d4363576de0ebe601fcf3ecfa4db521e",
+   "bytes": 10567
+  },
+  {
+   "path": "data/CO/county/eagle.csv",
+   "sha256": "af396dde45c69e86d5ee69f9ca6d1c9432cb048601895ac72f3ea7553d000f37",
+   "bytes": 4523
+  },
+  {
+   "path": "data/CO/county/jefferson.jsonl",
+   "sha256": "c503e8b73d994a80147bf70bf7b724cb6bb695c2f2a3188145b5414e8ea477b7",
+   "bytes": 78755
+  },
+  {
+   "path": "data/CO/county/jefferson.csv",
+   "sha256": "b1af9b85508301657ff48b2f075e8602f9f4ad52f7283f8f1e625519cda99a12",
+   "bytes": 36342
+  },
+  {
+   "path": "data/CO/county/pueblo.jsonl",
+   "sha256": "a2876eff087a2ace862213a339b0613c5ede5ef0acd8bd3181e785d18549b6bf",
+   "bytes": 21675
+  },
+  {
+   "path": "data/CO/county/pueblo.csv",
+   "sha256": "15d4d29c463060f4d04a051f2ed36543d732cb5d15b6eb3625256d1c8a592070",
+   "bytes": 9803
+  },
+  {
+   "path": "data/CO/county/archuleta.jsonl",
+   "sha256": "7e2370d8a08efd83852619d831d9fc4251e86b523688243899f96e26bc766f64",
+   "bytes": 2667
+  },
+  {
+   "path": "data/CO/county/archuleta.csv",
+   "sha256": "a3da6b67544934dfb92dec0f58d6cf83d51157d30a65bf62c280ce1b8534b6ff",
+   "bytes": 1832
+  },
+  {
+   "path": "data/CO/county/baca.jsonl",
+   "sha256": "075d387653b48a5fc1b98ec6a124cbe5969f2045664d354ed0fed8138cc8351c",
+   "bytes": 3524
+  },
+  {
+   "path": "data/CO/county/baca.csv",
+   "sha256": "cd6960bac2144f8b4737c31ce03cd51aeccf8ba0c3f8a23d870cfb69022dbc41",
+   "bytes": 2042
+  },
+  {
+   "path": "data/CO/county/larimer.jsonl",
+   "sha256": "cb1681acda3fe7ea1322f895700afea2c6e192f0de88e1181ca0dea379443626",
+   "bytes": 26687
+  },
+  {
+   "path": "data/CO/county/larimer.csv",
+   "sha256": "f0ae1c3149d77305b01cfe970762b7c7ca9782da54ce610151ee795befa8f154",
+   "bytes": 12183
+  },
+  {
+   "path": "data/CO/county/san-miguel.jsonl",
+   "sha256": "ada2c59d67cae839ccf40535805090cdb1ea23a1c7dd473a2f86a3c8db77a8cf",
+   "bytes": 4853
+  },
+  {
+   "path": "data/CO/county/san-miguel.csv",
+   "sha256": "1633e8f6d83c0d745b0065aef362a0fe181186fc376383f6b0476af2209db24a",
+   "bytes": 2704
+  },
+  {
+   "path": "data/CO/county/pitkin.jsonl",
+   "sha256": "1ec5689634b3718d6c37edab4efedd73a8d0411ba3539027baaebe670a53b743",
+   "bytes": 8956
+  },
+  {
+   "path": "data/CO/county/pitkin.csv",
+   "sha256": "948ab82e2676f837c04599b106139dd69a5b75895e6b8d1b2a773966bb333ec5",
+   "bytes": 4219
+  },
+  {
+   "path": "data/CO/county/grand.jsonl",
+   "sha256": "8af3cdd7787d2343314824c3136bb97dd5fdc1d38b809dc471f45390bdd1d789",
+   "bytes": 7905
+  },
+  {
+   "path": "data/CO/county/grand.csv",
+   "sha256": "6d6842cfd33207a1001ec830d1f83ad4b1ef65bab7bcaeb5ec0fc2a09bda6c3b",
+   "bytes": 3831
+  },
+  {
+   "path": "data/CO/county/clear-creek.jsonl",
+   "sha256": "34508f6b34a205212512618750be1e4368895a0eb81ab88a44c7aac9d1843f9f",
+   "bytes": 5934
+  },
+  {
+   "path": "data/CO/county/clear-creek.csv",
+   "sha256": "a2cf4ea9d1f2060d5009dd12bd6bf440e340914e75435b8bf7cac98011f427e9",
+   "bytes": 3150
+  },
+  {
+   "path": "data/CO/county/broomfield.jsonl",
+   "sha256": "7ea0e8c60e3c764fdd8fe9292424bd6e22d26345887c3aeffde43d0403cf3263",
+   "bytes": 44270
+  },
+  {
+   "path": "data/CO/county/broomfield.csv",
+   "sha256": "613f224c50fed48ed630acae2efbec3d3c50585bf0645491e58aa663efdbfc7c",
+   "bytes": 20573
+  },
+  {
+   "path": "data/CO/county/routt.jsonl",
+   "sha256": "885d07c7a6e39c92d75188747d73ccda06e7c36ff341b1a1e4072dfe5edeb695",
+   "bytes": 6034
+  },
+  {
+   "path": "data/CO/county/routt.csv",
+   "sha256": "f0727fa451faa5f52f90e7e1c0073a87399e5ee2aeb6efcc17bce7d4d1e28bbd",
+   "bytes": 3254
+  },
+  {
+   "path": "data/CO/county/gunnison.jsonl",
+   "sha256": "83f0e1f554a71f9750e7b6c49ad1e477510c18f2b896bf28b1fc4cd5991108b5",
+   "bytes": 5657
+  },
+  {
+   "path": "data/CO/county/gunnison.csv",
+   "sha256": "a80898c0a126389deb2f9d0df3dd6786b682733213eec8e99835ee6bfeb0eeae",
+   "bytes": 2875
+  },
+  {
+   "path": "data/CO/county/elbert.jsonl",
+   "sha256": "d785fd5e91e1b8d52bc482c72943624c07deb85a7757b2858b81536ece285052",
+   "bytes": 4617
+  },
+  {
+   "path": "data/CO/county/elbert.csv",
+   "sha256": "79145d8e513bed51265c45a2fdef15be185e94ced3bb54251e98719f5006a8c9",
+   "bytes": 2484
+  },
+  {
+   "path": "data/CO/county/garfield.jsonl",
+   "sha256": "c94d11c66ef4b70d2de7b8c848fe8ea5f7935117a8d15e2994ca8c2d8a69fee5",
+   "bytes": 3461
+  },
+  {
+   "path": "data/CO/county/garfield.csv",
+   "sha256": "0d12d5585ae68f32d9b2c107d554a476fb8be237f86325c0a4e82652b6486867",
+   "bytes": 1975
+  },
+  {
+   "path": "data/CO/county/huerfano.jsonl",
+   "sha256": "a05281ecc09ff52201fcaf5d3dbf5acdf7b9217d78e62d322d4c2e11c8e077f2",
+   "bytes": 4487
+  },
+  {
+   "path": "data/CO/county/huerfano.csv",
+   "sha256": "050ff530448db3cc6f63ec39c73a086be9b36ba434e35836a74c3ca6b105f51b",
+   "bytes": 2362
+  },
+  {
+   "path": "data/CO/county/lake.jsonl",
+   "sha256": "3dece75f5ca451a187151c39dba7b494b8286506b15baa1905dcb30ad212d7e8",
+   "bytes": 12229
+  },
+  {
+   "path": "data/CO/county/lake.csv",
+   "sha256": "a729914976aaa55012f15febbd508930692f2d7fd9dcb199c47d20946f5e6847",
+   "bytes": 6220
+  },
+  {
+   "path": "data/CO/county/logan.jsonl",
+   "sha256": "74e4231a5f4dc0726bcbf97aa2f4146cd86e78d604d75461870d6bd0dce52923",
+   "bytes": 2372
+  },
+  {
+   "path": "data/CO/county/logan.csv",
+   "sha256": "61cd2d426c3ad573138a8bdd68130eb5f750be976e73123abb2e234c2bb62607",
+   "bytes": 1541
+  },
+  {
+   "path": "data/CO/county/hinsdale.jsonl",
+   "sha256": "71686f79dd88cb308f414c91f06d27fe3262b29986561b47a5ddd6c83646a929",
+   "bytes": 2427
+  },
+  {
+   "path": "data/CO/county/hinsdale.csv",
+   "sha256": "c000ffa724355760d3e0c727eef75de45d1062daa855c9dd6db1260e25fe096f",
+   "bytes": 1586
+  },
+  {
+   "path": "data/CO/county/chaffee.jsonl",
+   "sha256": "ff12fdda24df19bf3614dc5e49679ab7044ca5ff17c64621fd967ac45ca23b08",
+   "bytes": 3446
+  },
+  {
+   "path": "data/CO/county/chaffee.csv",
+   "sha256": "2ec02d4b454d9f3d72402d0cff56173ed5ad88271813fa490013aded829fd792",
+   "bytes": 1962
+  },
+  {
+   "path": "data/CO/county/gilpin.jsonl",
+   "sha256": "eb75692a936617fd56978bbd0ac75470482107650c21906ed0e670d8221f7f1d",
+   "bytes": 2244
+  },
+  {
+   "path": "data/CO/county/gilpin.csv",
+   "sha256": "45640009cba5cb01d4ff08d7fc30480d8fe115ebf32f6d74ce5ef05b2a557e3f",
+   "bytes": 1411
+  },
+  {
+   "path": "data/CO/county/montezuma.jsonl",
+   "sha256": "39237716cdecd009495ecfd89962274b67d83df6c43e635381239b06ef0727f3",
+   "bytes": 4751
+  },
+  {
+   "path": "data/CO/county/montezuma.csv",
+   "sha256": "131b9a9db145f247a0a2cc0d3e5c86f991fae6377c1733d10baae7ffbf7182ce",
+   "bytes": 2614
+  },
+  {
+   "path": "data/CO/county/prowers.jsonl",
+   "sha256": "9a38989f13e46447745762085d510a6ba1a0f6a3e9c03afb917d450c884f2a1b",
+   "bytes": 9489
+  },
+  {
+   "path": "data/CO/county/prowers.csv",
+   "sha256": "23c9a60cf22f35ddd98d8f9b851c181b8f6fa285f5e5ad1133ba6626f2218910",
+   "bytes": 4774
+  },
+  {
+   "path": "data/CO/county/yuma.jsonl",
+   "sha256": "8338c2e50eb3afe9956fcd70a8e2a6ffa5fdcafacfeb11f0a3600420d77f0f9e",
+   "bytes": 3629
+  },
+  {
+   "path": "data/CO/county/yuma.csv",
+   "sha256": "6245b7423a3f4f4552e76ad5676fd10363e48ac12af63d95a73b618e7463ad4d",
+   "bytes": 2147
+  },
+  {
+   "path": "data/CO/county/montrose.jsonl",
+   "sha256": "05f55195bd02f5103b389bf32d3f5446b44c25587510c949e83754fd3cff6e04",
+   "bytes": 8266
+  },
+  {
+   "path": "data/CO/county/montrose.csv",
+   "sha256": "1f50c009ef862ca75e350542a706c1d5cc2c8c9f74c3236ea7c80c7f97f0d81e",
+   "bytes": 4196
+  },
+  {
+   "path": "data/CO/county/la-plata.jsonl",
+   "sha256": "4b9cb335273c840ea6b405ad7abac85b3c1a4e8c203886e20837af956209e86e",
+   "bytes": 3819
+  },
+  {
+   "path": "data/CO/county/la-plata.csv",
+   "sha256": "df592e20f3a2596e55bcd70f07461ce472e4a99a67c70605ec74d9e0ddb28caa",
+   "bytes": 2341
+  },
+  {
+   "path": "data/CO/county/park.jsonl",
+   "sha256": "0cbc9d6e2bcbbf68ad1c55d9b9ba1a202101a035bac828474ca204ca1471bea5",
+   "bytes": 10848
+  },
+  {
+   "path": "data/CO/county/park.csv",
+   "sha256": "4034e283775a269b5dcbdb57c0b9a2ccbaebccc52aca8baa1324a1362b092f2b",
+   "bytes": 5470
+  },
+  {
+   "path": "data/CO/county/custer.jsonl",
+   "sha256": "c08603f9991a1af157ef428dc498a57a9600daf63412d57938502c3419a270ea",
+   "bytes": 2443
+  },
+  {
+   "path": "data/CO/county/custer.csv",
+   "sha256": "eabb4eb3f61d96d3198161ef48105dc5f79abaf124f104ff36deca5cb52e6e0e",
+   "bytes": 1604
+  },
+  {
+   "path": "data/CO/county/delta.jsonl",
+   "sha256": "392a07aebb0a9b46632508207a9dd0d7597e00340354ab148e04152d4530ed83",
+   "bytes": 5725
+  },
+  {
+   "path": "data/CO/county/delta.csv",
+   "sha256": "df9a81947e4d7f711c76aa7cc7a4a0021c14d962c06a2b48e48be89ab7f7c6b0",
+   "bytes": 2953
+  },
+  {
+   "path": "data/CO/county/alamosa.jsonl",
+   "sha256": "35edab7ddab074c314f26c63e2d3cfacff3394a750653f443b5b9426e1a044d9",
+   "bytes": 6842
+  },
+  {
+   "path": "data/CO/county/alamosa.csv",
+   "sha256": "d283928c3ff6fff6b928df2fa6c66b4e1f4e0c97e2ee1610e413e600aebd8c46",
+   "bytes": 3429
+  },
+  {
+   "path": "data/CO/county/conejos.jsonl",
+   "sha256": "28562686f9d8f1ff2f91da6ac3ea3d95477afb807e6f1c852a5d65ea5df222a3",
+   "bytes": 5609
+  },
+  {
+   "path": "data/CO/county/conejos.csv",
+   "sha256": "be972ccf4c94b801e9c59289fc804829837e82783aec1a06022101988806a36c",
+   "bytes": 2835
+  },
+  {
+   "path": "data/CO/county/las-animas.jsonl",
+   "sha256": "ab236470b3612f7d5c68d8a9a2efef401e152f46c1fe36f9bfa51fcae680ec3e",
+   "bytes": 3457
+  },
+  {
+   "path": "data/CO/county/las-animas.csv",
+   "sha256": "2ab4210067f5ad9ce71c20b699fc6e812b7d26c0bc6048e70a58aaab8bd34297",
+   "bytes": 1985
+  },
+  {
+   "path": "data/CO/county/kiowa.jsonl",
+   "sha256": "1f165523bfabd60fb07429800d092e7ca6dc02e59911b85f048084a84bbeceb3",
+   "bytes": 2292
+  },
+  {
+   "path": "data/CO/county/kiowa.csv",
+   "sha256": "5c38dc7e6591fa0159473cd3f53787f073079eab77308844bd3ff125c79e739d",
+   "bytes": 1461
+  },
+  {
+   "path": "data/CO/county/kit-carson.jsonl",
+   "sha256": "99a026613124d2a946d9def1a4fb78ff49ed77d2cbe42b0d7365eb65a65eb61a",
+   "bytes": 1208
+  },
+  {
+   "path": "data/CO/county/kit-carson.csv",
+   "sha256": "37df793d7eb1ef9b29680639ea750150ae9896e3eb3559de6c060fcef6a80160",
+   "bytes": 1028
+  },
+  {
+   "path": "data/CO/county/lincoln.jsonl",
+   "sha256": "19a6d2ebf0d1c03780ff9081c715f071e9c3ff8298969a00d65998c8edb1cdd5",
+   "bytes": 3359
+  },
+  {
+   "path": "data/CO/county/lincoln.csv",
+   "sha256": "9bcd94ea9028c81b6fd4dc7bc3affd14eedd379342c96aa6e59f89110f948d3d",
+   "bytes": 1883
+  },
+  {
+   "path": "data/CO/county/washington.jsonl",
+   "sha256": "ce909984d71342299887444b393b5a28904f886c8013157f72ca8dc790d7d43d",
+   "bytes": 1136
+  },
+  {
+   "path": "data/CO/county/washington.csv",
+   "sha256": "423968ffcf76b563ff97044b66c62f6434c0d23153ac7d99a4a7aaeb46e42459",
+   "bytes": 958
+  },
+  {
+   "path": "data/CO/county/phillips.jsonl",
+   "sha256": "dd6b05ebceda5318b1db4718b3a7d9adbfccbdddc0e325dc77c1ac0b8324bb5d",
+   "bytes": 1121
+  },
+  {
+   "path": "data/CO/county/phillips.csv",
+   "sha256": "37c8fd923500e33f1f8b70de63c07a528083f0b3b54022b5a16c4ab96c120ef6",
+   "bytes": 941
+  },
+  {
+   "path": "data/CO/county/rio-blanco.jsonl",
+   "sha256": "10fe78984ff11eef8993e4a1c773b7b1a0e398f9e07972c01dc1b8e8acab9a67",
+   "bytes": 1163
+  },
+  {
+   "path": "data/CO/county/rio-blanco.csv",
+   "sha256": "ab072b6edbf20fa0c472ac6674931c14a99ac2452380ad919ef9f57a34ec9a70",
+   "bytes": 981
+  },
+  {
+   "path": "data/CO/county/saguache.jsonl",
+   "sha256": "53de86f7b554b5760572a9caa5e67bcbb5ab47ca2c17162618e55ef195d2ae3f",
+   "bytes": 5676
+  },
+  {
+   "path": "data/CO/county/saguache.csv",
+   "sha256": "33d05713084941354d11f1c696668b216241e615cd1e5e46583c37f995f5b565",
+   "bytes": 2900
+  },
+  {
+   "path": "data/CO/county/ouray.jsonl",
+   "sha256": "19a7066a5031d24983d20a9186addb09c4434e1989a8cf466426399bd511a9d8",
+   "bytes": 2213
+  },
+  {
+   "path": "data/CO/county/ouray.csv",
+   "sha256": "4d9969081eb93ce0e5ad7cb71d2f7c498a8538c1e0cfab82c9833db2fea9bacd",
+   "bytes": 1382
+  },
+  {
+   "path": "data/CO/county/rio-grande.jsonl",
+   "sha256": "6df17b803ddc98b6a2b1f28459162156958bb016b8ea3f1e2b73f1c1e5c4a9e3",
+   "bytes": 3428
+  },
+  {
+   "path": "data/CO/county/rio-grande.csv",
+   "sha256": "902f3d207007c557ed29acb5e2f8a1a565e9a4a60d60ea7d67053e48379df087",
+   "bytes": 1954
+  },
+  {
+   "path": "data/CO/county/costilla.jsonl",
+   "sha256": "3f4f5bb6bd76ad48ca7e3fe0be532c2dfe687ca7c78718b24cff63d0aabb9578",
+   "bytes": 3384
+  },
+  {
+   "path": "data/CO/county/costilla.csv",
+   "sha256": "94fda25807653e26757cbcc7effc580a4e34de728bdae4d47f3952134d148ddf",
+   "bytes": 1914
+  },
+  {
+   "path": "data/CO/county/otero.jsonl",
+   "sha256": "d474c7f958ce1d52bffa0f657c74d6be1b84a239ecaa5d34e01d189174a341e8",
+   "bytes": 10272
+  },
+  {
+   "path": "data/CO/county/otero.csv",
+   "sha256": "c79900084355732bb17ca6a6eaa29ee5855302affed1577619603ef060b1b762",
+   "bytes": 4914
+  },
+  {
+   "path": "data/CO/county/bent.jsonl",
+   "sha256": "d4629844278b988d103a36eb381745e0f489cce512b4669cb9b69dbd4459095a",
+   "bytes": 3698
+  },
+  {
+   "path": "data/CO/county/bent.csv",
+   "sha256": "072e866130de7738638f2ed01f684847d2b31d73d566c1a0618d2eb2cd1e0089",
+   "bytes": 2226
+  },
+  {
+   "path": "data/CO/county/fremont.jsonl",
+   "sha256": "ad2e235e63f465f6c8c35d3e7acbaa0e81dcecd62182b9a515a73b91aca38e39",
+   "bytes": 5664
+  },
+  {
+   "path": "data/CO/county/fremont.csv",
+   "sha256": "e0d73ff55d328c2d76f02039022976a9908f4f2cba17b5bc1c7ea88ea5c36ffa",
+   "bytes": 2890
+  },
+  {
+   "path": "data/CO/county/crowley.jsonl",
+   "sha256": "0907333d1c171ed5fa28f138b246dc317090bba689e1933eb376924753494da8",
+   "bytes": 2277
+  },
+  {
+   "path": "data/CO/county/crowley.csv",
+   "sha256": "a31b0de9c260cb49b81f4432cafc71fc87ec774020468a2dc7a68e359b6ceb76",
+   "bytes": 1450
+  },
+  {
+   "path": "data/CO/county/sedgwick.jsonl",
+   "sha256": "ccedaad4567e56e2fb47f81d6dfe2ba9d9518e2dd7408bdc5abde80c67b5d1eb",
+   "bytes": 1259
+  },
+  {
+   "path": "data/CO/county/sedgwick.csv",
+   "sha256": "86caebb03eaf28064877df3440fd41d59020a5f39dba37e678a2c0e5b80f53f0",
+   "bytes": 1079
+  },
+  {
+   "path": "data/CO/county/morgan.jsonl",
+   "sha256": "c925f825b75d90effa530c0e38b335a5a5bd0b5b43f2e7f930554f6acb8e0c19",
+   "bytes": 2459
+  },
+  {
+   "path": "data/CO/county/morgan.csv",
+   "sha256": "c741e9d00c208bed5d0940f7f08e9982ca14a7cbdfb067a42097ced1c8c54a12",
+   "bytes": 1634
+  },
+  {
+   "path": "data/CO/county/moffat.jsonl",
+   "sha256": "efbfb768769997fe9107eeaecee28614f75585e59b192eef0889212d47d90744",
+   "bytes": 2559
+  },
+  {
+   "path": "data/CO/county/moffat.csv",
+   "sha256": "ad638b5e0c14adf3b789bb87e94d3398c62489ff9f79d8302f7f278a4ba4f23e",
+   "bytes": 1738
+  },
+  {
+   "path": "data/CO/county/summit.jsonl",
+   "sha256": "28d5d78ddd1a8ce1d55ba814b7c48340b50640a2058b3f4aabddcb43b50c96d7",
+   "bytes": 28472
+  },
+  {
+   "path": "data/CO/county/summit.csv",
+   "sha256": "32f983043d7ab582fd01ec6446686e9297eb883eef5989938593192e3b4128a2",
+   "bytes": 14006
+  },
+  {
+   "path": "data/CO/county/san-juan.jsonl",
+   "sha256": "8d18383d671969feb126c4fae7c9ea5fbb40ce4cb51a914567c79ecf010b24f1",
+   "bytes": 1114
+  },
+  {
+   "path": "data/CO/county/san-juan.csv",
+   "sha256": "caea976c968d816398ecda32a69a579983886df232b57f1615727cd47c6bccce",
+   "bytes": 932
+  },
+  {
+   "path": "data/CO/county/dolores.jsonl",
+   "sha256": "c0f373ee358f7b06502c996c675be561f0e2195c68de311ca87abdef13773f13",
+   "bytes": 1267
+  },
+  {
+   "path": "data/CO/county/dolores.csv",
+   "sha256": "870eb2096708236b963877abfcd9bf2896724868e3992f8c8ebf5a097ba0adfb",
+   "bytes": 1085
+  },
+  {
+   "path": "data/CO/municipality/denver.jsonl",
+   "sha256": "9ca35184bdead7f0ac10dfc8a108ed60c0be82b528562b6b3970e51a57ae28bc",
+   "bytes": 202521
+  },
+  {
+   "path": "data/CO/municipality/denver.csv",
+   "sha256": "2ebe6ffc7f26c57154ef7c81c528754685f98acb6733436153ee9cf44be7e23e",
+   "bytes": 91413
+  },
+  {
+   "path": "data/CO/municipality/brighton.jsonl",
+   "sha256": "adf312d0f5beb44f958720b02a769cc8139f87fe13a6226deb2177a8867eed1e",
+   "bytes": 13516
+  },
+  {
+   "path": "data/CO/municipality/brighton.csv",
+   "sha256": "8cb2608c67392aff271630b48c07b2609d73a5de4dfa3163a22c2b7a002d0b25",
+   "bytes": 6848
+  },
+  {
+   "path": "data/CO/municipality/boulder.jsonl",
+   "sha256": "b7543c4c2c2c1ca54a6a3e79379592dc0563cec112922ad61640f9272a996f69",
+   "bytes": 77916
+  },
+  {
+   "path": "data/CO/municipality/boulder.csv",
+   "sha256": "c00cf62389a4961c930e2e91557daa021056bf94909315b31c8ff57b0d9ceada",
+   "bytes": 33931
+  },
+  {
+   "path": "data/CO/municipality/longmont.jsonl",
+   "sha256": "6688fa8ca73e2ec58a2697a097f0dcaf070951ab46d4d70ee779d2872e959d00",
+   "bytes": 38771
+  },
+  {
+   "path": "data/CO/municipality/longmont.csv",
+   "sha256": "b29eeab72503b591747989e179c644765e3185023cc25502aa872fb76e38bcba",
+   "bytes": 17721
+  },
+  {
+   "path": "data/CO/municipality/colorado-springs.jsonl",
+   "sha256": "b410f561ab299dc0ab781e0632f2c4808bbbb5f337bbc170db2913cbf3d44774",
+   "bytes": 54391
+  },
+  {
+   "path": "data/CO/municipality/colorado-springs.csv",
+   "sha256": "3b99ca9816b2846359369d238edd79a417babfccde8384a3ece0383581217094",
+   "bytes": 23686
+  },
+  {
+   "path": "data/CO/municipality/cripple-creek.jsonl",
+   "sha256": "b4f92575ef063de9cb463cdd97629a3681d309a9f6ccb5e470e9af938aec6eb5",
+   "bytes": 1108
+  },
+  {
+   "path": "data/CO/municipality/cripple-creek.csv",
+   "sha256": "cfd63e75c495c91e65739ff6328bb2512ba4035f419ffd3722142cafa065547c",
+   "bytes": 930
+  },
+  {
+   "path": "data/CO/municipality/woodland-park.jsonl",
+   "sha256": "c897c91377c168d8ee6c90bace059354b55731e7e19ea2a11073463ab87e08b7",
+   "bytes": 3501
+  },
+  {
+   "path": "data/CO/municipality/woodland-park.csv",
+   "sha256": "4166177b19c6bed833a2ad2c62580c3fd9f56c7baae66a8fd8ece43d2d6fb2a6",
+   "bytes": 2017
+  },
+  {
+   "path": "data/CO/municipality/grand-junction.jsonl",
+   "sha256": "117612ce7768075a59047816c784cc4f5fe3d23e6df1fae839b9c91db6adccc2",
+   "bytes": 16755
+  },
+  {
+   "path": "data/CO/municipality/grand-junction.csv",
+   "sha256": "4e5bc8b819c57546fedd7ccbd1f4b9ec6453d78219f0264c91afa9b2cac0083e",
+   "bytes": 8110
+  },
+  {
+   "path": "data/CO/municipality/centennial.jsonl",
+   "sha256": "832a5ea620a084039ae158d72415ce04222a700b59c6bafb1f8098187642cd27",
+   "bytes": 10030
+  },
+  {
+   "path": "data/CO/municipality/centennial.csv",
+   "sha256": "569a631ad86ad697b7abbf1fa15522eafef20e3e870def4265e6fe9ec73fb5c1",
+   "bytes": 4673
+  },
+  {
+   "path": "data/CO/municipality/castle-rock.jsonl",
+   "sha256": "da6b464cab876ec4f8ec43ce6939d36202e428d150ef74e6b483bb5c7f60dda3",
+   "bytes": 14341
+  },
+  {
+   "path": "data/CO/municipality/castle-rock.csv",
+   "sha256": "0e34a9d11beb357cedc87058500ac284ebf84f75e267d2972b7c7f08d2e29c83",
+   "bytes": 7016
+  },
+  {
+   "path": "data/CO/municipality/aurora.jsonl",
+   "sha256": "8c35fcbb42c1c49ef85541872772f558e89b25872ecbcff7d139ea837b7bcc95",
+   "bytes": 32388
+  },
+  {
+   "path": "data/CO/municipality/aurora.csv",
+   "sha256": "4cdefb448849f0cab372fffab2cece6a2a4f565f3ba94f1e9d9468cec1ed6b79",
+   "bytes": 14639
+  },
+  {
+   "path": "data/CO/municipality/greeley.jsonl",
+   "sha256": "39115c3230aa3efc235abf0ebbd389e26941a2d98db232427c751b29cacd138f",
+   "bytes": 17558
+  },
+  {
+   "path": "data/CO/municipality/greeley.csv",
+   "sha256": "cf79a26ff27fe2ba5c6e09bc7e6636860a56025921995cf0db3fde1cc6ce40cd",
+   "bytes": 8290
+  },
+  {
+   "path": "data/CO/municipality/fort-lupton.jsonl",
+   "sha256": "d21921df768854a5bcfe1f1d9ee0663bb3061b097ba2ff99390063964601208b",
+   "bytes": 3666
+  },
+  {
+   "path": "data/CO/municipality/fort-lupton.csv",
+   "sha256": "ffba9b2ff307b77518b3b9660cd0d26bde4d6b40493f5bbf8d38c7485f1a9537",
+   "bytes": 2194
+  },
+  {
+   "path": "data/CO/municipality/statewide.jsonl",
+   "sha256": "4a66e545d48aa9b0a73ff52ee524afabf04b75d9004f265623c091cffa9d6c21",
+   "bytes": 19528
+  },
+  {
+   "path": "data/CO/municipality/statewide.csv",
+   "sha256": "2a4517a3558c9f9f70509882a0a6567522cea461b83e3f99f1ad974ed159d8cd",
+   "bytes": 9465
+  },
+  {
+   "path": "data/CO/municipality/bennett.jsonl",
+   "sha256": "b77f18578d7f8b7e5d24f76d18f755749ed95a0b696a73765f6b0fa30a9776b4",
+   "bytes": 2607
+  },
+  {
+   "path": "data/CO/municipality/bennett.csv",
+   "sha256": "daec4b7e46da8ac99a2b68768b4bf387656e405ac26c6a68dea401441541bff1",
+   "bytes": 1778
+  },
+  {
+   "path": "data/CO/municipality/commerce-city.jsonl",
+   "sha256": "9991a83f7e4fff842699a6f326505ab72b787f9f9d1269ce43eabd2a2b19da0b",
+   "bytes": 5055
+  },
+  {
+   "path": "data/CO/municipality/commerce-city.csv",
+   "sha256": "3d6853e7fe1d2b2d21ca5e14ddb792ad946d33cd063f6684256e65a09d15f37e",
+   "bytes": 2937
+  },
+  {
+   "path": "data/CO/municipality/thornton.jsonl",
+   "sha256": "dee03f98a7b3a34e3dcfc9153f83aa28c7e3b930f1f27cf87f14770687edb085",
+   "bytes": 11953
+  },
+  {
+   "path": "data/CO/municipality/thornton.csv",
+   "sha256": "627b0c9e7a4bfac4655f0c92618be680e0dbb0c1cbd8fca97d60633d84bcc164",
+   "bytes": 5935
+  },
+  {
+   "path": "data/CO/municipality/deer-trail.jsonl",
+   "sha256": "6a104527f90b3e59cb4c92446c49e8baf9629d6c98638efd3e21dc7344965fdb",
+   "bytes": 1070
+  },
+  {
+   "path": "data/CO/municipality/deer-trail.csv",
+   "sha256": "67406588219321e82b0755b12c20c839eb8232621da08a9afbec350061774365",
+   "bytes": 889
+  },
+  {
+   "path": "data/CO/municipality/byers.jsonl",
+   "sha256": "bb05eef552032e5a5c8374f4d506b66c9e08dfbd8be3a7bf9ba0f88294ff06e1",
+   "bytes": 1068
+  },
+  {
+   "path": "data/CO/municipality/byers.csv",
+   "sha256": "3f92294cfc407949de83b9287db05e133e957c6ae8fc526a32c422c05aa62c30",
+   "bytes": 887
+  },
+  {
+   "path": "data/CO/municipality/englewood.jsonl",
+   "sha256": "8348cb7f3b34ed2bc0b797f94b1f034a0042bbcaae18bddd598d33f903642b75",
+   "bytes": 19988
+  },
+  {
+   "path": "data/CO/municipality/englewood.csv",
+   "sha256": "1a7c748e62bd0f6f21ecc220c17b9b4668fac45f5f24734ec049c04063873c7a",
+   "bytes": 10069
+  },
+  {
+   "path": "data/CO/municipality/castle-pines.jsonl",
+   "sha256": "434e8594fd3aa82340641e8ffff08326f169fc5c0f4fe1b0caebfa52ce42c214",
+   "bytes": 1090
+  },
+  {
+   "path": "data/CO/municipality/castle-pines.csv",
+   "sha256": "9fb9ceaff46ff2f0a953530feac10b64160aaed0703f0b45ada4f3dd34a979d2",
+   "bytes": 911
+  },
+  {
+   "path": "data/CO/municipality/highlands-ranch.jsonl",
+   "sha256": "49e2ec4db2e755f86a5bc9c8b7f82862f675ccd197655b44cf6fe5ad235beb91",
+   "bytes": 5722
+  },
+  {
+   "path": "data/CO/municipality/highlands-ranch.csv",
+   "sha256": "d3019bc9cfaf5ff6eccc0bec8697a064ab3f6d9a2392f04c61f2d392d0f7e6e5",
+   "bytes": 2949
+  },
+  {
+   "path": "data/CO/municipality/lone-tree.jsonl",
+   "sha256": "72a9408b6294e369d94c1aad7b03cc95a6468a5d6a00cf7bbaa946ae5e3ffcb7",
+   "bytes": 2388
+  },
+  {
+   "path": "data/CO/municipality/lone-tree.csv",
+   "sha256": "0bc74e0706abc782d44535c20cb8bfd330d0382ffe7d482d9e879f1dae5d2279",
+   "bytes": 1563
+  },
+  {
+   "path": "data/CO/municipality/louviers.jsonl",
+   "sha256": "2b0a05ce1e30eaf175953b0fe73f5a92a2be181f5927bb568d50424c6f7d78a7",
+   "bytes": 1045
+  },
+  {
+   "path": "data/CO/municipality/louviers.csv",
+   "sha256": "121eede514a78eaedcdfa5ac5bfd0e631eff4d3bb3ea7747838f60bfee3152c3",
+   "bytes": 866
+  },
+  {
+   "path": "data/CO/municipality/parker.jsonl",
+   "sha256": "829ab4e323dcf814ec6550e28f7e9d0d49b87293dc306c320ee14cffdf90e9d5",
+   "bytes": 7277
+  },
+  {
+   "path": "data/CO/municipality/parker.csv",
+   "sha256": "5508f2eddcf8ec09d7056ab3ab53b1e47c97b123b30c59c4e1066d9434fa0fff",
+   "bytes": 3846
+  },
+  {
+   "path": "data/CO/municipality/littleton.jsonl",
+   "sha256": "7a6c2834baea11064f706815a0317c5059d4534eb3d3e47d91ca603b656db018",
+   "bytes": 11707
+  },
+  {
+   "path": "data/CO/municipality/littleton.csv",
+   "sha256": "646b4a2710a92c21491db023c8cfbfbf5c8b2798d984bcaed1f8c9f5d7431358",
+   "bytes": 5660
+  },
+  {
+   "path": "data/CO/municipality/avon.jsonl",
+   "sha256": "396cda4576e6371c9a64d61026935509b318a6adfe42704de13939f12fe6e16e",
+   "bytes": 3176
+  },
+  {
+   "path": "data/CO/municipality/avon.csv",
+   "sha256": "9e8aa167c576915ba10dff17a6f16672daa0814c474d5b15a23f0e6b1c097132",
+   "bytes": 1689
+  },
+  {
+   "path": "data/CO/municipality/eagle.jsonl",
+   "sha256": "c9b6281e541324224b41f672423e9d805f5401a93a8674671fe9810d26903a37",
+   "bytes": 1135
+  },
+  {
+   "path": "data/CO/municipality/eagle.csv",
+   "sha256": "266d7692a9c607a71acfc7001b82f079b3c1736fd284edeb1bc36cb232b152b4",
+   "bytes": 956
+  },
+  {
+   "path": "data/CO/municipality/gypsum.jsonl",
+   "sha256": "f893b0610d52030b785d8fa56a95b14c7c6b918cd94713e852802e7afae679f5",
+   "bytes": 2155
+  },
+  {
+   "path": "data/CO/municipality/gypsum.csv",
+   "sha256": "92b6af8335f18c98cc98f5964cfa1a1fa63954b4b36136e8393ed873ce53de2f",
+   "bytes": 1319
+  },
+  {
+   "path": "data/CO/municipality/firestone.jsonl",
+   "sha256": "42432939e1ce506eb728628118441486f8aef5473ae54d1c5385ad3bbab88d4e",
+   "bytes": 1132
+  },
+  {
+   "path": "data/CO/municipality/firestone.csv",
+   "sha256": "841a876fcfb73c08490b5d0866d4b746b09debde2bb6a29d434e2331aead0d97",
+   "bytes": 945
+  },
+  {
+   "path": "data/CO/municipality/eaton.jsonl",
+   "sha256": "44ae83e875f505ee12fbce5bd28594118584abdd0f03be3967c3a295ca14dc30",
+   "bytes": 1148
+  },
+  {
+   "path": "data/CO/municipality/eaton.csv",
+   "sha256": "ac38b99a6aeeead85144620c329fc1a79201e9f5be93e0d5e5e5dc42567ff902",
+   "bytes": 969
+  },
+  {
+   "path": "data/CO/municipality/erie.jsonl",
+   "sha256": "068ee8fba7c5f5490aaeabcfed91efe05e66a9ae3b30ebcece67b938992c6fc5",
+   "bytes": 2150
+  },
+  {
+   "path": "data/CO/municipality/erie.csv",
+   "sha256": "5e462828c4e651a00450130faed354e36afd4b08bc931dfdd6ae9d398514a48b",
+   "bytes": 1305
+  },
+  {
+   "path": "data/CO/municipality/johnstown.jsonl",
+   "sha256": "7e72d7d8970a7f01b4cbec5fc5cb51906448606514f1f91569b2d3cc052bd253",
+   "bytes": 1184
+  },
+  {
+   "path": "data/CO/municipality/johnstown.csv",
+   "sha256": "227e4d1559295c00f5d61f903e19597ef605068ba3afbc2219f5456168a1d08b",
+   "bytes": 1007
+  },
+  {
+   "path": "data/CO/municipality/grover.jsonl",
+   "sha256": "8ec74cfc1b4f6d7794f3ba05f6593542eaa2d7b729191c25c5d24935264f0240",
+   "bytes": 1118
+  },
+  {
+   "path": "data/CO/municipality/grover.csv",
+   "sha256": "08b7031d7130af288daf4deef26813ae50d476f4308ec748203929758aa0b542",
+   "bytes": 935
+  },
+  {
+   "path": "data/CO/municipality/hudson.jsonl",
+   "sha256": "25e133a169c96b7c7590204c810b15633825f3660f19f562c493339b5ecad88e",
+   "bytes": 1182
+  },
+  {
+   "path": "data/CO/municipality/hudson.csv",
+   "sha256": "3101490faf38b5f6f07cc2f7305ae0d2f16cf4fc3736fcfdd9e2b2738bd5af7a",
+   "bytes": 1003
+  },
+  {
+   "path": "data/CO/municipality/kersey.jsonl",
+   "sha256": "f6400b67642e31bf57f9d5228f58aa48deac56503ded3f5097a7bcdab5733b7d",
+   "bytes": 1156
+  },
+  {
+   "path": "data/CO/municipality/kersey.csv",
+   "sha256": "d2e3ae4c8f2120b4a6cd15ef85692f307d2497bc41d2fb828a15b55b7b6a0aea",
+   "bytes": 973
+  },
+  {
+   "path": "data/CO/municipality/mead.jsonl",
+   "sha256": "6d530cb6e28a3c5e4471258f491c8d201113c7d433358294cddc312ad2b9001c",
+   "bytes": 1115
+  },
+  {
+   "path": "data/CO/municipality/mead.csv",
+   "sha256": "088647d3c89b75d6eabf9d2cc614205175f0cb99fca635d7c3b6fdd7e9ac60a3",
+   "bytes": 928
+  },
+  {
+   "path": "data/CO/municipality/milliken.jsonl",
+   "sha256": "43a76e6c1c571bda507b06c957135848a8bbce94c5f825f11051d8599a1fa36e",
+   "bytes": 1222
+  },
+  {
+   "path": "data/CO/municipality/milliken.csv",
+   "sha256": "0ab2a6950396eb7dd836cabdf41b8e35421c28f7c3c2c173a2340ac12ce5a585",
+   "bytes": 1043
+  },
+  {
+   "path": "data/CO/municipality/gilcrest.jsonl",
+   "sha256": "c211ce962331b9ac185ed7d97da4abc8132960af6d0379a0bc9a83b6902d14f6",
+   "bytes": 1119
+  },
+  {
+   "path": "data/CO/municipality/gilcrest.csv",
+   "sha256": "62b56074e62932f92920482e62e8db9614379f406ee4278c571dcc9f3b973724",
+   "bytes": 940
+  },
+  {
+   "path": "data/CO/municipality/ault.jsonl",
+   "sha256": "aa0169037caea75501259ae93f3b503bad4bf2db1b4307acd496dbecce1a9007",
+   "bytes": 1140
+  },
+  {
+   "path": "data/CO/municipality/ault.csv",
+   "sha256": "767bad1245215f030f4c26c7fd0f5b98b304de4d5534441f80827de1b6488ccc",
+   "bytes": 961
+  },
+  {
+   "path": "data/CO/municipality/platteville.jsonl",
+   "sha256": "bab1e1b096e2c13fdf0e9fe1bdb3cf8f14f1d9312f3012cf7682a3fcae9fa243",
+   "bytes": 1135
+  },
+  {
+   "path": "data/CO/municipality/platteville.csv",
+   "sha256": "ed7ea39ab3ab69b24b456344dce3b8dbf96f6e6585adaa3a1861cac65c3a9ada",
+   "bytes": 956
+  },
+  {
+   "path": "data/CO/municipality/evans.jsonl",
+   "sha256": "22d931101893fabb9ad15ca42aa9bb11db4f0c6b6e6005c11af71a2890c53c52",
+   "bytes": 3493
+  },
+  {
+   "path": "data/CO/municipality/evans.csv",
+   "sha256": "b0f0ff00d7d73f8f6889739324b0fe63855055be5125a1417430e296cfef7cc4",
+   "bytes": 2014
+  },
+  {
+   "path": "data/CO/municipality/briggsdale.jsonl",
+   "sha256": "4156315d19a1785d3746f63cc4598de12077c7d8e1dc1ed59407a3dd59a1dbdc",
+   "bytes": 1180
+  },
+  {
+   "path": "data/CO/municipality/briggsdale.csv",
+   "sha256": "d359d94a64c1348bfa71c518d47ec642f4a972733d12fa94266d299d2ee67efd",
+   "bytes": 995
+  },
+  {
+   "path": "data/CO/municipality/arvada.jsonl",
+   "sha256": "008aa6aaa31eea87d35120d6384d0b5431f29d1582d872d37d4974945de73d74",
+   "bytes": 13044
+  },
+  {
+   "path": "data/CO/municipality/arvada.csv",
+   "sha256": "85e73b5eb367c6299f16a2979812fe81ecbab761a49a3e8a9c0e7556b677beb8",
+   "bytes": 6379
+  },
+  {
+   "path": "data/CO/municipality/lakewood.jsonl",
+   "sha256": "15a2193e08ae6273603dda4334cad3778450a2bcfa9ea3cd74913069975869a8",
+   "bytes": 26318
+  },
+  {
+   "path": "data/CO/municipality/lakewood.csv",
+   "sha256": "ff38e8e237470beaf9638aa9524e7a0a2d37ff194b0a6ef8139d3ae96119c247",
+   "bytes": 12496
+  },
+  {
+   "path": "data/CO/municipality/conifer.jsonl",
+   "sha256": "e87b0d55d0bf2469e0e6bdb3c517dc1708d71d48d661a40d1c183b0b9bc9c7b3",
+   "bytes": 3334
+  },
+  {
+   "path": "data/CO/municipality/conifer.csv",
+   "sha256": "6bd650651799ce3337c5c28ba9a7f6c9c960bfca4f79e0e39440d89d854c35dc",
+   "bytes": 1847
+  },
+  {
+   "path": "data/CO/municipality/edgewater.jsonl",
+   "sha256": "2751d1df643efe43651eae55a421104709dbef8753b3e97ff2c34e3e83d9fcd7",
+   "bytes": 1102
+  },
+  {
+   "path": "data/CO/municipality/edgewater.csv",
+   "sha256": "8e0d9a9a94b16ddae9a16343cf158cd6095fdf4677b06559a625fd030b6d4ef8",
+   "bytes": 919
+  },
+  {
+   "path": "data/CO/municipality/evergreen.jsonl",
+   "sha256": "639f8e1a316b6651ca87a1e3224a6ff199cb2f7203372eb42440fca4d513f546",
+   "bytes": 3281
+  },
+  {
+   "path": "data/CO/municipality/evergreen.csv",
+   "sha256": "415b413ba67f18719a4ea3a57eac10dfb977b9d75165667cbecce65bf81a916b",
+   "bytes": 1794
+  },
+  {
+   "path": "data/CO/municipality/golden.jsonl",
+   "sha256": "3e4dee3207599ba2eddbd4befa841ce0856b0dab043c293872c13430d76f43b6",
+   "bytes": 18093
+  },
+  {
+   "path": "data/CO/municipality/golden.csv",
+   "sha256": "a9b85b98ed1570f6390fad42e41cee140a34bd0a5e4274d6168527c10974cca9",
+   "bytes": 8785
+  },
+  {
+   "path": "data/CO/municipality/wheat-ridge.jsonl",
+   "sha256": "58f86dc31f0bdeab1e7a11a864d27ed3987e1a586f6872f612d6cf9cd85f8227",
+   "bytes": 9487
+  },
+  {
+   "path": "data/CO/municipality/wheat-ridge.csv",
+   "sha256": "88c985d5add09246bb9589f870fd549ae5b123661e1836731adc48101658c4d2",
+   "bytes": 4772
+  },
+  {
+   "path": "data/CO/municipality/calhan.jsonl",
+   "sha256": "8c22367846abf07f0a84a61edf7c4e3e6b0c0433afa6a3678e2736560237fcfd",
+   "bytes": 1129
+  },
+  {
+   "path": "data/CO/municipality/calhan.csv",
+   "sha256": "b87a3e8f388c2af00ddc26324169160714a786fcb281a95ee7afef8e248382f2",
+   "bytes": 952
+  },
+  {
+   "path": "data/CO/municipality/fountain.jsonl",
+   "sha256": "a199e465ea201ca89d9d94cc8500fbb572f6c733df1ec0951765bc6e7062c7f4",
+   "bytes": 3496
+  },
+  {
+   "path": "data/CO/municipality/fountain.csv",
+   "sha256": "2a7174789d5fb1ee100a6c479228aa8b2cde2292029946835e21fea82f1d63b2",
+   "bytes": 2024
+  },
+  {
+   "path": "data/CO/municipality/falcon.jsonl",
+   "sha256": "59dddfc9429e3b20f19503450419e31a0636d8cfd92e12f647fd4c6a73dfd477",
+   "bytes": 1148
+  },
+  {
+   "path": "data/CO/municipality/falcon.csv",
+   "sha256": "63fdc1dd2ff8c9e0366ec80c38b70488d2d538ca76548e1e01821821bc82551b",
+   "bytes": 969
+  },
+  {
+   "path": "data/CO/municipality/manitou-springs.jsonl",
+   "sha256": "86a3018906093fb0669f4e74155d4764edf7705cca0d79369ac990140c84e716",
+   "bytes": 1115
+  },
+  {
+   "path": "data/CO/municipality/manitou-springs.csv",
+   "sha256": "00be86b3d419bfbbb637eadd45f60e0675e63c1e1e19ebf71293cbc9a74c3569",
+   "bytes": 932
+  },
+  {
+   "path": "data/CO/municipality/monument.jsonl",
+   "sha256": "40ed39537471cdae1ea8f87d4b77c0af0fffc2794ff85892b18ec36d1c8e8e1e",
+   "bytes": 1127
+  },
+  {
+   "path": "data/CO/municipality/monument.csv",
+   "sha256": "4fa73582344a646750f64b96ac93a45497b2e9d330d0c684939f800629d02822",
+   "bytes": 948
+  },
+  {
+   "path": "data/CO/municipality/palmer-lake.jsonl",
+   "sha256": "de63e35ba19593f6f7a41534090fb1b8bb01e8e2245e043072259f299c2ecb8b",
+   "bytes": 1133
+  },
+  {
+   "path": "data/CO/municipality/palmer-lake.csv",
+   "sha256": "6f33167244aeef845c8c75816cdd770f0d0f0c487086942b9bdfe09bc386c699",
+   "bytes": 954
+  },
+  {
+   "path": "data/CO/municipality/cascade.jsonl",
+   "sha256": "de44ebe3e42019d0acf0fb52d7b35e8ba41a6b4c9b95d39434cbc815796b318f",
+   "bytes": 1298
+  },
+  {
+   "path": "data/CO/municipality/cascade.csv",
+   "sha256": "06ba4aa7c82c57792779052f79250fff37539a0e4b53583c4493bc496da34473",
+   "bytes": 1121
+  },
+  {
+   "path": "data/CO/municipality/pueblo.jsonl",
+   "sha256": "7aef62733eed322f37742ba0e773a3a7f9b174359783a2b7e64ff237c27ae762",
+   "bytes": 19383
+  },
+  {
+   "path": "data/CO/municipality/pueblo.csv",
+   "sha256": "b39941d9f7c9f85ad1aa26131e065be49d5fcda7120ca09d04a7f7646cdca5ce",
+   "bytes": 8809
+  },
+  {
+   "path": "data/CO/municipality/westminster.jsonl",
+   "sha256": "29704691863a77cf8e0756098e12d0cbe1332eb68e702e412e0c15526bbaeb7b",
+   "bytes": 11198
+  },
+  {
+   "path": "data/CO/municipality/westminster.csv",
+   "sha256": "fcfbbf3a10cbeef8f3cbbb44c54657ae24822796994ac4dcdf0ef8cf073c5352",
+   "bytes": 5829
+  },
+  {
+   "path": "data/CO/municipality/pagosa-springs.jsonl",
+   "sha256": "7e2370d8a08efd83852619d831d9fc4251e86b523688243899f96e26bc766f64",
+   "bytes": 2667
+  },
+  {
+   "path": "data/CO/municipality/pagosa-springs.csv",
+   "sha256": "a3da6b67544934dfb92dec0f58d6cf83d51157d30a65bf62c280ce1b8534b6ff",
+   "bytes": 1832
+  },
+  {
+   "path": "data/CO/municipality/springfield.jsonl",
+   "sha256": "075d387653b48a5fc1b98ec6a124cbe5969f2045664d354ed0fed8138cc8351c",
+   "bytes": 3524
+  },
+  {
+   "path": "data/CO/municipality/springfield.csv",
+   "sha256": "cd6960bac2144f8b4737c31ce03cd51aeccf8ba0c3f8a23d870cfb69022dbc41",
+   "bytes": 2042
+  },
+  {
+   "path": "data/CO/municipality/fort-collins.jsonl",
+   "sha256": "664efeb3ed754d5015af9affb98f07cd062b48877937f290992a14307d03f2b9",
+   "bytes": 14890
+  },
+  {
+   "path": "data/CO/municipality/fort-collins.csv",
+   "sha256": "f24cf6a19c75cbb7ae11354ef50be69726b372fbb5fc824d2188b2f1b7133369",
+   "bytes": 6874
+  },
+  {
+   "path": "data/CO/municipality/lafayette.jsonl",
+   "sha256": "48a1d153f3ca68adca450a1912366f14788fc4413609f50ff82103bb5f452c46",
+   "bytes": 18100
+  },
+  {
+   "path": "data/CO/municipality/lafayette.csv",
+   "sha256": "816464ffc30e24224785c06622a0bdb8ae0c9f672ec6096cf52d8f24d8b7b163",
+   "bytes": 8803
+  },
+  {
+   "path": "data/CO/municipality/mountain-village.jsonl",
+   "sha256": "aa39bb794d0d9d175aa123b38c8765716a1787804b36cc25479827620657d07f",
+   "bytes": 1153
+  },
+  {
+   "path": "data/CO/municipality/mountain-village.csv",
+   "sha256": "e7d6252764d9f7fc7978c15ecc009a4d16e9e214c06523782dbee661c7f49a6d",
+   "bytes": 963
+  },
+  {
+   "path": "data/CO/municipality/aspen.jsonl",
+   "sha256": "4b1ae4b8186eac453d11fc754336ce99869520591a9a1df3363da5b813a166dc",
+   "bytes": 7902
+  },
+  {
+   "path": "data/CO/municipality/aspen.csv",
+   "sha256": "56ef2bc47f7f5b60aee33bf9b034095ecfc8c21d3169f633f3479d930d98b3a6",
+   "bytes": 3814
+  },
+  {
+   "path": "data/CO/municipality/vail.jsonl",
+   "sha256": "00e305ad1b5f1eabce53f2a47ed16063c51585a0d20c8e67c97c334d2f89f0a4",
+   "bytes": 4101
+  },
+  {
+   "path": "data/CO/municipality/vail.csv",
+   "sha256": "6edbe8b597c7823316bd30063e6e17887144f986fc8d4831f9f2554bda7c6786",
+   "bytes": 1960
+  },
+  {
+   "path": "data/CO/municipality/winter-park.jsonl",
+   "sha256": "645aa75805b7cde5fae01ca293c8d3e7fd854bf297b4a7f45adef1cde02f424c",
+   "bytes": 999
+  },
+  {
+   "path": "data/CO/municipality/winter-park.csv",
+   "sha256": "6be14a055e4df63af9712c271cb0864dc4864d141715d2861c841c5ca1bda4fe",
+   "bytes": 819
+  },
+  {
+   "path": "data/CO/municipality/idaho-springs.jsonl",
+   "sha256": "602e81eb9aab973745f4b587f4a0e6a009c5bce407498c461eed7090e9a36b84",
+   "bytes": 2370
+  },
+  {
+   "path": "data/CO/municipality/idaho-springs.csv",
+   "sha256": "f6aacc6da0967da9ee9217caacdceb527ba340e930acb9a8e844fe6790b1571c",
+   "bytes": 1539
+  },
+  {
+   "path": "data/CO/municipality/broomfield.jsonl",
+   "sha256": "7ea0e8c60e3c764fdd8fe9292424bd6e22d26345887c3aeffde43d0403cf3263",
+   "bytes": 44270
+  },
+  {
+   "path": "data/CO/municipality/broomfield.csv",
+   "sha256": "613f224c50fed48ed630acae2efbec3d3c50585bf0645491e58aa663efdbfc7c",
+   "bytes": 20573
+  },
+  {
+   "path": "data/CO/municipality/steamboat-springs.jsonl",
+   "sha256": "537663b355127eee3c6d439d19798077fc552dfb6704435a9559d8c2ad18842c",
+   "bytes": 3618
+  },
+  {
+   "path": "data/CO/municipality/steamboat-springs.csv",
+   "sha256": "5c32c65ba4640749200173687698b9761954d3d99ebd795a60421ad6037272f5",
+   "bytes": 2140
+  },
+  {
+   "path": "data/CO/municipality/fraser.jsonl",
+   "sha256": "6390d494306fd4f0eac3cc86cd9b339bcb38d563add934c1f304e4f472b55d85",
+   "bytes": 1153
+  },
+  {
+   "path": "data/CO/municipality/fraser.csv",
+   "sha256": "fed9c3e5dd56c506afddbb701f29f64e5972f33c334bf3db0bd5a86653cff2de",
+   "bytes": 973
+  },
+  {
+   "path": "data/CO/municipality/granby.jsonl",
+   "sha256": "71b2111ff03b35e8466bcc44142184feb2d725d9f524eb2a7c6e84e42a8f3fca",
+   "bytes": 1152
+  },
+  {
+   "path": "data/CO/municipality/granby.csv",
+   "sha256": "84b75901fef53c71b3f9e3e98c99220c5e9261f4c47f2b1b18dd4f5c2a74946c",
+   "bytes": 968
+  },
+  {
+   "path": "data/CO/municipality/hot-sulphur-springs.jsonl",
+   "sha256": "6727cab115212f4dbab06b51d320d9e04e86caa587f7be0266a88a7a5e0e34c8",
+   "bytes": 2310
+  },
+  {
+   "path": "data/CO/municipality/hot-sulphur-springs.csv",
+   "sha256": "276c663b2ee9cf862f6880a661bbcf0a6ba655b82d8899854079f1e697c4bdfb",
+   "bytes": 1479
+  },
+  {
+   "path": "data/CO/municipality/grand-lake.jsonl",
+   "sha256": "0b322c5cf86dd7afcefc90252db0707a18ed7aefe8337ea97e600e835d1e45f2",
+   "bytes": 1146
+  },
+  {
+   "path": "data/CO/municipality/grand-lake.csv",
+   "sha256": "558f2ff64467280638b312a68124c58642cd5a04a540120fcff8f2a70f3ad37b",
+   "bytes": 962
+  },
+  {
+   "path": "data/CO/municipality/kremmling.jsonl",
+   "sha256": "51d861ac59d9268da5b7da9734797e2ccfe55237930cb22701100b55a0dd3546",
+   "bytes": 1145
+  },
+  {
+   "path": "data/CO/municipality/kremmling.csv",
+   "sha256": "46d73be521ea448f18c4ed43d752824a80aac47f67d489988760cdd848e9ff6d",
+   "bytes": 965
+  },
+  {
+   "path": "data/CO/municipality/gunnison.jsonl",
+   "sha256": "6cca0b67703d204386909e1ec205cd5d4e630481188b1b7f3647b9004d97bc5c",
+   "bytes": 3460
+  },
+  {
+   "path": "data/CO/municipality/gunnison.csv",
+   "sha256": "ac9c59d71dd871e290d3e5b38d532c5b0423304a076aef62166ba65fd81998d0",
+   "bytes": 1984
+  },
+  {
+   "path": "data/CO/municipality/crested-butte.jsonl",
+   "sha256": "358fa86aee45b51954db209318e33994350a0cfbfb18d3ae44de8856df3fdc10",
+   "bytes": 2197
+  },
+  {
+   "path": "data/CO/municipality/crested-butte.csv",
+   "sha256": "4cd3571c95b64fa0deeab11de179b20e41865a88fd1cd864f83b798923e5526d",
+   "bytes": 1358
+  },
+  {
+   "path": "data/CO/municipality/kiowa.jsonl",
+   "sha256": "3964473f0051886918f035f610fb6b98bcdbc88c0724e1ca3f3addb0f7975b48",
+   "bytes": 1170
+  },
+  {
+   "path": "data/CO/municipality/kiowa.csv",
+   "sha256": "70ea25169930dac28348e484a58f493742d8b1f72e5c926fa69669a6dd0f12ba",
+   "bytes": 978
+  },
+  {
+   "path": "data/CO/municipality/rifle.jsonl",
+   "sha256": "b8006f722b4a187e5f2cdc1fffd39ab01f48a2283d53243bf0efa590b01c0a51",
+   "bytes": 2381
+  },
+  {
+   "path": "data/CO/municipality/rifle.csv",
+   "sha256": "c54d56a5c3c5af45e5f2eaab09a3a273954c847d9efdb15a297465a84c343773",
+   "bytes": 1544
+  },
+  {
+   "path": "data/CO/municipality/walsenburg.jsonl",
+   "sha256": "eccd6271482c007118c5c89a5fbfdc6d0aec7a3709a46f6937263c83e9d10c1b",
+   "bytes": 2414
+  },
+  {
+   "path": "data/CO/municipality/walsenburg.csv",
+   "sha256": "f89de45e935f2065a49a9d7186426e5a030d17ac8e49cf59efb0c96be233c5a8",
+   "bytes": 1583
+  },
+  {
+   "path": "data/CO/municipality/leadville.jsonl",
+   "sha256": "3dece75f5ca451a187151c39dba7b494b8286506b15baa1905dcb30ad212d7e8",
+   "bytes": 12229
+  },
+  {
+   "path": "data/CO/municipality/leadville.csv",
+   "sha256": "a729914976aaa55012f15febbd508930692f2d7fd9dcb199c47d20946f5e6847",
+   "bytes": 6220
+  },
+  {
+   "path": "data/CO/municipality/sterling.jsonl",
+   "sha256": "74e4231a5f4dc0726bcbf97aa2f4146cd86e78d604d75461870d6bd0dce52923",
+   "bytes": 2372
+  },
+  {
+   "path": "data/CO/municipality/sterling.csv",
+   "sha256": "61cd2d426c3ad573138a8bdd68130eb5f750be976e73123abb2e234c2bb62607",
+   "bytes": 1541
+  },
+  {
+   "path": "data/CO/municipality/lake-city.jsonl",
+   "sha256": "71686f79dd88cb308f414c91f06d27fe3262b29986561b47a5ddd6c83646a929",
+   "bytes": 2427
+  },
+  {
+   "path": "data/CO/municipality/lake-city.csv",
+   "sha256": "c000ffa724355760d3e0c727eef75de45d1062daa855c9dd6db1260e25fe096f",
+   "bytes": 1586
+  },
+  {
+   "path": "data/CO/municipality/salida.jsonl",
+   "sha256": "223553d283b827e3af9b8a8c2ac45087710830273c5b90e0c0d4f64fb2a9724b",
+   "bytes": 1209
+  },
+  {
+   "path": "data/CO/municipality/salida.csv",
+   "sha256": "984531d8fc271e75f6e54aa0c5e51881e48272a4161e0883fa1742e1e900f6e0",
+   "bytes": 1029
+  },
+  {
+   "path": "data/CO/municipality/buena-vista.jsonl",
+   "sha256": "0eb606629e4ae5034ff999d02918e9911f0205105508ba5627a6b251ce916ff4",
+   "bytes": 2237
+  },
+  {
+   "path": "data/CO/municipality/buena-vista.csv",
+   "sha256": "180356d5c7904a915c2835014b830da4e4ea2f8398fbbc2b11e3db518cf9900d",
+   "bytes": 1400
+  },
+  {
+   "path": "data/CO/municipality/georgetown.jsonl",
+   "sha256": "279b9621cf197bf0d244871cb49a879aacc33853c10930c883c029e28e16c8b6",
+   "bytes": 3564
+  },
+  {
+   "path": "data/CO/municipality/georgetown.csv",
+   "sha256": "35b5eed1c8c0b01827d98e7c2ecf86826ffb2b6995d0d4f8550b306d59f75ceb",
+   "bytes": 2078
+  },
+  {
+   "path": "data/CO/municipality/black-hawk.jsonl",
+   "sha256": "eb75692a936617fd56978bbd0ac75470482107650c21906ed0e670d8221f7f1d",
+   "bytes": 2244
+  },
+  {
+   "path": "data/CO/municipality/black-hawk.csv",
+   "sha256": "45640009cba5cb01d4ff08d7fc30480d8fe115ebf32f6d74ce5ef05b2a557e3f",
+   "bytes": 1411
+  },
+  {
+   "path": "data/CO/municipality/cortez.jsonl",
+   "sha256": "595ba492796270ffae4038e25c0fa637a405e18bd10d344cdc387cac0bbec18c",
+   "bytes": 2497
+  },
+  {
+   "path": "data/CO/municipality/cortez.csv",
+   "sha256": "2be001a53af1614a90287ca7ef072911084e430b75ba8491393698f045538cd0",
+   "bytes": 1658
+  },
+  {
+   "path": "data/CO/municipality/lamar.jsonl",
+   "sha256": "597ae844c55064ea8ebbf3f30a68e0efcec991941b5ba8818658429730a4c8fb",
+   "bytes": 7091
+  },
+  {
+   "path": "data/CO/municipality/lamar.csv",
+   "sha256": "d68795cc9c5bcfda2681bd160da2e686026cb65481c5c6fefc922519de39d731",
+   "bytes": 3670
+  },
+  {
+   "path": "data/CO/municipality/wray.jsonl",
+   "sha256": "9e52bb22ebf14b4700f016f0f38168f439136a2b8c24c71775054ea56c802fa3",
+   "bytes": 2547
+  },
+  {
+   "path": "data/CO/municipality/wray.csv",
+   "sha256": "34cbd156e3acbd1f36ba0f865effc0123cfae314222b81b688c87dd74e028576",
+   "bytes": 1712
+  },
+  {
+   "path": "data/CO/municipality/naturita.jsonl",
+   "sha256": "b7237c0dadb50bab0eabf24560bd67f3b81e8203ed3dbc34c01be2bf3944ad20",
+   "bytes": 1095
+  },
+  {
+   "path": "data/CO/municipality/naturita.csv",
+   "sha256": "8a58042cdb776aa82116c413dd3620a05a0aca9a4727ecd25ddac9ad88c92fcb",
+   "bytes": 911
+  },
+  {
+   "path": "data/CO/municipality/hesperus.jsonl",
+   "sha256": "b1569f8f58c2c5b86b496b26184cbe1affd73c9edcdccd9a222620d834e6b837",
+   "bytes": 1258
+  },
+  {
+   "path": "data/CO/municipality/hesperus.csv",
+   "sha256": "0e5d80a864152034c07cb579474624e3460b7bbf4e1557c7ab57967818e0b309",
+   "bytes": 1078
+  },
+  {
+   "path": "data/CO/municipality/durango.jsonl",
+   "sha256": "20c34750a070a447ed316765eb11e49179c037034ac4d7dfb5eab7aaad47073f",
+   "bytes": 2561
+  },
+  {
+   "path": "data/CO/municipality/durango.csv",
+   "sha256": "81c9a8ebd6839d6c38a97c56a996f57a17f857dbfbdfef03415fe8ccec5bd591",
+   "bytes": 1730
+  },
+  {
+   "path": "data/CO/municipality/bailey.jsonl",
+   "sha256": "32bec194d286f665c4307b76283987b080fa8d183407d1e0bccbaaaf574b9123",
+   "bytes": 2538
+  },
+  {
+   "path": "data/CO/municipality/bailey.csv",
+   "sha256": "632158d18d1f2fc7004851287fdf0dd220254fd575420e90d6455f34ba7b8c07",
+   "bytes": 1697
+  },
+  {
+   "path": "data/CO/municipality/fairplay.jsonl",
+   "sha256": "5be41881f9cd5bd57a7a46a3e18efef87a3e1e7d50dc3a071201bef2475888b8",
+   "bytes": 6029
+  },
+  {
+   "path": "data/CO/municipality/fairplay.csv",
+   "sha256": "a4bcdbef412f279aafefcf0d64f709dac27c96bd8d92bc4250e450cb47e5f36d",
+   "bytes": 3259
+  },
+  {
+   "path": "data/CO/municipality/berthoud.jsonl",
+   "sha256": "c4a770ae3a8b39e9342ae7b612e29185b40311275e68fc35ad123684a920cd6d",
+   "bytes": 2399
+  },
+  {
+   "path": "data/CO/municipality/berthoud.csv",
+   "sha256": "f1c15a151c1e397982bd5d429055a7e9e6889cf38443ec4af271e6826ea872ef",
+   "bytes": 1573
+  },
+  {
+   "path": "data/CO/municipality/westcliffe.jsonl",
+   "sha256": "c08603f9991a1af157ef428dc498a57a9600daf63412d57938502c3419a270ea",
+   "bytes": 2443
+  },
+  {
+   "path": "data/CO/municipality/westcliffe.csv",
+   "sha256": "eabb4eb3f61d96d3198161ef48105dc5f79abaf124f104ff36deca5cb52e6e0e",
+   "bytes": 1604
+  },
+  {
+   "path": "data/CO/municipality/delta.jsonl",
+   "sha256": "392a07aebb0a9b46632508207a9dd0d7597e00340354ab148e04152d4530ed83",
+   "bytes": 5725
+  },
+  {
+   "path": "data/CO/municipality/delta.csv",
+   "sha256": "df9a81947e4d7f711c76aa7cc7a4a0021c14d962c06a2b48e48be89ab7f7c6b0",
+   "bytes": 2953
+  },
+  {
+   "path": "data/CO/municipality/montrose.jsonl",
+   "sha256": "06d428fe8d135c1fbe3fd471f1ea986bccb71278df2fcc38edda11e6ecdf47eb",
+   "bytes": 7171
+  },
+  {
+   "path": "data/CO/municipality/montrose.csv",
+   "sha256": "1996e6ba36bb6348597ee658378b0760311b2f9ff0ecebc395286aabbe41c0c5",
+   "bytes": 3752
+  },
+  {
+   "path": "data/CO/municipality/divide.jsonl",
+   "sha256": "726e23107bdf641e1374a1c6cbb00e3633d5725a956bb1525b8aea7a2bfc9ba6",
+   "bytes": 2130
+  },
+  {
+   "path": "data/CO/municipality/divide.csv",
+   "sha256": "deb65ef2a42878f50f6023d3075803aff3be1f9d45e7289f3500ddb6ed544d39",
+   "bytes": 1295
+  },
+  {
+   "path": "data/CO/municipality/florissant.jsonl",
+   "sha256": "9acf770727cb3203a9eb7a19edabfa4e7b7dbff1eeb45f6af070c21011a2adaf",
+   "bytes": 1125
+  },
+  {
+   "path": "data/CO/municipality/florissant.csv",
+   "sha256": "ea91e79fff848a25452c312edbc4a9bdb80bcb30ba6dd330afc70254f3b6175d",
+   "bytes": 945
+  },
+  {
+   "path": "data/CO/municipality/alamosa.jsonl",
+   "sha256": "35edab7ddab074c314f26c63e2d3cfacff3394a750653f443b5b9426e1a044d9",
+   "bytes": 6842
+  },
+  {
+   "path": "data/CO/municipality/alamosa.csv",
+   "sha256": "d283928c3ff6fff6b928df2fa6c66b4e1f4e0c97e2ee1610e413e600aebd8c46",
+   "bytes": 3429
+  },
+  {
+   "path": "data/CO/municipality/la-jara.jsonl",
+   "sha256": "f300a4b05f463f69ba64fa8a850a2d0949c2027cd411e70da6dad1ea822b8ef9",
+   "bytes": 2293
+  },
+  {
+   "path": "data/CO/municipality/la-jara.csv",
+   "sha256": "1cea1945729da89ac36526b95d2b5f9fa5e741e578a36acbe60b93a9c7148d4c",
+   "bytes": 1466
+  },
+  {
+   "path": "data/CO/municipality/antonito.jsonl",
+   "sha256": "b18f4b6a28f420835d4a3bc670a62edfa3de746ccd84656d1857f137c3276c18",
+   "bytes": 2220
+  },
+  {
+   "path": "data/CO/municipality/antonito.csv",
+   "sha256": "f4c750926f90e2ad4cfe24f21e3072c4a291ae178ded461d064db1ef2c86131c",
+   "bytes": 1391
+  },
+  {
+   "path": "data/CO/municipality/capulin.jsonl",
+   "sha256": "050cff710c6fa934773beb9902bd330f215154c00f0c6e9ea077dd77beaa5ace",
+   "bytes": 1096
+  },
+  {
+   "path": "data/CO/municipality/capulin.csv",
+   "sha256": "a880c812d4ed136162830d6f13731837206010887d5a3bbbbe11774edf51cca1",
+   "bytes": 912
+  },
+  {
+   "path": "data/CO/municipality/la-veta.jsonl",
+   "sha256": "4dc4d52cc8c15a8027a37d70ac43c7161ac74938465d63511fcbb36ec701d8b2",
+   "bytes": 1029
+  },
+  {
+   "path": "data/CO/municipality/la-veta.csv",
+   "sha256": "1b60ba033d29c407b62886934189fc603df8ecb43eda70581f75b266b5b4a903",
+   "bytes": 849
+  },
+  {
+   "path": "data/CO/municipality/trinidad.jsonl",
+   "sha256": "ab236470b3612f7d5c68d8a9a2efef401e152f46c1fe36f9bfa51fcae680ec3e",
+   "bytes": 3457
+  },
+  {
+   "path": "data/CO/municipality/trinidad.csv",
+   "sha256": "2ab4210067f5ad9ce71c20b699fc6e812b7d26c0bc6048e70a58aaab8bd34297",
+   "bytes": 1985
+  },
+  {
+   "path": "data/CO/municipality/eads.jsonl",
+   "sha256": "1f165523bfabd60fb07429800d092e7ca6dc02e59911b85f048084a84bbeceb3",
+   "bytes": 2292
+  },
+  {
+   "path": "data/CO/municipality/eads.csv",
+   "sha256": "5c38dc7e6591fa0159473cd3f53787f073079eab77308844bd3ff125c79e739d",
+   "bytes": 1461
+  },
+  {
+   "path": "data/CO/municipality/burlington.jsonl",
+   "sha256": "99a026613124d2a946d9def1a4fb78ff49ed77d2cbe42b0d7365eb65a65eb61a",
+   "bytes": 1208
+  },
+  {
+   "path": "data/CO/municipality/burlington.csv",
+   "sha256": "37df793d7eb1ef9b29680639ea750150ae9896e3eb3559de6c060fcef6a80160",
+   "bytes": 1028
+  },
+  {
+   "path": "data/CO/municipality/limon.jsonl",
+   "sha256": "28ae0e0b48f3b0b002a16546cb132b67a4a31cc928be6011f0e95e41dac8c63c",
+   "bytes": 2258
+  },
+  {
+   "path": "data/CO/municipality/limon.csv",
+   "sha256": "ee9766a31bc7b4503c83b147425cdd207a81cf8691c638c9bf91ea7ec6cc706d",
+   "bytes": 1429
+  },
+  {
+   "path": "data/CO/municipality/hugo.jsonl",
+   "sha256": "ccaa3c1455055244049c6fd830ae32da79d6bac68ff196806c4af385ea149513",
+   "bytes": 1101
+  },
+  {
+   "path": "data/CO/municipality/hugo.csv",
+   "sha256": "b55803e0ccd358e242f1eedb198b990c8921a45ce2f69bae48ab25f54a9beb20",
+   "bytes": 921
+  },
+  {
+   "path": "data/CO/municipality/akron.jsonl",
+   "sha256": "ce909984d71342299887444b393b5a28904f886c8013157f72ca8dc790d7d43d",
+   "bytes": 1136
+  },
+  {
+   "path": "data/CO/municipality/akron.csv",
+   "sha256": "423968ffcf76b563ff97044b66c62f6434c0d23153ac7d99a4a7aaeb46e42459",
+   "bytes": 958
+  },
+  {
+   "path": "data/CO/municipality/haxtun.jsonl",
+   "sha256": "dd6b05ebceda5318b1db4718b3a7d9adbfccbdddc0e325dc77c1ac0b8324bb5d",
+   "bytes": 1121
+  },
+  {
+   "path": "data/CO/municipality/haxtun.csv",
+   "sha256": "37c8fd923500e33f1f8b70de63c07a528083f0b3b54022b5a16c4ab96c120ef6",
+   "bytes": 941
+  },
+  {
+   "path": "data/CO/municipality/basalt.jsonl",
+   "sha256": "d4ef0e918556abc95a28db03776d827a90af73f2d3d79de8586eeee9afbaf0e9",
+   "bytes": 1054
+  },
+  {
+   "path": "data/CO/municipality/basalt.csv",
+   "sha256": "251a9e673c0cd186756d950192ca61ed6c18a31544392c24bfeeab9a631a1966",
+   "bytes": 872
+  },
+  {
+   "path": "data/CO/municipality/glenwood-springs.jsonl",
+   "sha256": "80484f4333bad24756ce2defeed11a910f05eb891827a20d85eee719c7f13d42",
+   "bytes": 1080
+  },
+  {
+   "path": "data/CO/municipality/glenwood-springs.csv",
+   "sha256": "d541fec4378520a4298834fd10f6ddf34616c5caa7d492eabc7d9b56bfbf373b",
+   "bytes": 898
+  },
+  {
+   "path": "data/CO/municipality/holly.jsonl",
+   "sha256": "9c6a8a3994014693ba6ad1c26ef64ba0ef47ad21f5d80bbf5ebbdf69db3f5543",
+   "bytes": 1195
+  },
+  {
+   "path": "data/CO/municipality/holly.csv",
+   "sha256": "7ad8fb68b85a152fac8e7f38dd5a00277a1c1684b29e6f26a2519eeec096e0fe",
+   "bytes": 1015
+  },
+  {
+   "path": "data/CO/municipality/wiley.jsonl",
+   "sha256": "d8a736ce968db7440393276a48065caec9ef2cf36dbb8394acfaa160daa006a0",
+   "bytes": 1203
+  },
+  {
+   "path": "data/CO/municipality/wiley.csv",
+   "sha256": "21d5fcc843f39d9126bcaeaf9e493d163603a48fc7300d83abf36b330faae9e5",
+   "bytes": 1023
+  },
+  {
+   "path": "data/CO/municipality/nederland.jsonl",
+   "sha256": "da7db211daf5f1b0f5350b09c8769305b13b9f650d13dca24feb5cab4cdc6f3a",
+   "bytes": 4602
+  },
+  {
+   "path": "data/CO/municipality/nederland.csv",
+   "sha256": "639ea2ef1606e317b9f3cbc87a1d5135f5285a1c8c0b21fbe815aa11d4bf708c",
+   "bytes": 2473
+  },
+  {
+   "path": "data/CO/municipality/guffey.jsonl",
+   "sha256": "0c81e023151cd858ca8d538acf729575d6b4635f396ee050f107755fb5130621",
+   "bytes": 1145
+  },
+  {
+   "path": "data/CO/municipality/guffey.csv",
+   "sha256": "35f96e39d5fe3740d6a336eb2cc92aac02a39e92783d6b439df4e7f9f5f9b3dd",
+   "bytes": 959
+  },
+  {
+   "path": "data/CO/municipality/lake-george.jsonl",
+   "sha256": "6773091e2be59d5858cece9870b16f64f4b29595b148647546131b591196ce63",
+   "bytes": 1136
+  },
+  {
+   "path": "data/CO/municipality/lake-george.csv",
+   "sha256": "b7031d7bd482276d504d8b0a625cef11ad1a0c42047375ed079e941dd1066a7a",
+   "bytes": 956
+  },
+  {
+   "path": "data/CO/municipality/meeker.jsonl",
+   "sha256": "10fe78984ff11eef8993e4a1c773b7b1a0e398f9e07972c01dc1b8e8acab9a67",
+   "bytes": 1163
+  },
+  {
+   "path": "data/CO/municipality/meeker.csv",
+   "sha256": "ab072b6edbf20fa0c472ac6674931c14a99ac2452380ad919ef9f57a34ec9a70",
+   "bytes": 981
+  },
+  {
+   "path": "data/CO/municipality/saguache.jsonl",
+   "sha256": "b68d10219af9d2234094d7ca60b47e1075520d2233a4a4d96f567d3effdf7dd4",
+   "bytes": 1137
+  },
+  {
+   "path": "data/CO/municipality/saguache.csv",
+   "sha256": "2196b7a492c630fe657f3b79a6d892b54681a105e8a6ec3d6e57c3d4744c68cd",
+   "bytes": 955
+  },
+  {
+   "path": "data/CO/municipality/crestone.jsonl",
+   "sha256": "6517d24b5a0edf7a2adb8b8ecbff3f6e95f7c3b28843d0185f369d5a0ac57a01",
+   "bytes": 1101
+  },
+  {
+   "path": "data/CO/municipality/crestone.csv",
+   "sha256": "cb4a705fa964844692da9b9bf1f26c8e57f59b8a4356de4fb067a79f0aaf1f0e",
+   "bytes": 917
+  },
+  {
+   "path": "data/CO/municipality/ouray.jsonl",
+   "sha256": "560e7fa9d924d7d6c7ef84c3541a1b03b09587c362c7e907d3532ca2669da790",
+   "bytes": 1106
+  },
+  {
+   "path": "data/CO/municipality/ouray.csv",
+   "sha256": "a16b77e4c7cab45d196246fb20cd3c404b24b812d4b25266056a6ac86dcdc396",
+   "bytes": 926
+  },
+  {
+   "path": "data/CO/municipality/ridgway.jsonl",
+   "sha256": "315a45d816630f498ee1606273239371d05cfbfccb6d2c272f6386f6945dce21",
+   "bytes": 1107
+  },
+  {
+   "path": "data/CO/municipality/ridgway.csv",
+   "sha256": "b59416bfd2e744252662e9312ffc83e7234e644e77b21d0afbc3df803122faba",
+   "bytes": 923
+  },
+  {
+   "path": "data/CO/municipality/telluride.jsonl",
+   "sha256": "99ff924488ce1a7fc049b777f2ec6e12c3550d8ba251f245d5bb1ab83340a841",
+   "bytes": 2480
+  },
+  {
+   "path": "data/CO/municipality/telluride.csv",
+   "sha256": "c02c2946f195e62d02b63c807c80f0bdab514c639c51b571bff7fa0bde523f05",
+   "bytes": 1639
+  },
+  {
+   "path": "data/CO/municipality/dolores.jsonl",
+   "sha256": "059a3a6a7e53206e87e5d3dbfc263fe94072d4efb17d95eea370ca313a479ba3",
+   "bytes": 1115
+  },
+  {
+   "path": "data/CO/municipality/dolores.csv",
+   "sha256": "8965e572af614d3e0e64d67c8d0882c9337b3ea5218427ef03bd7abc79039940",
+   "bytes": 935
+  },
+  {
+   "path": "data/CO/municipality/center.jsonl",
+   "sha256": "6a9ecd772777ed0b15fe6e81a8159a489b7283b3486d2b29e8eaefb41eca71d8",
+   "bytes": 2276
+  },
+  {
+   "path": "data/CO/municipality/center.csv",
+   "sha256": "fe18d18d56ff5dea938381d1571e45afdc690ce081ffea00849b8f5cd8498a06",
+   "bytes": 1451
+  },
+  {
+   "path": "data/CO/municipality/monte-vista.jsonl",
+   "sha256": "6df17b803ddc98b6a2b1f28459162156958bb016b8ea3f1e2b73f1c1e5c4a9e3",
+   "bytes": 3428
+  },
+  {
+   "path": "data/CO/municipality/monte-vista.csv",
+   "sha256": "902f3d207007c557ed29acb5e2f8a1a565e9a4a60d60ea7d67053e48379df087",
+   "bytes": 1954
+  },
+  {
+   "path": "data/CO/municipality/san-luis.jsonl",
+   "sha256": "3f4f5bb6bd76ad48ca7e3fe0be532c2dfe687ca7c78718b24cff63d0aabb9578",
+   "bytes": 3384
+  },
+  {
+   "path": "data/CO/municipality/san-luis.csv",
+   "sha256": "94fda25807653e26757cbcc7effc580a4e34de728bdae4d47f3952134d148ddf",
+   "bytes": 1914
+  },
+  {
+   "path": "data/CO/municipality/la-junta.jsonl",
+   "sha256": "1dbe180b8dc5dcfc21af11fdb6dc49cac2c47751d630e68b0461905c6bc91b66",
+   "bytes": 5750
+  },
+  {
+   "path": "data/CO/municipality/la-junta.csv",
+   "sha256": "89116ee1f0518c00776cf4805f8cbf16b27c95e7fdcc2efee235e3e81221c011",
+   "bytes": 2980
+  },
+  {
+   "path": "data/CO/municipality/las-animas.jsonl",
+   "sha256": "d4629844278b988d103a36eb381745e0f489cce512b4669cb9b69dbd4459095a",
+   "bytes": 3698
+  },
+  {
+   "path": "data/CO/municipality/las-animas.csv",
+   "sha256": "072e866130de7738638f2ed01f684847d2b31d73d566c1a0618d2eb2cd1e0089",
+   "bytes": 2226
+  },
+  {
+   "path": "data/CO/municipality/moffat.jsonl",
+   "sha256": "9c31d0aee006fbc9f43dcd221b7cd7335d4e7ebb0f8708f082be709345b7ee58",
+   "bytes": 1162
+  },
+  {
+   "path": "data/CO/municipality/moffat.csv",
+   "sha256": "0a247197d69229d7fdceafbdcea689bcb654a36b45a62366e139036753558af7",
+   "bytes": 978
+  },
+  {
+   "path": "data/CO/municipality/rocky-ford.jsonl",
+   "sha256": "8a5708843c95fb418a40c2f559dd9c6b4b3d2e38f8e1ea2c181a8044ec177a08",
+   "bytes": 4522
+  },
+  {
+   "path": "data/CO/municipality/rocky-ford.csv",
+   "sha256": "d6043fef8a1dc343f77d78c1881a87aeb1c1bc471b60c4fdc1f0e4aa0e0d4d38",
+   "bytes": 2401
+  },
+  {
+   "path": "data/CO/municipality/canon-city.jsonl",
+   "sha256": "5ec6c336696f53c7adc05f3907a96616a4bf6ce3343bc28a4f9aad80dae54587",
+   "bytes": 3422
+  },
+  {
+   "path": "data/CO/municipality/canon-city.csv",
+   "sha256": "a5ab97c91fd121418b8536c75fb86317610c507dd351fa3b4a0aa1ac484ecbdd",
+   "bytes": 1948
+  },
+  {
+   "path": "data/CO/municipality/ordway.jsonl",
+   "sha256": "0907333d1c171ed5fa28f138b246dc317090bba689e1933eb376924753494da8",
+   "bytes": 2277
+  },
+  {
+   "path": "data/CO/municipality/ordway.csv",
+   "sha256": "a31b0de9c260cb49b81f4432cafc71fc87ec774020468a2dc7a68e359b6ceb76",
+   "bytes": 1450
+  },
+  {
+   "path": "data/CO/municipality/julesburg.jsonl",
+   "sha256": "ccedaad4567e56e2fb47f81d6dfe2ba9d9518e2dd7408bdc5abde80c67b5d1eb",
+   "bytes": 1259
+  },
+  {
+   "path": "data/CO/municipality/julesburg.csv",
+   "sha256": "86caebb03eaf28064877df3440fd41d59020a5f39dba37e678a2c0e5b80f53f0",
+   "bytes": 1079
+  },
+  {
+   "path": "data/CO/municipality/yuma.jsonl",
+   "sha256": "7856632d78a6c9d7a79501603369b5fde68bdc1051ffbe09fdf3279c10b780c2",
+   "bytes": 1082
+  },
+  {
+   "path": "data/CO/municipality/yuma.csv",
+   "sha256": "13c208015f85333a1bc6bb7b32bea4f63b860636c2dc91dc372e41cb0365f350",
+   "bytes": 902
+  },
+  {
+   "path": "data/CO/municipality/fort-morgan.jsonl",
+   "sha256": "c925f825b75d90effa530c0e38b335a5a5bd0b5b43f2e7f930554f6acb8e0c19",
+   "bytes": 2459
+  },
+  {
+   "path": "data/CO/municipality/fort-morgan.csv",
+   "sha256": "c741e9d00c208bed5d0940f7f08e9982ca14a7cbdfb067a42097ced1c8c54a12",
+   "bytes": 1634
+  },
+  {
+   "path": "data/CO/municipality/elbert.jsonl",
+   "sha256": "8f760d165ba318df9ca5b7da6c72140da14301835182afe0df696a10763ab678",
+   "bytes": 1143
+  },
+  {
+   "path": "data/CO/municipality/elbert.csv",
+   "sha256": "8e0d1281164ee7f520f4f0337803abf6bffc2be684feef8e0ba0928cd67b79d0",
+   "bytes": 963
+  },
+  {
+   "path": "data/CO/municipality/elizabeth.jsonl",
+   "sha256": "88c4fab6be3c149767df570a8320ccc651bbbc3804abe1df919b0f2e0dd120e4",
+   "bytes": 1168
+  },
+  {
+   "path": "data/CO/municipality/elizabeth.csv",
+   "sha256": "97437d5a7de7d7d6efa7502bcd736c591ab6b155c7ffc0dec20b5ca3e9f30591",
+   "bytes": 988
+  },
+  {
+   "path": "data/CO/municipality/simla.jsonl",
+   "sha256": "f3bce783f8018a7b8e9efc47e37f8dc6bb43cebf6085d27b4c018f2b735e6c25",
+   "bytes": 1136
+  },
+  {
+   "path": "data/CO/municipality/simla.csv",
+   "sha256": "a76ca05691d14bf4c1e6303d839299ceec907eea3cb68d9bf4de269a318dc39b",
+   "bytes": 956
+  },
+  {
+   "path": "data/CO/municipality/estes-park.jsonl",
+   "sha256": "c9330948cddb7897bb6c800050f7628e26ae890e22e0a5ef3c91bccd0ee5b3bf",
+   "bytes": 3404
+  },
+  {
+   "path": "data/CO/municipality/estes-park.csv",
+   "sha256": "ea5a8f18e81aaa7e4f46766e78b37077034f3b8ddb3bc3ed256069a15ab47e85",
+   "bytes": 1916
+  },
+  {
+   "path": "data/CO/municipality/frederick.jsonl",
+   "sha256": "319567f6bb4e0eb049f4be9b3e3eb306bb756b1c59b079e980ac769b43a7c89b",
+   "bytes": 1239
+  },
+  {
+   "path": "data/CO/municipality/frederick.csv",
+   "sha256": "0e3bd8fb29df09a24daed5686c3065ff0eb23ac0113065e28c7c9c028b2b89c7",
+   "bytes": 1061
+  },
+  {
+   "path": "data/CO/municipality/colo-city.jsonl",
+   "sha256": "b7fdbbc43976161280c31a2c891e02dfe3ab656a4b65e6734970fcbc1f7a9aad",
+   "bytes": 1145
+  },
+  {
+   "path": "data/CO/municipality/colo-city.csv",
+   "sha256": "3c68289454876763c44979aab12a4ffb42c0a4b51e148884c86618e80a2a6ef1",
+   "bytes": 963
+  },
+  {
+   "path": "data/CO/municipality/pueblo-west.jsonl",
+   "sha256": "14072aeebdc847cadeb96b1f1f56150ef7968b0d9af4b01bc0931e43b15f64da",
+   "bytes": 1147
+  },
+  {
+   "path": "data/CO/municipality/pueblo-west.csv",
+   "sha256": "975c94d6fa2e38c231344e81c61635b521ca27069bbf4726c48207b3696c70b2",
+   "bytes": 965
+  },
+  {
+   "path": "data/CO/municipality/craig.jsonl",
+   "sha256": "efbfb768769997fe9107eeaecee28614f75585e59b192eef0889212d47d90744",
+   "bytes": 2559
+  },
+  {
+   "path": "data/CO/municipality/craig.csv",
+   "sha256": "ad638b5e0c14adf3b789bb87e94d3398c62489ff9f79d8302f7f278a4ba4f23e",
+   "bytes": 1738
+  },
+  {
+   "path": "data/CO/municipality/frisco.jsonl",
+   "sha256": "9bc2ef9fee363770b5f9d5b8723b0817960ef657b96119e83b09a38820c89250",
+   "bytes": 11058
+  },
+  {
+   "path": "data/CO/municipality/frisco.csv",
+   "sha256": "80aceecd18883b6295215588f5a6a6d922c9ec470ba323848673448627d42145",
+   "bytes": 5686
+  },
+  {
+   "path": "data/CO/municipality/breckenridge.jsonl",
+   "sha256": "0319ae089c12464973f1a2a87a2d1b513e7063a88bb6a91a01333d6d3a56d85b",
+   "bytes": 8683
+  },
+  {
+   "path": "data/CO/municipality/breckenridge.csv",
+   "sha256": "fd230d246f3ad5a26da46d0eb3606f61351aa993d19042f388f09fe1081b81da",
+   "bytes": 4597
+  },
+  {
+   "path": "data/CO/municipality/silverthorne.jsonl",
+   "sha256": "297f8f59793205aef7372a2e70f426506c65a495589ebed6ef62db660e6e0322",
+   "bytes": 3727
+  },
+  {
+   "path": "data/CO/municipality/silverthorne.csv",
+   "sha256": "86cb5b2caea9a3dc770f8a4e4bfd8f0b23079df164f3de45f206a11c7a0ef994",
+   "bytes": 2241
+  },
+  {
+   "path": "data/CO/municipality/dillon.jsonl",
+   "sha256": "decd873121ece99670d35d7098d7a8885e66d14117fd7f02bd7f27507c862d51",
+   "bytes": 5004
+  },
+  {
+   "path": "data/CO/municipality/dillon.csv",
+   "sha256": "cbd5326805b0f1b9f207132fc19d44147fe65c020725719ba844c7c6acf3dd63",
+   "bytes": 2883
+  },
+  {
+   "path": "data/CO/municipality/florence.jsonl",
+   "sha256": "ae94d4a7cec9c6e8a6f03d9d6a8f4654ff5a1ce10983350cf6940dc122fa34f5",
+   "bytes": 1100
+  },
+  {
+   "path": "data/CO/municipality/florence.csv",
+   "sha256": "3f326a744bc93222fa11b5d2dfd4e4700fbc3cd47a1744d699ac5993bc529a1b",
+   "bytes": 914
+  },
+  {
+   "path": "data/CO/municipality/penrose.jsonl",
+   "sha256": "fb69d45f7efce2b2d232635186881af55260575134249f1c831ea19f8a4022db",
+   "bytes": 1142
+  },
+  {
+   "path": "data/CO/municipality/penrose.csv",
+   "sha256": "a723cd4c1307b3978eaa38b03d5a91b44154f2697ce94e3737f08f5389982751",
+   "bytes": 962
+  },
+  {
+   "path": "data/CO/municipality/silverton.jsonl",
+   "sha256": "8d18383d671969feb126c4fae7c9ea5fbb40ce4cb51a914567c79ecf010b24f1",
+   "bytes": 1114
+  },
+  {
+   "path": "data/CO/municipality/silverton.csv",
+   "sha256": "caea976c968d816398ecda32a69a579983886df232b57f1615727cd47c6bccce",
+   "bytes": 932
+  },
+  {
+   "path": "data/CO/municipality/oak-creek.jsonl",
+   "sha256": "4511390e6785303704e55c794957f344aa6f1ade06b993cab0ad9759c122758d",
+   "bytes": 1211
+  },
+  {
+   "path": "data/CO/municipality/oak-creek.csv",
+   "sha256": "264c0a765873df7b43241b44bf77e5e5a641d00089775a67d4ea4f57241602ec",
+   "bytes": 1025
+  },
+  {
+   "path": "data/CO/municipality/yampa.jsonl",
+   "sha256": "c5daf3b3a219b3d0ac702aed228220f1f93c17b4200eb483446f71ab22698d58",
+   "bytes": 1205
+  },
+  {
+   "path": "data/CO/municipality/yampa.csv",
+   "sha256": "fc32ef616ae20a874bbed9de00ea0a2ad879fb28692a635058232c0020ecf050",
+   "bytes": 1023
+  },
+  {
+   "path": "data/CO/municipality/louisville.jsonl",
+   "sha256": "bb138d8ecdd268cefc164166e187edd18b4770e19080722f6fbda075952ddd47",
+   "bytes": 6998
+  },
+  {
+   "path": "data/CO/municipality/louisville.csv",
+   "sha256": "172e7224c50d24dbbe343e8a6271ed037e83fdf75bb06c47a62a5db37946d00c",
+   "bytes": 3542
+  },
+  {
+   "path": "data/CO/municipality/mancos.jsonl",
+   "sha256": "d405f6f9d558a1a48d571ded27b34ae1ac003ef9a22e0923c25849642801d217",
+   "bytes": 1139
+  },
+  {
+   "path": "data/CO/municipality/mancos.csv",
+   "sha256": "ee9264b25dfcd86de71ac2007b598389714de9efe67bb4468beb7fbe9f5abfd9",
+   "bytes": 955
+  },
+  {
+   "path": "data/CO/municipality/norwood.jsonl",
+   "sha256": "c79c48389fb51b78b6dc37f3552a7e12fd4302e9317b9889de9709967713980c",
+   "bytes": 1220
+  },
+  {
+   "path": "data/CO/municipality/norwood.csv",
+   "sha256": "99ed5744578543f8f478294c573007ef8be57f82c051193bae4a49b872d3996d",
+   "bytes": 1036
+  },
+  {
+   "path": "data/CO/municipality/gardner.jsonl",
+   "sha256": "7634be6d4555edc94c6b263ff0635185e038ab77e91ff630447fc0450cfa0803",
+   "bytes": 1044
+  },
+  {
+   "path": "data/CO/municipality/gardner.csv",
+   "sha256": "c3880d509accb6a29147fe5bcc793a9d095793125e8fd61b0a840793e50a72ac",
+   "bytes": 864
+  },
+  {
+   "path": "data/CO/municipality/dove-creek.jsonl",
+   "sha256": "c0f373ee358f7b06502c996c675be561f0e2195c68de311ca87abdef13773f13",
+   "bytes": 1267
+  },
+  {
+   "path": "data/CO/municipality/dove-creek.csv",
+   "sha256": "870eb2096708236b963877abfcd9bf2896724868e3992f8c8ebf5a097ba0adfb",
+   "bytes": 1085
+  },
+  {
+   "path": "data/CO/municipality/strasburg.jsonl",
+   "sha256": "3301923e65abf212a04eb98f30dd29f4e2c93b2b7734597fd0486923e2135dba",
+   "bytes": 1060
+  },
+  {
+   "path": "data/CO/municipality/strasburg.csv",
+   "sha256": "857cd64c34bd39e5b0b85d552c08eadffa649f9169c5a6fe10b9881f121ba187",
+   "bytes": 878
+  },
+  {
+   "path": "data/CO/municipality/loveland.jsonl",
+   "sha256": "072f42b03f607bbe72c1c8ea678871d29d441da278fe798d02c6a4e04427b06b",
+   "bytes": 5994
+  },
+  {
+   "path": "data/CO/municipality/loveland.csv",
+   "sha256": "687cce6dcebd001648c803edb02d7f6372239d3344fb3cf3878c8589dcedb54d",
+   "bytes": 3221
+  },
+  {
+   "path": "data/CO/municipality/windsor.jsonl",
+   "sha256": "c1266df1cc364080e1d3be37b8e69dbc2152fab09ccef3059d0b8aa4b69034e6",
+   "bytes": 1118
+  },
+  {
+   "path": "data/CO/municipality/windsor.csv",
+   "sha256": "008177c9323eb595a1021fabd33757a8c0068c93f406429b6a53b190485c5e07",
+   "bytes": 938
+  },
+  {
+   "path": "data/CO/municipality/countywide.jsonl",
+   "sha256": "64dda4ed3d9b161c4b5b066378a9b4ccd9b1c15ba2315e4920494bf291c841b9",
+   "bytes": 46023
+  },
+  {
+   "path": "data/CO/municipality/countywide.csv",
+   "sha256": "d523cc915a7f267da45f38df4ce1a8237ab68197079b264e01b71480b96437fe",
+   "bytes": 20857
+  },
+  {
+   "path": "data/CO/municipality/northglenn.jsonl",
+   "sha256": "bfb5060a7d1e2db0adf355d1fc39e2e7d4dda8afd4ac7ee86bbd7d255d1d9dfa",
+   "bytes": 3644
+  },
+  {
+   "path": "data/CO/municipality/northglenn.csv",
+   "sha256": "3455e65f2ab82c2a25b3cd2445afe7dcaa868e7d4f8adcd24182afd7e50fd3cb",
+   "bytes": 2157
+  },
+  {
+   "path": "data/CO/municipality/lyons.jsonl",
+   "sha256": "8ad9cb9c7eef4573185e99042825f834e1ff49ea5a60499aaf6e811eabc575c2",
+   "bytes": 3469
+  },
+  {
+   "path": "data/CO/municipality/lyons.csv",
+   "sha256": "a7fbe0e4df5218bcdd9848870fc4e64d16a3805405d7029fe54602bed6d9a83b",
+   "bytes": 1982
+  },
+  {
+   "path": "data/CO/area-wide.jsonl",
+   "sha256": "469bfc413b67536aeaab81d06dc36ce0567b5b916cae9552f39e0cbe4ad0bf01",
+   "bytes": 20928
+  },
+  {
+   "path": "data/CO/area-wide.csv",
+   "sha256": "6086cd1a3ff0d221c1088cbc4b36fb88b25170353908d3fe90948b34d1604789",
+   "bytes": 9280
+  },
+  {
+   "path": "releases/1.2.0/changelog.jsonl",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  }
+ ]
+}

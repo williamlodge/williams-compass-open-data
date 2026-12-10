@@ -12,7 +12,7 @@ Free, open, machine-readable data about community resources (food, shelter, heal
 | Dataset | Records | Formats | Licence | Status |
 |---|---|---|---|---|
 | Colorado public places: parks, playgrounds, pools, splash pads, dog parks (Boulder and Denver) | 382 | GeoJSON, CSV, JSON | Each record keeps its source licence: City of Boulder CC0 1.0; City and County of Denver CC BY 3.0 | **Published** in [`data/CO/places/`](data/CO/places/) |
-| Colorado community resource listings (food, shelter, health, benefits …) | 972 | GeoJSON, CSV, JSON, JSONL by state, county and city | Pending the owner's licence decision ([`DATA_LICENSE.md`](DATA_LICENSE.md)) | **Built and validated, not yet released.** Use the [live API](docs/API.md) meanwhile |
+| Colorado community resource listings (food, shelter, health, benefits …) | 972 | GeoJSON, CSV, JSON, JSONL for the state; JSONL and CSV by county, city and area-wide | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | **Published** in [`data/CO/`](data/CO/) (release 1.2.0) |
 
 Only data whose licence allows redistribution is placed in this repository. Datasets that a publisher shares under "use constraints" without an open licence (for example Denver's library, recreation-center, park and trail layers) are shown on the Williams Compass map but are **not** redistributed here.
 
@@ -28,7 +28,7 @@ Every record says how far it has been checked. Research from a public source is 
 | `source_only` | Taken from the provider's or a government web page. Nobody has checked it since |
 | `official_open_data` | (places) Location from the government's own dataset. Not checked in person |
 
-As of the 2026-12-10 build: 961 listings `source_only`, 11 `automated_check`, 0 `person_checked`. **Always call before you travel:** hours and space change.
+In release 1.2.0 (2026-12-10): 961 listings `source_only`, 11 `automated_check`, 0 `person_checked`. **Always call before you travel:** hours and space change.
 
 ## Repository layout
 

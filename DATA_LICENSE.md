@@ -15,14 +15,14 @@ The City and County of Denver also states that its data is provided as-is, with 
 
 Datasets shared only under "use constraints" without an open licence are **not** published here, even though the Williams Compass map shows them. These include Denver's libraries, recreation centers, parks, park restrooms, trails and landmarks layers.
 
-## Community resource listings (`data/<STATE>/<ST>.*`): decision pending
+## Community resource listings (`data/<STATE>/<ST>.*`, `county/`, `municipality/`, `area-wide.*`): CC BY 4.0
 
-The listings are built and validated (972 Colorado listings at the 2026-12-10 build) but not yet released. The project owner must first choose the licence for the compiled dataset; the release tooling refuses to publish until `releases/LICENCE_DECISION.json` records that decision and a named approver. The proposal is **CC BY 4.0** for the compilation, with each record keeping its own `source` attribution. Until then, use the free [public API](docs/API.md).
+The compiled listings are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), decided by the project owner on 2026-12-10 (`releases/LICENCE_DECISION.json`). You may share and adapt them, including commercially, if you give credit: "Williams Compass Open Data" with a link to this repository. See [`ATTRIBUTION.md`](ATTRIBUTION.md).
 
-Rules that apply whatever licence is chosen:
+Rules for the listings:
 - Each record names its source (`source.url`, `source.type`) and its verification status (`verification`).
 - Facts (names, addresses, phone numbers, hours, eligibility) are taken from provider pages and government sources. Long descriptive text copied from provider pages is **not** included.
-- Records from third-party open datasets carry that dataset's licence in `source.licence`. Share-alike sources (for example ODbL) stay out of the main dataset unless the chosen licence is compatible.
+- Records from third-party open datasets carry that dataset's licence in `source.licence`. Share-alike sources (for example ODbL) stay out of the main dataset.
 - Restricted directories (211, food bank locators, commercial directories) are never a source.
 
 ## Code, schemas and documentation
