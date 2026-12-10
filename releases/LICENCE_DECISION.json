@@ -1,0 +1,10 @@
+{
+  "decision": "Release the compiled Williams Compass community resource listings under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "applies_to": "data/<STATE>/<ST>.*, data/<STATE>/county/, data/<STATE>/municipality/, data/<STATE>/area-wide.* (resource listings). Places keep their own source licences (see DATA_LICENSE.md).",
+  "attribution": "Williams Compass Open Data (https://github.com/williamlodge/williams-compass-open-data), plus each record's source where its licence requires it.",
+  "decided_by": "William Lodge, founder, Williams Compass (project owner)",
+  "decided_on": "2026-12-10",
+  "conditions": ["Facts only: no long descriptive text copied from provider pages", "Confidential locations withheld", "Restricted directories never a source", "Verification status shown on every record"]
+}
