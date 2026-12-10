@@ -59,6 +59,18 @@ const { rows } = await pool.query(`
     LEFT JOIN service_verification_state vs ON vs.service_id = s.id
    WHERE s.status = 'published'
    ORDER BY s.id`);
+// Who it serves (platform migration 0018): public views only. Before 0018 these fields are simply left out.
+const popBy = new Map(), reqBy = new Map();
+if ((await pool.query("SELECT to_regclass('public.public_service_populations') t")).rows[0].t) {
+  for (const p of (await pool.query(`SELECT service_id, population_slug, relationship, age_min, age_max, verification_status, verified_at
+      FROM public_service_populations WHERE verification_status IN ('awaiting_verification','verified','disputed') ORDER BY service_id, population_slug`)).rows)
+    (popBy.get(p.service_id) || popBy.set(p.service_id, []).get(p.service_id)).push({ id: p.population_slug, relationship: p.relationship,
+      age_min: p.age_min ?? null, age_max: p.age_max ?? null, verification: p.verification_status, verified_on: day(p.verified_at) });
+  for (const q of (await pool.query(`SELECT service_id, kind, text_en, text_es, age_min, age_max, verification_status
+      FROM public_service_eligibility_requirements WHERE verification_status IN ('awaiting_verification','verified','disputed') ORDER BY service_id, kind`)).rows)
+    (reqBy.get(q.service_id) || reqBy.set(q.service_id, []).get(q.service_id)).push({ kind: q.kind, text: q.text_en, text_es: q.text_es || null,
+      age_min: q.age_min ?? null, age_max: q.age_max ?? null, verification: q.verification_status });
+}
 await pool.end();
 
 const recs = [], dropped = {};
@@ -88,6 +100,8 @@ for (const r of rows) {
     source: { url: url(r.primary_url), type: r.source_type === "gov_site" ? "government_website" : "provider_website", licence: null,
       attribution: null, fetched_at: r.fetched_at ? new Date(r.fetched_at).toISOString() : null },
     updated_at: new Date(r.updated_at).toISOString() };
+  if (popBy.has(r.id)) rec.populations = popBy.get(r.id);
+  if (reqBy.has(r.id)) rec.eligibility_requirements = reqBy.get(r.id);
   if (r.confidential) drop("location_withheld(kept, no address)");
   const errs = [...check(rec, SCHEMA), ...safety(rec)];
   if (errs.length) { drop("failed_validation"); console.error(rec.id, errs.slice(0, 3).join("; ")); continue; }

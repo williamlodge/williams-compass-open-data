@@ -38,6 +38,7 @@ In release 1.2.0 (2026-12-10): 961 listings `source_only`, 11 `automated_check`,
 | `data/places-manifest.json` | Counts, datasets, licences and checksums for the places files |
 | `schema/resource.schema.json` | JSON Schema (2020-12) for one resource listing (v1.1.0) |
 | `schema/place.schema.json` | JSON Schema for one public place (v1.1.0) |
+| `schema/populations.json` · `schema/population.schema.json` · `docs/POPULATIONS.md` | Who-it-serves taxonomy (stable ids, English and Spanish labels) and the optional `populations` / `eligibility_requirements` fields. Not listed never means open to everyone. |
 | `docs/SCHEMA.md` · `docs/VERIFICATION.md` · `docs/PLACES.md` | Field documentation, verification rules, places and their licences |
 | `docs/API.md` · `api/openapi.yaml` | The live public API (OpenAPI 3.1) |
 | `docs/NATIONWIDE.md` | How data for any US state is organized and added |
