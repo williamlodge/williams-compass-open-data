@@ -347,6 +347,136 @@
     "updated_at": {
       "type": "string",
       "format": "date-time"
+    },
+    "populations": {
+      "type": "array",
+      "maxItems": 12,
+      "description": "Who the service serves (see docs/POPULATIONS.md). Optional. An empty or missing list means NOT LISTED, never open to everyone. Never inferred from the name or category.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "relationship",
+          "verification"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "everyone",
+              "men",
+              "women",
+              "families",
+              "youth",
+              "seniors",
+              "veterans",
+              "disability",
+              "survivors",
+              "lgbtq",
+              "immigrants",
+              "native"
+            ]
+          },
+          "relationship": {
+            "enum": [
+              "open_to_everyone",
+              "designed_for",
+              "restricted_to",
+              "welcoming"
+            ]
+          },
+          "age_min": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 120
+          },
+          "age_max": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 120
+          },
+          "verification": {
+            "enum": [
+              "awaiting_verification",
+              "verified",
+              "disputed"
+            ],
+            "description": "verified = a person confirmed it (method and date recorded). awaiting_verification = from the provider's own words, not yet checked."
+          },
+          "verified_on": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        }
+      }
+    },
+    "eligibility_requirements": {
+      "type": "array",
+      "maxItems": 40,
+      "description": "Other rules (age, residency, income, appointment, referral, documents, enrollment, other) in the provider's own words. Optional.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "text",
+          "verification"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "age",
+              "residency",
+              "income",
+              "appointment",
+              "referral",
+              "documents",
+              "enrollment",
+              "other"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "text_es": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 2000
+          },
+          "age_min": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "age_max": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "verification": {
+            "enum": [
+              "awaiting_verification",
+              "verified",
+              "disputed"
+            ],
+            "description": "verified = a person confirmed it (method and date recorded). awaiting_verification = from the provider's own words, not yet checked."
+          }
+        }
+      }
     }
   }
 }

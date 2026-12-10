@@ -30,6 +30,8 @@ paths:
         - { name: delivery, in: query, description: "remote, or a comma list of delivery methods", schema: { type: string } }
         - { name: verificationState, in: query, description: Comma list of VerificationState values, schema: { type: string } }
         - { name: verifiedOnly, in: query, schema: { type: string, enum: ["true"] } }
+        - { name: population, in: query, description: "Comma list of population ids (any-of), from GET /populations. Listings that don't say who they serve are not included.", schema: { type: string, example: "women,families" } }
+        - { name: includeEveryone, in: query, description: "With population: also include listings open to everyone", schema: { type: string, enum: ["true"] } }
         - { name: page, in: query, schema: { type: integer, minimum: 1, default: 1 } }
         - { name: pageSize, in: query, schema: { type: integer, minimum: 1, maximum: 100, default: 30 } }
       responses:
@@ -58,6 +60,10 @@ paths:
         "200":
           description: Categories
           content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { type: object, properties: { slug: { type: string }, name: { type: string }, nameEs: { type: string }, parent: { type: [string, "null"] }, count: { type: integer } } } } } } } }
+  /populations:
+    get:
+      summary: "Who-it-serves taxonomy: stable ids, English and Spanish labels, icon, color token and published counts. Colors are display hints; always show the words."
+      responses: { "200": { description: Taxonomy (see schema/population.schema.json) } }
   /stats:
     get: { summary: Totals by verification state and category, responses: { "200": { description: Totals } } }
   /transparency:

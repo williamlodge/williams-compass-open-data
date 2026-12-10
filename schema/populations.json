@@ -1,0 +1,365 @@
+{
+  "version": "1.0.0",
+  "note": "Williams Compass population taxonomy. Canonical copy; db/migrations/0018 seeds the same values (qa test checks they match). Slugs are stable public ids.",
+  "reservedColors": {
+    "emergency": "#B91C1C"
+  },
+  "populations": [
+    {
+      "id": "everyone",
+      "name": {
+        "en": "Everyone",
+        "es": "Todas las personas"
+      },
+      "short": {
+        "en": "Everyone",
+        "es": "Todos"
+      },
+      "description": {
+        "en": "Open to anyone who needs it.",
+        "es": "Abierto a cualquier persona que lo necesite."
+      },
+      "color": "#15803D",
+      "token": "pop-everyone",
+      "icon": "pop-everyone",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 10
+    },
+    {
+      "id": "men",
+      "name": {
+        "en": "Men",
+        "es": "Hombres"
+      },
+      "short": {
+        "en": "Men",
+        "es": "Hombres"
+      },
+      "description": {
+        "en": "For men.",
+        "es": "Para hombres."
+      },
+      "color": "#2563EB",
+      "token": "pop-men",
+      "icon": "pop-men",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 20
+    },
+    {
+      "id": "women",
+      "name": {
+        "en": "Women",
+        "es": "Mujeres"
+      },
+      "short": {
+        "en": "Women",
+        "es": "Mujeres"
+      },
+      "description": {
+        "en": "For women.",
+        "es": "Para mujeres."
+      },
+      "color": "#9333EA",
+      "token": "pop-women",
+      "icon": "pop-women",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 30
+    },
+    {
+      "id": "families",
+      "name": {
+        "en": "Families with children",
+        "es": "Familias con niños"
+      },
+      "short": {
+        "en": "Families",
+        "es": "Familias"
+      },
+      "description": {
+        "en": "For parents or caregivers with children.",
+        "es": "Para padres o cuidadores con niños."
+      },
+      "color": "#0F766E",
+      "token": "pop-families",
+      "icon": "pop-families",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 40
+    },
+    {
+      "id": "youth",
+      "name": {
+        "en": "Youth and young adults",
+        "es": "Jóvenes"
+      },
+      "short": {
+        "en": "Youth",
+        "es": "Jóvenes"
+      },
+      "description": {
+        "en": "For young people. Age limits vary; see each listing.",
+        "es": "Para personas jóvenes. Los límites de edad varían; mira cada lugar."
+      },
+      "color": "#C2410C",
+      "token": "pop-youth",
+      "icon": "pop-youth",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 50
+    },
+    {
+      "id": "seniors",
+      "name": {
+        "en": "Older adults",
+        "es": "Personas mayores"
+      },
+      "short": {
+        "en": "Seniors",
+        "es": "Mayores"
+      },
+      "description": {
+        "en": "For older adults. Age limits vary; see each listing.",
+        "es": "Para personas mayores. Los límites de edad varían; mira cada lugar."
+      },
+      "color": "#B45309",
+      "token": "pop-seniors",
+      "icon": "pop-seniors",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 60
+    },
+    {
+      "id": "veterans",
+      "name": {
+        "en": "Veterans",
+        "es": "Veteranos"
+      },
+      "short": {
+        "en": "Veterans",
+        "es": "Veteranos"
+      },
+      "description": {
+        "en": "For people who served in the military.",
+        "es": "Para personas que sirvieron en las fuerzas armadas."
+      },
+      "color": "#475569",
+      "token": "pop-veterans",
+      "icon": "pop-veterans",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 70
+    },
+    {
+      "id": "disability",
+      "name": {
+        "en": "People with disabilities",
+        "es": "Personas con discapacidad"
+      },
+      "short": {
+        "en": "Disabilities",
+        "es": "Discapacidad"
+      },
+      "description": {
+        "en": "For people with disabilities.",
+        "es": "Para personas con discapacidad."
+      },
+      "color": "#0369A1",
+      "token": "pop-disability",
+      "icon": "pop-disability",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 80
+    },
+    {
+      "id": "survivors",
+      "name": {
+        "en": "Survivors of abuse",
+        "es": "Sobrevivientes de abuso"
+      },
+      "short": {
+        "en": "Survivors",
+        "es": "Sobrevivientes"
+      },
+      "description": {
+        "en": "For people affected by domestic violence, sexual assault or trafficking.",
+        "es": "Para personas afectadas por violencia doméstica, agresión sexual o trata."
+      },
+      "color": "#BE185D",
+      "token": "pop-survivors",
+      "icon": "pop-survivors",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 90
+    },
+    {
+      "id": "lgbtq",
+      "name": {
+        "en": "LGBTQ+ people",
+        "es": "Personas LGBTQ+"
+      },
+      "short": {
+        "en": "LGBTQ+",
+        "es": "LGBTQ+"
+      },
+      "description": {
+        "en": "For lesbian, gay, bisexual, transgender, queer and other LGBTQ+ people.",
+        "es": "Para personas lesbianas, gais, bisexuales, transgénero, queer y otras personas LGBTQ+."
+      },
+      "color": "#6D28D9",
+      "token": "pop-lgbtq",
+      "icon": "pop-lgbtq",
+      "parent": null,
+      "primaryFilter": true,
+      "sortOrder": 100
+    },
+    {
+      "id": "immigrants",
+      "name": {
+        "en": "Immigrants and refugees",
+        "es": "Inmigrantes y refugiados"
+      },
+      "short": {
+        "en": "Immigrants",
+        "es": "Inmigrantes"
+      },
+      "description": {
+        "en": "For immigrants, refugees and new arrivals.",
+        "es": "Para inmigrantes, refugiados y recién llegados."
+      },
+      "color": "#374151",
+      "token": "pop-neutral",
+      "icon": "pop-immigrants",
+      "parent": null,
+      "primaryFilter": false,
+      "sortOrder": 110
+    },
+    {
+      "id": "native",
+      "name": {
+        "en": "Native American and Indigenous people",
+        "es": "Personas nativas americanas e indígenas"
+      },
+      "short": {
+        "en": "Native American",
+        "es": "Indígenas"
+      },
+      "description": {
+        "en": "For American Indian, Alaska Native and Indigenous people.",
+        "es": "Para personas indígenas americanas, nativas de Alaska e indígenas."
+      },
+      "color": "#374151",
+      "token": "pop-neutral",
+      "icon": "pop-native",
+      "parent": null,
+      "primaryFilter": false,
+      "sortOrder": 120
+    }
+  ],
+  "relationships": [
+    {
+      "id": "open_to_everyone",
+      "name": {
+        "en": "Open to everyone",
+        "es": "Abierto a todos"
+      },
+      "description": {
+        "en": "The provider says anyone may use it.",
+        "es": "El proveedor dice que cualquier persona puede usarlo."
+      }
+    },
+    {
+      "id": "designed_for",
+      "name": {
+        "en": "Designed for",
+        "es": "Pensado para"
+      },
+      "description": {
+        "en": "Made for this group. Others may or may not be served; ask the provider.",
+        "es": "Hecho para este grupo. Puede que atiendan a otras personas o no; pregunta al proveedor."
+      }
+    },
+    {
+      "id": "restricted_to",
+      "name": {
+        "en": "Only for",
+        "es": "Solo para"
+      },
+      "description": {
+        "en": "Only people in this group are served.",
+        "es": "Solo atienden a personas de este grupo."
+      }
+    },
+    {
+      "id": "welcoming",
+      "name": {
+        "en": "Welcoming to",
+        "es": "Acogedor para"
+      },
+      "description": {
+        "en": "Open to others, and says it welcomes or affirms this group.",
+        "es": "Abierto a otras personas, y dice que acoge o afirma a este grupo."
+      }
+    }
+  ],
+  "requirementKinds": [
+    {
+      "id": "age",
+      "name": {
+        "en": "Age",
+        "es": "Edad"
+      }
+    },
+    {
+      "id": "residency",
+      "name": {
+        "en": "Where you live",
+        "es": "Dónde vives"
+      }
+    },
+    {
+      "id": "income",
+      "name": {
+        "en": "Income",
+        "es": "Ingresos"
+      }
+    },
+    {
+      "id": "appointment",
+      "name": {
+        "en": "Appointment",
+        "es": "Cita"
+      }
+    },
+    {
+      "id": "referral",
+      "name": {
+        "en": "Referral",
+        "es": "Referencia"
+      }
+    },
+    {
+      "id": "documents",
+      "name": {
+        "en": "Documents",
+        "es": "Documentos"
+      }
+    },
+    {
+      "id": "enrollment",
+      "name": {
+        "en": "Enrollment or membership",
+        "es": "Inscripción o membresía"
+      }
+    },
+    {
+      "id": "other",
+      "name": {
+        "en": "Other rules",
+        "es": "Otras reglas"
+      }
+    }
+  ]
+}

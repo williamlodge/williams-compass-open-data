@@ -27,6 +27,8 @@ One record is one service at one place, or one area-wide service. The JSON Schem
 | `verification` | object | `status` (`person_checked`, `provider_confirmed`, `automated_check`, `source_only`), `person_checked_on`, `provider_confirmed_on`, `automated_checked_at`, `automated_result` (`confirmed`, `changed`, `unreachable`). See [`VERIFICATION.md`](VERIFICATION.md). |
 | `source` | object | `url`, `type` (provider_website, government_website, open_government_data, provider_feed, provider_correction), `licence`, `attribution`, `fetched_at`. |
 | `updated_at` | date-time | Last change to the record. |
+| `populations` | object[] (optional) | Who it serves: `id`, `relationship`, ages, `verification`, `verified_on`. Missing or empty means **not listed**, never open to everyone. See [`POPULATIONS.md`](POPULATIONS.md). |
+| `eligibility_requirements` | object[] (optional) | Other rules in the provider's words: `kind`, `text`, `text_es`, ages, `verification`. |
 
 ## CSV
 Each CSV has a header row with these columns, in this order:

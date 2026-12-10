@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/williamlodge/williams-compass-open-data/schema/population.schema.json",
+  "title": "Williams Compass population taxonomy (who a service serves)",
+  "description": "data/populations.json. Stable ids with English and Spanish labels. Colors are display hints only: meaning is always carried by words. Taxonomy version 1.0.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "populations",
+    "relationships",
+    "requirementKinds"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "reservedColors": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      }
+    },
+    "populations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "short",
+          "color",
+          "token",
+          "icon",
+          "primaryFilter",
+          "sortOrder"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]{2,20}$"
+          },
+          "name": {
+            "$ref": "#/$defs/text"
+          },
+          "short": {
+            "$ref": "#/$defs/text"
+          },
+          "description": {
+            "$ref": "#/$defs/text"
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "token": {
+            "type": "string"
+          },
+          "icon": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "primaryFilter": {
+            "type": "boolean"
+          },
+          "sortOrder": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "relationships": {
+      "type": "array"
+    },
+    "requirementKinds": {
+      "type": "array"
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "es": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
