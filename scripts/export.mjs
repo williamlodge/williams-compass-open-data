@@ -21,6 +21,8 @@ import { CO_COUNTY_FIPS, slug } from "./geo.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2), arg = (n, d) => { const i = argv.indexOf(n); return i < 0 ? d : argv[i + 1]; };
 const RELEASE = arg("--release"), APPROVER = arg("--approved-by"), PREV = arg("--previous");
+// Read the previous release now: a --release run overwrites data/, which is usually where --previous points.
+const PREV_TEXT = PREV && existsSync(PREV) ? readFileSync(PREV, "utf8") : null;
 const OUT = RELEASE ? ROOT : arg("--out");
 if (!OUT) { console.error("give --out <dir> for a candidate, or --release <x.y.z> --approved-by <name>"); process.exit(2); }
 if (RELEASE) {
@@ -123,8 +125,8 @@ for (const [st, list] of Object.entries(byState)) {
 
 // Machine-readable change log against the previous release.
 const changes = [];
-if (PREV && existsSync(PREV)) {
-  const old = new Map(readFileSync(PREV, "utf8").split("\n").filter(Boolean).map(l => { const r = JSON.parse(l); return [r.id, r]; }));
+if (PREV_TEXT) {
+  const old = new Map(PREV_TEXT.split("\n").filter(Boolean).map(l => { const r = JSON.parse(l); return [r.id, r]; }));
   const cur = new Map(recs.map(r => [r.id, r]));
   for (const [id, r] of cur) if (!old.has(id)) changes.push({ change: "added", id, name: r.name });
   for (const [id, r] of old) if (!cur.has(id)) changes.push({ change: "removed", id, name: r.name });

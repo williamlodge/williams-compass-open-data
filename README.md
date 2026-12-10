@@ -28,7 +28,9 @@ Every record says how far it has been checked. Research from a public source is 
 | `source_only` | Taken from the provider's or a government web page. Nobody has checked it since |
 | `official_open_data` | (places) Location from the government's own dataset. Not checked in person |
 
-In release 1.2.0 (2026-12-10): 961 listings `source_only`, 11 `automated_check`, 0 `person_checked`. **Always call before you travel:** hours and space change.
+In release 1.2.0 (2026-12-10): 961 listings `source_only`, 11 `automated_check`, 0 `person_checked`.
+
+Release 1.3.0 (2026-12-10) adds **who each listing serves**: `populations` on 727 listings and `eligibility_requirements` on 316 (see [docs/POPULATIONS.md](docs/POPULATIONS.md)). None is verified by a person yet. The other 245 listings say nothing about who they serve, so the field is empty. Read an empty field as "not listed", never as "open to everyone". **Always call before you travel:** hours and space change.
 
 ## Repository layout
 
