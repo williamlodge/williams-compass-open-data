@@ -23,7 +23,7 @@ test("CSV round-trips", () => {
 test("nationwide: any US state validates, ids follow the state", async () => {
   const { US_STATES } = await import("../scripts/geo.mjs");
   assert.equal(Object.keys(US_STATES).length, 52);
-  assert.deepEqual(safety({ ...good, id: "wc-tx-1", state: "TX" }), []);
+  assert.deepEqual(safety({ ...good, id: "wc-tx-1", state: "TX", location: { ...good.location, county: "Harris", county_fips: "48201" } }), []);
   assert.match(safety({ ...good, id: "wc-zz-1", state: "ZZ" }).join(), /unknown US state/);
   assert.match(safety({ ...good, id: "wc-co-1", state: "TX" }).join(), /wc-<state>-/);
 });

@@ -3,6 +3,10 @@ description: Suggest a free or low-cost service that is missing.
 labels: [new-resource]
 body:
   - type: input
+    id: state
+    attributes: { label: State (two-letter code, for example CO) }
+    validations: { required: true }
+  - type: input
     id: name
     attributes: { label: Service and organization name }
     validations: { required: true }

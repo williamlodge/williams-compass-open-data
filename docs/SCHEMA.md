@@ -1,11 +1,13 @@
-# Resource schema 1.0.0
+# Resource schema 1.1.0
+
+Places (parks, playgrounds, pools …) have their own schema: see [`PLACES.md`](PLACES.md).
 
 One record is one service at one place, or one area-wide service. The JSON Schema in `schema/resource.schema.json` is the authority; this page explains it.
 
 | Field | Type | Notes |
 |---|---|---|
 | `id` | string | `wc-<state>-<number>`, stable and never reused. |
-| `schema_version` | `"1.0.0"` | |
+| `schema_version` | `"1.1.0"` | 1.1.0 added `verification` (required). |
 | `name` | string | The service, as the provider names it. |
 | `organization` | object | `id`, `name`, `website`. |
 | `categories` | string[] | Category slugs; the first is primary (list below). |
@@ -22,14 +24,18 @@ One record is one service at one place, or one area-wide service. The JSON Schem
 | `languages` | string[] | |
 | `status` | `"active"` | Only active, published listings are released. Removals appear in the change log. |
 | `last_checked` | date or null | When a **person** last confirmed the listing. Automated page checks do not count. |
+| `verification` | object | `status` (`person_checked`, `provider_confirmed`, `automated_check`, `source_only`), `person_checked_on`, `provider_confirmed_on`, `automated_checked_at`, `automated_result` (`confirmed`, `changed`, `unreachable`). See [`VERIFICATION.md`](VERIFICATION.md). |
 | `source` | object | `url`, `type` (provider_website, government_website, open_government_data, provider_feed, provider_correction), `licence`, `attribution`, `fetched_at`. |
 | `updated_at` | date-time | Last change to the record. |
 
 ## CSV
 Each CSV has a header row with these columns, in this order:
-`id, schema_version, name, organization_name, organization_website, categories, service_types, phone, phone_display, url, address, city, zip, county, county_fips, lat, lng, location_withheld, state, coverage_level, coverage_areas, coverage_note, delivery_methods, schedule_text, eligibility, cost, languages, status, last_checked, source_url, source_type, source_licence, source_attribution, source_fetched_at, updated_at`
+`id, schema_version, name, organization_name, organization_website, categories, service_types, phone, phone_display, url, address, city, zip, county, county_fips, lat, lng, location_withheld, state, coverage_level, coverage_areas, coverage_note, delivery_methods, schedule_text, eligibility, cost, languages, status, last_checked, verification_status, provider_confirmed_on, automated_checked_at, automated_result, source_url, source_type, source_licence, source_attribution, source_fetched_at, updated_at`
 
 List fields are joined with `;`. The encoding is UTF-8, and quoting follows RFC 4180.
+
+## GeoJSON
+`<ST>.geojson` is a FeatureCollection. Each Feature's `properties` is the full record and its `geometry` is a Point at `[lng, lat]`, or `null` for area-wide services and confidential places.
 
 ## Category slugs
 food-meals, housing-shelter, weather-emergency, health-mental-health, mental-health, benefits-financial-help, work-income, training-education, transportation, family-childcare, legal-help-documents, identification-documents, disability-services, senior-services, hygiene-laundry, clothing-everyday-needs, mail-storage-access, technology-connectivity, community-recreation, recreation.

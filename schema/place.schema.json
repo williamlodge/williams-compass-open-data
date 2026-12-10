@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/williamlodge/williams-compass-open-data/schema/place.schema.json",
+  "title": "Williams Compass public place",
+  "description": "A public place (park, playground, pool, splash pad, dog park ...) republished from an official open-government dataset under that dataset's open licence. Schema version 1.1.0. Locations only: it says where a place is, not whether it is open today.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "schema_version",
+    "kind",
+    "name",
+    "state",
+    "lat",
+    "lng",
+    "source",
+    "verification"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^wc-place-[a-z0-9_]+-[A-Za-z0-9._-]+$",
+      "description": "wc-place-<dataset>-<key from the official dataset>. Stable while the dataset keeps its key."
+    },
+    "schema_version": {
+      "const": "1.1.0"
+    },
+    "kind": {
+      "enum": [
+        "park",
+        "playground",
+        "pool",
+        "splash_pad",
+        "dog_park",
+        "library",
+        "recreation_center",
+        "park_restroom",
+        "trail",
+        "landmark"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 255
+    },
+    "address": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "city": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "county": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "county_fips": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{5}$"
+    },
+    "state": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "lat": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "lng": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "details": {
+      "type": "object",
+      "description": "Selected attributes from the official dataset (for example park type or amenities), as published."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dataset_id",
+        "name",
+        "provider",
+        "url",
+        "licence",
+        "attribution"
+      ],
+      "properties": {
+        "dataset_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "provider": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "licence": {
+          "type": "string"
+        },
+        "licence_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "terms_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fetched_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "person_checked_on"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "official_open_data",
+            "person_checked"
+          ],
+          "description": "official_open_data: the location comes from the government's own dataset; nobody has checked it in person."
+        },
+        "person_checked_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    }
+  }
+}

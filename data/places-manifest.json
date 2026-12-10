@@ -1,0 +1,95 @@
+{
+ "dataset": "Williams Compass public places (official open data)",
+ "schema_version": "1.1.0",
+ "generated_at": "2026-12-10T13:34:11.484Z",
+ "records": 382,
+ "by_kind": {
+  "park": 79,
+  "playground": 241,
+  "dog_park": 18,
+  "pool": 32,
+  "splash_pad": 12
+ },
+ "by_dataset": {
+  "boulder_parks": 79,
+  "boulder_playgrounds": 64,
+  "denver_dog_parks": 18,
+  "denver_playgrounds": 177,
+  "denver_pools": 32,
+  "denver_splash_pads": 12
+ },
+ "excluded": {},
+ "datasets": [
+  {
+   "id": "denver_dog_parks",
+   "name": "Denver Dog Parks",
+   "provider": "City and County of Denver (Open Data Catalog)",
+   "url": "https://opendata-geospatialdenver.hub.arcgis.com/",
+   "licence": "CC BY 3.0 (City and County of Denver Open Data Catalog). City use constraints also apply: as-is, no warranty; not for engineering purposes.",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "Source: City and County of Denver Open Data."
+  },
+  {
+   "id": "denver_playgrounds",
+   "name": "Denver Park Playgrounds",
+   "provider": "City and County of Denver (Open Data Catalog)",
+   "url": "https://opendata-geospatialdenver.hub.arcgis.com/",
+   "licence": "CC BY 3.0 (City and County of Denver Open Data Catalog). City use constraints also apply: as-is, no warranty; not for engineering purposes.",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "Source: City and County of Denver Open Data."
+  },
+  {
+   "id": "denver_pools",
+   "name": "Denver Swimming Pools",
+   "provider": "City and County of Denver (Open Data Catalog)",
+   "url": "https://opendata-geospatialdenver.hub.arcgis.com/",
+   "licence": "CC BY 3.0 (City and County of Denver Open Data Catalog). City use constraints also apply: as-is, no warranty; not for engineering purposes.",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "Source: City and County of Denver Open Data."
+  },
+  {
+   "id": "denver_splash_pads",
+   "name": "Denver Spray Grounds and Splash Pads (from Park Fountains)",
+   "provider": "City and County of Denver (Open Data Catalog)",
+   "url": "https://opendata-geospatialdenver.hub.arcgis.com/",
+   "licence": "CC BY 3.0 (City and County of Denver Open Data Catalog). City use constraints also apply: as-is, no warranty; not for engineering purposes.",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "Source: City and County of Denver Open Data."
+  },
+  {
+   "id": "boulder_parks",
+   "name": "City of Boulder Park Sites",
+   "provider": "City of Boulder (Open Data, Parks and Recreation)",
+   "url": "https://open-data.bouldercolorado.gov/",
+   "licence": "CC0 1.0 Universal (public domain dedication), City of Boulder Open Data",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "Source: City of Boulder Open Data (CC0 1.0)."
+  },
+  {
+   "id": "boulder_playgrounds",
+   "name": "City of Boulder Play Sites",
+   "provider": "City of Boulder (Open Data, Parks and Recreation)",
+   "url": "https://open-data.bouldercolorado.gov/",
+   "licence": "CC0 1.0 Universal (public domain dedication), City of Boulder Open Data",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "Source: City of Boulder Open Data (CC0 1.0)."
+  }
+ ],
+ "files": [
+  {
+   "path": "data/CO/places/co-places.geojson",
+   "sha256": "95bbce600209157edd7ba558b86d867891cada25affc3043cf10a5c8c98324d3",
+   "bytes": 393629
+  },
+  {
+   "path": "data/CO/places/co-places.json",
+   "sha256": "00cc55c69ff7be96c3847bef0728970ce6126059abad7421883414105e54ddac",
+   "bytes": 388399
+  },
+  {
+   "path": "data/CO/places/co-places.csv",
+   "sha256": "551596751762c2130eb0a5bc9d59466d5582a68a9f7898c240d31935a78709c8",
+   "bytes": 223149
+  }
+ ]
+}

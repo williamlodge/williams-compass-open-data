@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Find help now (Williams Community Compass)
+    url: https://williamscompass.com/
+    about: Looking for food, shelter or other help? Use the free guide. In an emergency call 911; for crisis support call or text 988.
+  - name: Privacy or safety concern
+    url: https://williamscompass.com/about/
+    about: Please do not post a confidential address or personal information in an issue. Email hello@williamscompass.com instead.
