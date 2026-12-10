@@ -1,6 +1,6 @@
 # Williams Compass Open Resource Network
 
-Open, machine-readable data about free and low-cost community services (food, shelter, health, benefits, transport and more), starting in Colorado and built to extend to every US state.
+Open, machine-readable data about free and low-cost community services (food, shelter, health, benefits, transport and more), starting in Colorado and built to extend to every US state (the validator already accepts all 50 states, DC and Puerto Rico; only Colorado has data so far).
 
 **Status: infrastructure only.** This repository holds the schemas, API specification, validation and release tooling. **No resource data has been released yet**: the first release waits for the data licence decision (see `DATA_LICENSE.md`).
 
@@ -21,6 +21,8 @@ Only listings that a person on the Williams Compass team has checked and publish
 | `docs/RELEASES.md` | Versioning, geographic exports, change logs and the release gate |
 | `docs/FEEDS.md` | Authorized external APIs and machine-readable provider feeds |
 | `CONTRIBUTING.md` | Community contributions and provider corrections |
+| `PROVENANCE.md` | Where each fact must come from, licences and attribution, what "checked" means |
+| `PRIVACY.md` | What is never published, confidential locations, contributor privacy, takedown |
 | `scripts/validate.mjs` | Contribution and release validator (runs in CI on every pull request) |
 | `scripts/export.mjs` | Builds a release candidate from the approved database (maintainers only) |
 | `data/<STATE>/` | Released data by state, county and municipality (empty until the first release) |

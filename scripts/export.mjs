@@ -28,7 +28,7 @@ if (RELEASE) {
   if (!APPROVER) throw new Error("--approved-by is required for a release (human review before publication)");
   if (!existsSync(join(ROOT, "releases", "LICENCE_DECISION.json"))) throw new Error("no data-licence decision recorded (releases/LICENCE_DECISION.json); refusing to release");
 }
-const RESTRICTED = /211colorado|211\.org|foodbankrockies|findhelp\.org|auntbertha|yelp\.com|homelessshelterdirectory|shelterlistings/i;
+import { RESTRICTED_SOURCES as RESTRICTED } from "./lib.mjs";
 const e164 = p => { const d = String(p || "").replace(/\D/g, "").replace(/^1(?=\d{10}$)/, ""); return d.length === 10 ? "+1" + d : null; };
 const url = u => /^https?:\/\/\S+$/.test(u || "") ? u : null;
 const zip = z => /^\d{5}/.test(z || "") ? String(z).slice(0, 5) : null;

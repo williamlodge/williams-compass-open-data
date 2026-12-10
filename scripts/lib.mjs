@@ -3,6 +3,8 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
+import { US_STATES } from "./geo.mjs";
+const US_STATE_CODES = new Set(Object.keys(US_STATES));
 export const SCHEMA = JSON.parse(readFileSync(fileURLToPath(new URL("../schema/resource.schema.json", import.meta.url)), "utf8"));
 
 const typeOf = v => v === null ? "null" : Array.isArray(v) ? "array" : Number.isInteger(v) ? "integer" : typeof v;
@@ -39,13 +41,41 @@ export function check(v, s, path = "$", errs = []) {
 }
 
 // Rules a schema cannot express. These protect people, not just formats.
+// Restricted directories: public, but their terms do not allow reuse. Kept in step with scripts/export.mjs.
+export const RESTRICTED_SOURCES = /211colorado|211\.org|foodbankrockies|findhelp\.org|auntbertha|yelp\.com|homelessshelterdirectory|shelterlistings/i;
 export function safety(r) {
   const e = [];
   if (r.location_withheld && r.location && (r.location.address || r.location.lat != null || r.location.lng != null)) e.push("confidential location must not carry an address or coordinates");
-  if (/211colorado|foodbankrockies|findhelp\.org|auntbertha|yelp\.com/i.test(r.source?.url || "")) e.push("source is a restricted directory; not allowed in open data");
+  if (RESTRICTED_SOURCES.test(r.source?.url || "")) e.push("source is a restricted directory; not allowed in open data");
   if (/\b(password|api[_-]?key|secret|token)\b\s*[:=]/i.test(JSON.stringify(r))) e.push("looks like it contains a credential");
   // We never claim a listing is "verified"; provider wording such as "income is verified" is fine.
   if (/\b(verified (listing|resource|by williams)|williams compass verified)\b/i.test(JSON.stringify(r))) e.push('do not claim a listing is "verified"');
+  return [...e, ...privacy(r), ...provenance(r)];
+}
+
+// Privacy: open data describes services, never people. See PRIVACY.md.
+export function privacy(r) {
+  const e = []; const text = JSON.stringify(r);
+  if (/\b\d{3}-\d{2}-\d{4}\b/.test(text)) e.push("privacy: looks like a Social Security number");
+  if (/\b\d+\s*(open\s*)?(beds?|cots?|spots?|spaces?)\s*(available|open|left)\b/i.test(text)) e.push("privacy/safety: live capacity counts are not published (they change hourly)");
+  if (/\b(client|resident|guest|patient)s?\s+(name|dob|date of birth)\b/i.test(text)) e.push("privacy: looks like it describes a person, not a service");
+  // Email addresses: only generic organisational mailboxes (info@, intake@ ...) on an organisation's own domain belong in a record.
+  for (const m of text.matchAll(/[A-Za-z0-9._%+-]+@(gmail|yahoo|hotmail|outlook|aol|icloud|proton(mail)?)\.(com|me)/gi)) e.push(`privacy: personal email address (${m[0].replace(/^[^@]+/, "…")}) must not be published`);
+  return e;
+}
+
+// Provenance: every record says where its facts came from and when a person last checked. See PROVENANCE.md.
+export function provenance(r, today = new Date()) {
+  const e = []; const s = r.source || {};
+  if (!US_STATE_CODES.has(r.state)) e.push(`provenance: unknown US state code ${r.state}`);
+  if (r.id && r.state && !r.id.startsWith(`wc-${String(r.state).toLowerCase()}-`)) e.push("provenance: id must start with wc-<state>-");
+  if (s.type !== "provider_correction" && !s.url) e.push("provenance: source.url is required (only provider corrections may omit it)");
+  if (s.type === "open_government_data" && !s.licence) e.push("provenance: open government data needs source.licence (the dataset's licence)");
+  if (s.licence && !s.attribution) e.push("provenance: a licensed source needs source.attribution");
+  if (/\b(SA|ShareAlike|ODbL)\b/.test(s.licence || "")) e.push("provenance: share-alike sources stay out of the main dataset until the licence decision allows them");
+  const future = d => d && new Date(d) > new Date(today.getTime() + 86400000);
+  if (future(r.last_checked)) e.push("provenance: last_checked is in the future");
+  if (future(s.fetched_at)) e.push("provenance: source.fetched_at is in the future");
   return e;
 }
 
