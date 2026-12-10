@@ -1,0 +1,27 @@
+name: Provider correction
+description: You run or work for a service and a listing is wrong or missing.
+labels: [provider-correction]
+body:
+  - type: input
+    id: resource
+    attributes: { label: Resource id or name, description: "e.g. wc-co-100543, or the service's name" }
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes: { label: What should change?, description: Give the current value and the correct value for each field. }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Official page showing the correct information }
+  - type: input
+    id: role
+    attributes: { label: Your role at the organization }
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand Williams Compass will confirm this using the organization's published contact details before changing anything.
+          required: true
+        - label: This issue contains no confidential addresses and no client information.
+          required: true

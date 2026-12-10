@@ -1,0 +1,8 @@
+{
+  "name": "wc-open-resource-network",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=21" },
+  "scripts": { "validate": "node scripts/validate.mjs", "test": "node --test test/*.test.mjs" },
+  "optionalDependencies": { "pg": "^8.23.1" }
+}

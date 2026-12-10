@@ -1,0 +1,71 @@
+openapi: 3.1.0
+info:
+  title: Williams Compass Open Resource API (read-only)
+  version: 1.0.0-draft
+  description: |
+    Read-only access to released, human-reviewed community resource listings. There are no write endpoints; corrections
+    go through the contribution process (CONTRIBUTING.md). Responses carry the same record shape as the released files
+    (schema/resource.schema.json). Rate limit 60 requests/minute per IP; 429 with Retry-After beyond that.
+    STATUS: specification only. Not deployed.
+  license: { name: "Data: see DATA_LICENSE.md; spec: MIT" }
+servers:
+  - url: https://api.example.invalid/open/v1
+    description: Placeholder; no public endpoint exists yet
+paths:
+  /resources:
+    get:
+      summary: Search released resources
+      parameters:
+        - { name: state, in: query, schema: { type: string, pattern: "^[A-Z]{2}$" } }
+        - { name: county, in: query, schema: { type: string }, description: "County name or 5-digit FIPS" }
+        - { name: city, in: query, schema: { type: string } }
+        - { name: category, in: query, schema: { type: string }, description: "Category slug; repeatable", explode: true }
+        - { name: delivery_method, in: query, schema: { type: string, enum: [in_person, online, phone, mobile, home_delivery, remote_consultation] } }
+        - { name: near, in: query, schema: { type: string, pattern: "^-?\\d+(\\.\\d+)?,-?\\d+(\\.\\d+)?$" }, description: "lat,lng; confidential places are never matched by distance" }
+        - { name: radius_km, in: query, schema: { type: number, maximum: 200, default: 10 } }
+        - { name: updated_since, in: query, schema: { type: string, format: date-time } }
+        - { name: cursor, in: query, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer, maximum: 500, default: 100 } }
+      responses:
+        "200":
+          description: A page of resources
+          headers: { X-Dataset-Version: { schema: { type: string } } }
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: "../schema/resource.schema.json" } }
+                  next_cursor: { type: [string, "null"] }
+                  dataset_version: { type: string }
+            text/csv: { schema: { type: string } }
+        "429": { $ref: "#/components/responses/RateLimited" }
+  /resources/{id}:
+    get:
+      summary: One resource
+      parameters: [ { name: id, in: path, required: true, schema: { type: string, pattern: "^wc-[a-z]{2}-[0-9]+$" } } ]
+      responses:
+        "200": { description: The resource, content: { application/json: { schema: { $ref: "../schema/resource.schema.json" } } } }
+        "404": { description: Not released (never existed, withdrawn, or not yet reviewed) }
+  /changes:
+    get:
+      summary: Machine-readable change log
+      parameters: [ { name: since_version, in: query, schema: { type: string } } ]
+      responses:
+        "200": { description: Change entries as in releases/<version>/changelog.jsonl, content: { application/x-ndjson: { schema: { type: string } } } }
+  /releases:
+    get:
+      summary: Released dataset versions with manifests
+      responses: { "200": { description: List of manifests } }
+  /exports/{state}/{level}/{slug}.{format}:
+    get:
+      summary: Geographic bulk export
+      parameters:
+        - { name: state, in: path, required: true, schema: { type: string } }
+        - { name: level, in: path, required: true, schema: { type: string, enum: [state, county, municipality, area-wide] } }
+        - { name: slug, in: path, required: true, schema: { type: string } }
+        - { name: format, in: path, required: true, schema: { type: string, enum: [jsonl, csv, json] } }
+      responses: { "200": { description: File, as in data/ } }
+components:
+  responses:
+    RateLimited: { description: Too many requests, headers: { Retry-After: { schema: { type: integer } } } }

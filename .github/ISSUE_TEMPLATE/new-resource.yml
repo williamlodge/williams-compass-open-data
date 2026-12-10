@@ -1,0 +1,15 @@
+name: New resource
+description: Suggest a free or low-cost service that is missing.
+labels: [new-resource]
+body:
+  - type: input
+    id: name
+    attributes: { label: Service and organization name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Provider's own page for this service }
+    validations: { required: true }
+  - type: textarea
+    id: detail
+    attributes: { label: Address (unless confidential), phone, hours, who can use it }

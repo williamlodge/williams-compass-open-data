@@ -1,0 +1,16 @@
+name: Listing problem
+description: A listing is closed, moved, or has wrong hours or contact details.
+labels: [listing-problem]
+body:
+  - type: input
+    id: resource
+    attributes: { label: Resource id or name }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes: { label: Problem, options: [Closed or no longer offered, Wrong hours, Wrong phone or website, Wrong address, Eligibility or cost wrong, Other] }
+    validations: { required: true }
+  - type: textarea
+    id: detail
+    attributes: { label: Details and a link to where you saw the correct information }
+    validations: { required: true }

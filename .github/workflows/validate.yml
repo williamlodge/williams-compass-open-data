@@ -1,0 +1,20 @@
+name: validate
+on:
+  pull_request:
+  push: { branches: [main] }
+permissions: { contents: read }
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test test/*.test.mjs
+      - run: node scripts/validate.mjs
+      - name: Pull requests must not edit released data
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'release')
+        run: |
+          git fetch --depth=1 origin ${{ github.base_ref }}
+          if git diff --name-only origin/${{ github.base_ref }}...HEAD | grep -E '^(data|releases)/'; then
+            echo "Released data changes only through a labelled release PR built by a maintainer."; exit 1; fi

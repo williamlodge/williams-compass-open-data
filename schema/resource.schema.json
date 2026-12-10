@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/williamlodge/wc-open-resource-network/schema/resource.schema.json",
+  "title": "Williams Compass open resource",
+  "description": "One community service at one place (or one area-wide service). Used for JSON, JSONL and each CSV row. Schema version 1.0.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "schema_version", "name", "organization", "categories", "state", "delivery_methods", "source", "last_checked", "status"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^wc-[a-z]{2}-[0-9]+$", "description": "Stable public id: wc-<state>-<number>. Never reused." },
+    "schema_version": { "const": "1.0.0" },
+    "name": { "type": "string", "minLength": 2, "maxLength": 255 },
+    "organization": {
+      "type": "object", "additionalProperties": false, "required": ["name"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "website": { "type": ["string", "null"], "format": "uri" } }
+    },
+    "categories": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "Williams Compass category slugs; the first is primary. See docs/SCHEMA.md." },
+    "service_types": { "type": "array", "items": { "type": "string" } },
+    "phone": { "type": ["string", "null"], "pattern": "^\\+1[0-9]{10}$", "description": "E.164" },
+    "phone_display": { "type": ["string", "null"] },
+    "url": { "type": ["string", "null"], "format": "uri" },
+    "location": {
+      "type": ["object", "null"], "additionalProperties": false,
+      "description": "Null for area-wide or online services and for confidential locations.",
+      "properties": {
+        "address": { "type": ["string", "null"] }, "city": { "type": ["string", "null"] }, "zip": { "type": ["string", "null"], "pattern": "^[0-9]{5}$" },
+        "county": { "type": ["string", "null"] }, "county_fips": { "type": ["string", "null"], "pattern": "^[0-9]{5}$" },
+        "lat": { "type": ["number", "null"], "minimum": -90, "maximum": 90 }, "lng": { "type": ["number", "null"], "minimum": -180, "maximum": 180 },
+        "geocode_source": { "type": ["string", "null"] }
+      }
+    },
+    "location_withheld": { "type": "boolean", "description": "True when the place is confidential (for example a domestic-violence shelter). No address or coordinates are ever released for it." },
+    "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "coverage": {
+      "type": ["object", "null"], "additionalProperties": false,
+      "properties": { "level": { "enum": ["site", "city", "county", "region", "state", "national", null] }, "areas": { "type": "array", "items": { "type": "string" } }, "note": { "type": ["string", "null"] } }
+    },
+    "delivery_methods": { "type": "array", "items": { "enum": ["in_person", "online", "phone", "mobile", "home_delivery", "remote_consultation"] } },
+    "schedule_text": { "type": ["string", "null"], "description": "Hours as the provider states them. Facility hours are labelled as such when service times differ." },
+    "eligibility": { "type": ["string", "null"] },
+    "cost": { "type": ["string", "null"] },
+    "languages": { "type": "array", "items": { "type": "string" } },
+    "status": { "enum": ["active"], "description": "Only active, published listings are released. Withdrawn listings appear in the change log as removals." },
+    "last_checked": { "type": ["string", "null"], "format": "date", "description": "Date a person last confirmed the listing; null if never confirmed by a person since import." },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["type"],
+      "properties": {
+        "url": { "type": ["string", "null"], "format": "uri" },
+        "type": { "enum": ["provider_website", "government_website", "open_government_data", "provider_feed", "provider_correction"] },
+        "licence": { "type": ["string", "null"], "description": "Set when the record comes from a licensed dataset (for example CC BY 3.0)." },
+        "attribution": { "type": ["string", "null"] },
+        "fetched_at": { "type": ["string", "null"], "format": "date-time" }
+      }
+    },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}
