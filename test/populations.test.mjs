@@ -24,3 +24,10 @@ test("resource: populations and requirements are optional and validated", () => 
   assert.ok(check({ ...good, populations: [{ id: "students", relationship: "designed_for", verification: "verified" }] }, SCHEMA).length);
   assert.ok(check({ ...good, populations: [{ id: "women", relationship: "designed_for", verification: "verified", verified_by: "x" }] }, SCHEMA).length, "no private fields");
 });
+
+test("resource schema is 1.2.0 (adds populations); places keep their own 1.1.0", async () => {
+  const { SCHEMA_VERSION, PLACE_SCHEMA_VERSION, SCHEMA } = await import("../scripts/lib.mjs");
+  assert.equal(SCHEMA_VERSION, "1.2.0");
+  assert.equal(PLACE_SCHEMA_VERSION, "1.1.0");
+  assert.ok(SCHEMA.properties.populations && SCHEMA.properties.eligibility_requirements);
+});

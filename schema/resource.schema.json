@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/williamlodge/williams-compass-open-data/schema/resource.schema.json",
   "title": "Williams Compass open resource",
-  "description": "One community service at one place (or one area-wide service). Used for JSON, JSONL, each CSV row and each GeoJSON feature's properties. Schema version 1.1.0.",
+  "description": "One community service at one place (or one area-wide service). Used for JSON, JSONL, each CSV row and each GeoJSON feature's properties. Schema version 1.2.0.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -25,7 +25,7 @@
       "description": "Stable public id: wc-<state>-<number>. Never reused."
     },
     "schema_version": {
-      "const": "1.1.0"
+      "const": "1.2.0"
     },
     "name": {
       "type": "string",

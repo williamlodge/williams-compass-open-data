@@ -30,7 +30,7 @@ Every record says how far it has been checked. Research from a public source is 
 
 In release 1.2.0 (2026-12-10): 961 listings `source_only`, 11 `automated_check`, 0 `person_checked`.
 
-Release 1.3.0 (2026-12-10) adds **who each listing serves**: `populations` on 727 listings and `eligibility_requirements` on 316 (see [docs/POPULATIONS.md](docs/POPULATIONS.md)). None is verified by a person yet. The other 245 listings say nothing about who they serve, so the field is empty. Read an empty field as "not listed", never as "open to everyone". **Always call before you travel:** hours and space change.
+Release 1.3.0 (2026-12-10) adds **who each listing serves**: `populations` on 727 listings and `eligibility_requirements` on 316 (see [docs/POPULATIONS.md](docs/POPULATIONS.md)). None is verified by a person yet. The other 245 listings say nothing about who they serve, so the field is empty. Read an empty field as "not listed", never as "open to everyone". Release 1.3.1 corrects the resource `schema_version` to `1.2.0`; the data is otherwise unchanged. **Always call before you travel:** hours and space change.
 
 ## Repository layout
 
@@ -38,7 +38,7 @@ Release 1.3.0 (2026-12-10) adds **who each listing serves**: `populations` on 72
 |---|---|
 | `data/<STATE>/` | Released data by state (two-letter code). `<ST>.geojson/.json/.jsonl/.csv`, `county/`, `municipality/`, `area-wide`, `places/` |
 | `data/places-manifest.json` | Counts, datasets, licences and checksums for the places files |
-| `schema/resource.schema.json` | JSON Schema (2020-12) for one resource listing (v1.1.0) |
+| `schema/resource.schema.json` | JSON Schema (2020-12) for one resource listing (v1.2.0) |
 | `schema/place.schema.json` | JSON Schema for one public place (v1.1.0) |
 | `schema/populations.json` · `schema/population.schema.json` · `docs/POPULATIONS.md` | Who-it-serves taxonomy (stable ids, English and Spanish labels) and the optional `populations` / `eligibility_requirements` fields. Not listed never means open to everyone. |
 | `docs/SCHEMA.md` · `docs/VERIFICATION.md` · `docs/PLACES.md` | Field documentation, verification rules, places and their licences |
