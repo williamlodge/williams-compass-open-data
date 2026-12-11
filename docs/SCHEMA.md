@@ -1,4 +1,4 @@
-# Resource schema 1.1.0
+# Resource schema 1.2.0
 
 Places (parks, playgrounds, pools …) have their own schema: see [`PLACES.md`](PLACES.md).
 
@@ -7,7 +7,7 @@ One record is one service at one place, or one area-wide service. The JSON Schem
 | Field | Type | Notes |
 |---|---|---|
 | `id` | string | `wc-<state>-<number>`, stable and never reused. |
-| `schema_version` | `"1.1.0"` | 1.1.0 added `verification` (required). |
+| `schema_version` | `"1.2.0"` | 1.2.0 added the optional `populations` and `eligibility_requirements` (see [`POPULATIONS.md`](POPULATIONS.md)). 1.1.0 added `verification` (required). A 1.1.0 record becomes valid 1.2.0 by changing only this value. Places keep their own schema, still 1.1.0. |
 | `name` | string | The service, as the provider names it. |
 | `organization` | object | `id`, `name`, `website`. |
 | `categories` | string[] | Category slugs; the first is primary (list below). |

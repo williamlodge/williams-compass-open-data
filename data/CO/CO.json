@@ -1,7 +1,7 @@
 [
  {
   "id": "wc-co-100003",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Central Library",
   "organization": {
    "id": "wc-org-3",
@@ -63,7 +63,7 @@
  },
  {
   "id": "wc-co-100005",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Brighton Workforce & Business Center",
   "organization": {
    "id": "wc-org-4",
@@ -115,7 +115,7 @@
  },
  {
   "id": "wc-co-100006",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Boulder Office",
   "organization": {
    "id": "wc-org-6",
@@ -178,7 +178,7 @@
  },
  {
   "id": "wc-co-100007",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Longmont Office",
   "organization": {
    "id": "wc-org-6",
@@ -231,7 +231,7 @@
  },
  {
   "id": "wc-co-100008",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pikes Peak Workforce Center Main Office",
   "organization": {
    "id": "wc-org-8",
@@ -284,7 +284,7 @@
  },
  {
   "id": "wc-co-100009",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Cripple Creek Office",
   "organization": {
    "id": "wc-org-8",
@@ -337,7 +337,7 @@
  },
  {
   "id": "wc-co-100010",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Woodland Park Office",
   "organization": {
    "id": "wc-org-8",
@@ -390,7 +390,7 @@
  },
  {
   "id": "wc-co-100011",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mesa County Workforce Center",
   "organization": {
    "id": "wc-org-11",
@@ -443,7 +443,7 @@
  },
  {
   "id": "wc-co-100012",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Centennial Workforce Center",
   "organization": {
    "id": "wc-org-12",
@@ -496,7 +496,7 @@
  },
  {
   "id": "wc-co-100014",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Castle Rock Workforce Center on the ACC Sturm Campus",
   "organization": {
    "id": "wc-org-12",
@@ -549,7 +549,7 @@
  },
  {
   "id": "wc-co-100015",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Oxford Vista – Aurora Satellite Workforce Center",
   "organization": {
    "id": "wc-org-12",
@@ -602,7 +602,7 @@
  },
  {
   "id": "wc-co-100016",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "CentrePoint – Aurora Satellite Workforce Center",
   "organization": {
    "id": "wc-org-12",
@@ -665,7 +665,7 @@
  },
  {
   "id": "wc-co-100018",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Weld County Workforce Center",
   "organization": {
    "id": "wc-org-18",
@@ -718,7 +718,7 @@
  },
  {
   "id": "wc-co-100019",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Weld County Workforce Center",
   "organization": {
    "id": "wc-org-18",
@@ -771,7 +771,7 @@
  },
  {
   "id": "wc-co-100020",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Colorado Child Abuse and Neglect Hotline",
   "organization": {
    "id": "wc-org-20",
@@ -833,7 +833,7 @@
  },
  {
   "id": "wc-co-100021",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "National Domestic Violence Hotline",
   "organization": {
    "id": "wc-org-21",
@@ -886,7 +886,7 @@
  },
  {
   "id": "wc-co-100022",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "National Human Trafficking Hotline",
   "organization": {
    "id": "wc-org-22",
@@ -932,7 +932,7 @@
  },
  {
   "id": "wc-co-100023",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veterans Crisis Line",
   "organization": {
    "id": "wc-org-23",
@@ -1004,7 +1004,7 @@
  },
  {
   "id": "wc-co-100024",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "National Runaway Safeline",
   "organization": {
    "id": "wc-org-24",
@@ -1057,7 +1057,7 @@
  },
  {
   "id": "wc-co-100025",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "StrongHearts Native Helpline",
   "organization": {
    "id": "wc-org-25",
@@ -1110,7 +1110,7 @@
  },
  {
   "id": "wc-co-100026",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "National Problem Gambling Helpline™",
   "organization": {
    "id": "wc-org-26",
@@ -1172,7 +1172,7 @@
  },
  {
   "id": "wc-co-100027",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Colorado Poison Center",
   "organization": {
    "id": "wc-org-27",
@@ -1234,7 +1234,7 @@
  },
  {
   "id": "wc-co-100028",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Bennett Library",
   "organization": {
    "id": "wc-org-28",
@@ -1297,7 +1297,7 @@
  },
  {
   "id": "wc-co-100029",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Brighton Library",
   "organization": {
    "id": "wc-org-28",
@@ -1360,7 +1360,7 @@
  },
  {
   "id": "wc-co-100030",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Commerce City Library",
   "organization": {
    "id": "wc-org-28",
@@ -1423,7 +1423,7 @@
  },
  {
   "id": "wc-co-100031",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Huron Street Library",
   "organization": {
    "id": "wc-org-28",
@@ -1486,7 +1486,7 @@
  },
  {
   "id": "wc-co-100032",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Nature Library",
   "organization": {
    "id": "wc-org-28",
@@ -1549,7 +1549,7 @@
  },
  {
   "id": "wc-co-100033",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Perl Mack Library",
   "organization": {
    "id": "wc-org-28",
@@ -1612,7 +1612,7 @@
  },
  {
   "id": "wc-co-100034",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Reunion Express Library",
   "organization": {
    "id": "wc-org-28",
@@ -1675,7 +1675,7 @@
  },
  {
   "id": "wc-co-100035",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Thornton Community Center Library",
   "organization": {
    "id": "wc-org-28",
@@ -1738,7 +1738,7 @@
  },
  {
   "id": "wc-co-100036",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anythink Wright Farms Library",
   "organization": {
    "id": "wc-org-28",
@@ -1801,7 +1801,7 @@
  },
  {
   "id": "wc-co-100037",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Studio",
   "organization": {
    "id": "wc-org-28",
@@ -1864,7 +1864,7 @@
  },
  {
   "id": "wc-co-100038",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Studio",
   "organization": {
    "id": "wc-org-28",
@@ -1927,7 +1927,7 @@
  },
  {
   "id": "wc-co-100039",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Castlewood Library",
   "organization": {
    "id": "wc-org-39",
@@ -1989,7 +1989,7 @@
  },
  {
   "id": "wc-co-100040",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Davies Library",
   "organization": {
    "id": "wc-org-39",
@@ -2051,7 +2051,7 @@
  },
  {
   "id": "wc-co-100041",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Eloise May Library",
   "organization": {
    "id": "wc-org-39",
@@ -2113,7 +2113,7 @@
  },
  {
   "id": "wc-co-100042",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kelver Library",
   "organization": {
    "id": "wc-org-39",
@@ -2175,7 +2175,7 @@
  },
  {
   "id": "wc-co-100043",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Koelbel Library",
   "organization": {
    "id": "wc-org-39",
@@ -2237,7 +2237,7 @@
  },
  {
   "id": "wc-co-100044",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sheridan Library",
   "organization": {
    "id": "wc-org-39",
@@ -2299,7 +2299,7 @@
  },
  {
   "id": "wc-co-100045",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Smoky Hill Library",
   "organization": {
    "id": "wc-org-39",
@@ -2361,7 +2361,7 @@
  },
  {
   "id": "wc-co-100046",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Southglenn Library",
   "organization": {
    "id": "wc-org-39",
@@ -2423,7 +2423,7 @@
  },
  {
   "id": "wc-co-100047",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Space by Arapahoe Libraries",
   "organization": {
    "id": "wc-org-39",
@@ -2485,7 +2485,7 @@
  },
  {
   "id": "wc-co-100048",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Castle Pines",
   "organization": {
    "id": "wc-org-48",
@@ -2547,7 +2547,7 @@
  },
  {
   "id": "wc-co-100049",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Philip & Jerry Miller Library",
   "organization": {
    "id": "wc-org-48",
@@ -2609,7 +2609,7 @@
  },
  {
   "id": "wc-co-100050",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Highlands Ranch",
   "organization": {
    "id": "wc-org-48",
@@ -2671,7 +2671,7 @@
  },
  {
   "id": "wc-co-100051",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lone Tree",
   "organization": {
    "id": "wc-org-48",
@@ -2733,7 +2733,7 @@
  },
  {
   "id": "wc-co-100052",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Louviers",
   "organization": {
    "id": "wc-org-48",
@@ -2795,7 +2795,7 @@
  },
  {
   "id": "wc-co-100053",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Parker",
   "organization": {
    "id": "wc-org-48",
@@ -2857,7 +2857,7 @@
  },
  {
   "id": "wc-co-100054",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Roxborough",
   "organization": {
    "id": "wc-org-48",
@@ -2919,7 +2919,7 @@
  },
  {
   "id": "wc-co-100055",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Avon Public Library",
   "organization": {
    "id": "wc-org-55",
@@ -2981,7 +2981,7 @@
  },
  {
   "id": "wc-co-100056",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Eagle Public Library",
   "organization": {
    "id": "wc-org-55",
@@ -3043,7 +3043,7 @@
  },
  {
   "id": "wc-co-100057",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gypsum Public Library",
   "organization": {
    "id": "wc-org-55",
@@ -3105,7 +3105,7 @@
  },
  {
   "id": "wc-co-100058",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Carbon Valley Regional Library",
   "organization": {
    "id": "wc-org-58",
@@ -3167,7 +3167,7 @@
  },
  {
   "id": "wc-co-100059",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Centennial Park Library",
   "organization": {
    "id": "wc-org-58",
@@ -3229,7 +3229,7 @@
  },
  {
   "id": "wc-co-100060",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Eaton Public Library",
   "organization": {
    "id": "wc-org-58",
@@ -3291,7 +3291,7 @@
  },
  {
   "id": "wc-co-100061",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Erie Community Library",
   "organization": {
    "id": "wc-org-58",
@@ -3353,7 +3353,7 @@
  },
  {
   "id": "wc-co-100062",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Farr Regional Library",
   "organization": {
    "id": "wc-org-58",
@@ -3415,7 +3415,7 @@
  },
  {
   "id": "wc-co-100063",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fort Lupton Public and School Library",
   "organization": {
    "id": "wc-org-58",
@@ -3477,7 +3477,7 @@
  },
  {
   "id": "wc-co-100064",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Glenn A. Jones, M.D. Memorial Library",
   "organization": {
    "id": "wc-org-58",
@@ -3539,7 +3539,7 @@
  },
  {
   "id": "wc-co-100065",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Grover Library",
   "organization": {
    "id": "wc-org-58",
@@ -3601,7 +3601,7 @@
  },
  {
   "id": "wc-co-100066",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "HPLD Library & Archive",
   "organization": {
    "id": "wc-org-58",
@@ -3663,7 +3663,7 @@
  },
  {
   "id": "wc-co-100067",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Hudson Public Library",
   "organization": {
    "id": "wc-org-58",
@@ -3725,7 +3725,7 @@
  },
  {
   "id": "wc-co-100068",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kersey Library",
   "organization": {
    "id": "wc-org-58",
@@ -3787,7 +3787,7 @@
  },
  {
   "id": "wc-co-100069",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "LINC Library Innovation Center",
   "organization": {
    "id": "wc-org-58",
@@ -3849,7 +3849,7 @@
  },
  {
   "id": "wc-co-100070",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mead Library",
   "organization": {
    "id": "wc-org-58",
@@ -3911,7 +3911,7 @@
  },
  {
   "id": "wc-co-100071",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Milliken Public Library",
   "organization": {
    "id": "wc-org-58",
@@ -3973,7 +3973,7 @@
  },
  {
   "id": "wc-co-100072",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nantes Library",
   "organization": {
    "id": "wc-org-58",
@@ -4035,7 +4035,7 @@
  },
  {
   "id": "wc-co-100073",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Northern Plains Public Library",
   "organization": {
    "id": "wc-org-58",
@@ -4097,7 +4097,7 @@
  },
  {
   "id": "wc-co-100074",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Platteville Public Library",
   "organization": {
    "id": "wc-org-58",
@@ -4159,7 +4159,7 @@
  },
  {
   "id": "wc-co-100075",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Riverside Library & Cultural Center",
   "organization": {
    "id": "wc-org-58",
@@ -4221,7 +4221,7 @@
  },
  {
   "id": "wc-co-100076",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Briggsdale Public Library and Computer Center",
   "organization": {
    "id": "wc-org-58",
@@ -4284,7 +4284,7 @@
  },
  {
   "id": "wc-co-100077",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Arvada Balsam Temporary Library",
   "organization": {
    "id": "wc-org-77",
@@ -4347,7 +4347,7 @@
  },
  {
   "id": "wc-co-100078",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Belmar Library",
   "organization": {
    "id": "wc-org-77",
@@ -4410,7 +4410,7 @@
  },
  {
   "id": "wc-co-100079",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Columbine Library",
   "organization": {
    "id": "wc-org-77",
@@ -4473,7 +4473,7 @@
  },
  {
   "id": "wc-co-100080",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Conifer Library Early Closure",
   "organization": {
    "id": "wc-org-77",
@@ -4536,7 +4536,7 @@
  },
  {
   "id": "wc-co-100081",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Edgewater Library",
   "organization": {
    "id": "wc-org-77",
@@ -4599,7 +4599,7 @@
  },
  {
   "id": "wc-co-100082",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Evergreen Library",
   "organization": {
    "id": "wc-org-77",
@@ -4662,7 +4662,7 @@
  },
  {
   "id": "wc-co-100083",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Express Library West Arvada",
   "organization": {
    "id": "wc-org-77",
@@ -4725,7 +4725,7 @@
  },
  {
   "id": "wc-co-100084",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Golden Library",
   "organization": {
    "id": "wc-org-77",
@@ -4788,7 +4788,7 @@
  },
  {
   "id": "wc-co-100085",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lakewood Library",
   "organization": {
    "id": "wc-org-77",
@@ -4851,7 +4851,7 @@
  },
  {
   "id": "wc-co-100086",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Standley Lake Library",
   "organization": {
    "id": "wc-org-77",
@@ -4914,7 +4914,7 @@
  },
  {
   "id": "wc-co-100087",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wheat Ridge Library",
   "organization": {
    "id": "wc-org-77",
@@ -4977,7 +4977,7 @@
  },
  {
   "id": "wc-co-100088",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Calhan Library (CA)",
   "organization": {
    "id": "wc-org-88",
@@ -5039,7 +5039,7 @@
  },
  {
   "id": "wc-co-100089",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Cheyenne Mountain Library (CH)",
   "organization": {
    "id": "wc-org-88",
@@ -5101,7 +5101,7 @@
  },
  {
   "id": "wc-co-100090",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "East Library (EA)",
   "organization": {
    "id": "wc-org-88",
@@ -5163,7 +5163,7 @@
  },
  {
   "id": "wc-co-100091",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fountain Library (FO)",
   "organization": {
    "id": "wc-org-88",
@@ -5225,7 +5225,7 @@
  },
  {
   "id": "wc-co-100092",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "High Prairie Library (HI)",
   "organization": {
    "id": "wc-org-88",
@@ -5287,7 +5287,7 @@
  },
  {
   "id": "wc-co-100093",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Library 21c (LI)",
   "organization": {
    "id": "wc-org-88",
@@ -5349,7 +5349,7 @@
  },
  {
   "id": "wc-co-100094",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Manitou Springs Library (MA)",
   "organization": {
    "id": "wc-org-88",
@@ -5411,7 +5411,7 @@
  },
  {
   "id": "wc-co-100095",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Monument Library (MO)",
   "organization": {
    "id": "wc-org-88",
@@ -5473,7 +5473,7 @@
  },
  {
   "id": "wc-co-100096",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Old Colorado City Library (OL)",
   "organization": {
    "id": "wc-org-88",
@@ -5535,7 +5535,7 @@
  },
  {
   "id": "wc-co-100097",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Palmer Lake Library (PA)",
   "organization": {
    "id": "wc-org-88",
@@ -5597,7 +5597,7 @@
  },
  {
   "id": "wc-co-100098",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Penrose Library (PE)",
   "organization": {
    "id": "wc-org-88",
@@ -5659,7 +5659,7 @@
  },
  {
   "id": "wc-co-100099",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ruth Holley Library (RU)",
   "organization": {
    "id": "wc-org-88",
@@ -5721,7 +5721,7 @@
  },
  {
   "id": "wc-co-100100",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sand Creek Library (SA)",
   "organization": {
    "id": "wc-org-88",
@@ -5783,7 +5783,7 @@
  },
  {
   "id": "wc-co-100101",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ute Pass Library (UT)",
   "organization": {
    "id": "wc-org-88",
@@ -5845,7 +5845,7 @@
  },
  {
   "id": "wc-co-100102",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Library@ The U",
   "organization": {
    "id": "wc-org-102",
@@ -5908,7 +5908,7 @@
  },
  {
   "id": "wc-co-100103",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PCCLD@Pueblo Community College",
   "organization": {
    "id": "wc-org-102",
@@ -5971,7 +5971,7 @@
  },
  {
   "id": "wc-co-100104",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Patrick A. Lucero Library",
   "organization": {
    "id": "wc-org-102",
@@ -6033,7 +6033,7 @@
  },
  {
   "id": "wc-co-100105",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Tom L. & Anna Marie Giodone Library",
   "organization": {
    "id": "wc-org-102",
@@ -6095,7 +6095,7 @@
  },
  {
   "id": "wc-co-100106",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rawlings Library (Main)",
   "organization": {
    "id": "wc-org-102",
@@ -6158,7 +6158,7 @@
  },
  {
   "id": "wc-co-100107",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adams County Human Services",
   "organization": {
    "id": "wc-org-107",
@@ -6225,7 +6225,7 @@
  },
  {
   "id": "wc-co-100108",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Archuleta County Department of Human Services",
   "organization": {
    "id": "wc-org-108",
@@ -6292,7 +6292,7 @@
  },
  {
   "id": "wc-co-100109",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Baca County Department of Human Services",
   "organization": {
    "id": "wc-org-109",
@@ -6358,7 +6358,7 @@
  },
  {
   "id": "wc-co-100110",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services",
   "organization": {
    "id": "wc-org-110",
@@ -6425,7 +6425,7 @@
  },
  {
   "id": "wc-co-100111",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Douglas County Department of Human Services",
   "organization": {
    "id": "wc-org-111",
@@ -6492,7 +6492,7 @@
  },
  {
   "id": "wc-co-100112",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "El Paso County Department of Human Services",
   "organization": {
    "id": "wc-org-112",
@@ -6559,7 +6559,7 @@
  },
  {
   "id": "wc-co-100113",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bustang Senior and Disabled Discount Fares",
   "organization": {
    "id": "wc-org-113",
@@ -6641,7 +6641,7 @@
  },
  {
   "id": "wc-co-100114",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bustang Outrider Reduced Fares",
   "organization": {
    "id": "wc-org-114",
@@ -6732,7 +6732,7 @@
  },
  {
   "id": "wc-co-100115",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bustang Personal Care Attendant Fare",
   "organization": {
    "id": "wc-org-113",
@@ -6795,7 +6795,7 @@
  },
  {
   "id": "wc-co-100116",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transfort Fare-Free Service",
   "organization": {
    "id": "wc-org-116",
@@ -6857,7 +6857,7 @@
  },
  {
   "id": "wc-co-100117",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ride Free Lafayette",
   "organization": {
    "id": "wc-org-110",
@@ -6919,7 +6919,7 @@
  },
  {
   "id": "wc-co-100118",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Telluride Mountain Village Free Gondola",
   "organization": {
    "id": "wc-org-118",
@@ -6981,7 +6981,7 @@
  },
  {
   "id": "wc-co-100119",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RFTA Free Zone and Local Routes",
   "organization": {
    "id": "wc-org-119",
@@ -7043,7 +7043,7 @@
  },
  {
   "id": "wc-co-100120",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RFTA Seniors Ride Free",
   "organization": {
    "id": "wc-org-119",
@@ -7124,7 +7124,7 @@
  },
  {
   "id": "wc-co-100121",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RFTA Youth Regional Fare",
   "organization": {
    "id": "wc-org-119",
@@ -7197,7 +7197,7 @@
  },
  {
   "id": "wc-co-100122",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "GVT Student Pass Program",
   "organization": {
    "id": "wc-org-122",
@@ -7281,7 +7281,7 @@
  },
  {
   "id": "wc-co-100123",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "GVT Kids Ride Free Program",
   "organization": {
    "id": "wc-org-122",
@@ -7344,7 +7344,7 @@
  },
  {
   "id": "wc-co-100124",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "GVT Half-Fare Program",
   "organization": {
    "id": "wc-org-122",
@@ -7426,7 +7426,7 @@
  },
  {
   "id": "wc-co-100125",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "GVT Veterans Pass Discount",
   "organization": {
    "id": "wc-org-122",
@@ -7498,7 +7498,7 @@
  },
  {
   "id": "wc-co-100126",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Core Transit Fare-Free Routes",
   "organization": {
    "id": "wc-org-126",
@@ -7560,7 +7560,7 @@
  },
  {
   "id": "wc-co-100127",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Core Transit Youth Free Fares",
   "organization": {
    "id": "wc-org-126",
@@ -7623,7 +7623,7 @@
  },
  {
   "id": "wc-co-100128",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Core Transit Senior Discount Passes",
   "organization": {
    "id": "wc-org-126",
@@ -7704,7 +7704,7 @@
  },
  {
   "id": "wc-co-100129",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Core Transit Military Discount",
   "organization": {
    "id": "wc-org-126",
@@ -7766,7 +7766,7 @@
  },
  {
   "id": "wc-co-100130",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Avon Free Municipal Buses",
   "organization": {
    "id": "wc-org-130",
@@ -7828,7 +7828,7 @@
  },
  {
   "id": "wc-co-100131",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Lift Free Transit",
   "organization": {
    "id": "wc-org-131",
@@ -7890,7 +7890,7 @@
  },
  {
   "id": "wc-co-100132",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Workforce Colorado",
   "organization": {
    "id": "wc-org-132",
@@ -7943,7 +7943,7 @@
  },
  {
   "id": "wc-co-100133",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pueblo Workforce Center",
   "organization": {
    "id": "wc-org-133",
@@ -7996,7 +7996,7 @@
  },
  {
   "id": "wc-co-100134",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Workforce Center at Webb",
   "organization": {
    "id": "wc-org-134",
@@ -8060,7 +8060,7 @@
  },
  {
   "id": "wc-co-100135",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Workforce Center at Montbello",
   "organization": {
    "id": "wc-org-134",
@@ -8124,7 +8124,7 @@
  },
  {
   "id": "wc-co-100136",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mountain Metro Discount Fares",
   "organization": {
    "id": "wc-org-136",
@@ -8223,7 +8223,7 @@
  },
  {
   "id": "wc-co-100137",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mountain Metro Children Under Five Ride Free",
   "organization": {
    "id": "wc-org-136",
@@ -8296,7 +8296,7 @@
  },
  {
   "id": "wc-co-100138",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clear Creek County RoundAbout",
   "organization": {
    "id": "wc-org-138",
@@ -8358,7 +8358,7 @@
  },
  {
   "id": "wc-co-100139",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gallop Student ID Free Rides",
   "organization": {
    "id": "wc-org-139",
@@ -8439,7 +8439,7 @@
  },
  {
   "id": "wc-co-100140",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Crisis Text Line",
   "organization": {
    "id": "wc-org-140",
@@ -8501,7 +8501,7 @@
  },
  {
   "id": "wc-co-100141",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "love is respect",
   "organization": {
    "id": "wc-org-21",
@@ -8554,7 +8554,7 @@
  },
  {
   "id": "wc-co-100142",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Deaf Hotline",
   "organization": {
    "id": "wc-org-142",
@@ -8610,7 +8610,7 @@
  },
  {
   "id": "wc-co-100143",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Trevor Project",
   "organization": {
    "id": "wc-org-143",
@@ -8680,7 +8680,7 @@
  },
  {
   "id": "wc-co-100148",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health First Colorado (Colorado’s Medicaid Program)",
   "organization": {
    "id": "wc-org-148",
@@ -8735,7 +8735,7 @@
  },
  {
   "id": "wc-co-100149",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PEAK Technical Support Call Center",
   "organization": {
    "id": "wc-org-148",
@@ -8790,7 +8790,7 @@
  },
  {
   "id": "wc-co-100150",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health First Colorado Mobile App",
   "organization": {
    "id": "wc-org-148",
@@ -8846,7 +8846,7 @@
  },
  {
   "id": "wc-co-100152",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nurse Advice Line",
   "organization": {
    "id": "wc-org-148",
@@ -8911,7 +8911,7 @@
  },
  {
   "id": "wc-co-100153",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Cover All Coloradans",
   "organization": {
    "id": "wc-org-148",
@@ -8991,7 +8991,7 @@
  },
  {
   "id": "wc-co-100154",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Low-Income Energy Assistance Program (LEAP)",
   "organization": {
    "id": "wc-org-154",
@@ -9065,7 +9065,7 @@
  },
  {
   "id": "wc-co-100155",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Broomfield Workforce Center",
   "organization": {
    "id": "wc-org-155",
@@ -9128,7 +9128,7 @@
  },
  {
   "id": "wc-co-100156",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Workforce Center at Denver International Airport",
   "organization": {
    "id": "wc-org-134",
@@ -9192,7 +9192,7 @@
  },
  {
   "id": "wc-co-100157",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Steamboat Springs Free Bus System",
   "organization": {
    "id": "wc-org-157",
@@ -9254,7 +9254,7 @@
  },
  {
   "id": "wc-co-100158",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RFTA Veterans Select Discount Card",
   "organization": {
    "id": "wc-org-119",
@@ -9334,7 +9334,7 @@
  },
  {
   "id": "wc-co-100159",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RFTA Disability Select Discount Card",
   "organization": {
    "id": "wc-org-119",
@@ -9407,7 +9407,7 @@
  },
  {
   "id": "wc-co-100160",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RFTA One-Way Ride Pass Program",
   "organization": {
    "id": "wc-org-119",
@@ -9477,7 +9477,7 @@
  },
  {
   "id": "wc-co-100161",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Old Town Library",
   "organization": {
    "id": "wc-org-161",
@@ -9540,7 +9540,7 @@
  },
  {
   "id": "wc-co-100162",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Harmony Library",
   "organization": {
    "id": "wc-org-161",
@@ -9603,7 +9603,7 @@
  },
  {
   "id": "wc-co-100163",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Council Tree Library",
   "organization": {
    "id": "wc-org-161",
@@ -9666,7 +9666,7 @@
  },
  {
   "id": "wc-co-100164",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fraser Valley Library",
   "organization": {
    "id": "wc-org-164",
@@ -9728,7 +9728,7 @@
  },
  {
   "id": "wc-co-100165",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Granby Library",
   "organization": {
    "id": "wc-org-164",
@@ -9790,7 +9790,7 @@
  },
  {
   "id": "wc-co-100166",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Hot Sulphur Springs Library",
   "organization": {
    "id": "wc-org-164",
@@ -9852,7 +9852,7 @@
  },
  {
   "id": "wc-co-100167",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Juniper Library at Grand Lake",
   "organization": {
    "id": "wc-org-164",
@@ -9914,7 +9914,7 @@
  },
  {
   "id": "wc-co-100168",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kremmling Library",
   "organization": {
    "id": "wc-org-164",
@@ -9976,7 +9976,7 @@
  },
  {
   "id": "wc-co-100169",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gunnison Library",
   "organization": {
    "id": "wc-org-169",
@@ -10038,7 +10038,7 @@
  },
  {
   "id": "wc-co-100170",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Crested Butte Library",
   "organization": {
    "id": "wc-org-169",
@@ -10100,7 +10100,7 @@
  },
  {
   "id": "wc-co-100171",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services",
   "organization": {
    "id": "wc-org-171",
@@ -10168,7 +10168,7 @@
  },
  {
   "id": "wc-co-100172",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Garfield County Human Services",
   "organization": {
    "id": "wc-org-172",
@@ -10235,7 +10235,7 @@
  },
  {
   "id": "wc-co-100173",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health & Human Services",
   "organization": {
    "id": "wc-org-173",
@@ -10299,7 +10299,7 @@
  },
  {
   "id": "wc-co-100174",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Huerfano County Department of Human Services",
   "organization": {
    "id": "wc-org-174",
@@ -10364,7 +10364,7 @@
  },
  {
   "id": "wc-co-100175",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Jefferson County Human Services",
   "organization": {
    "id": "wc-org-175",
@@ -10432,7 +10432,7 @@
  },
  {
   "id": "wc-co-100176",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lake County Department of Human Services",
   "organization": {
    "id": "wc-org-176",
@@ -10499,7 +10499,7 @@
  },
  {
   "id": "wc-co-100177",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services Assistance",
   "organization": {
    "id": "wc-org-177",
@@ -10563,7 +10563,7 @@
  },
  {
   "id": "wc-co-100178",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Human Services (DHS)",
   "organization": {
    "id": "wc-org-178",
@@ -10632,7 +10632,7 @@
  },
  {
   "id": "wc-co-100179",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Assistance Programs (Including Food Bank Services)",
   "organization": {
    "id": "wc-org-179",
@@ -10699,7 +10699,7 @@
  },
  {
   "id": "wc-co-100180",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Salida Regional Library",
   "organization": {
    "id": "wc-org-180",
@@ -10761,7 +10761,7 @@
  },
  {
   "id": "wc-co-100181",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Buena Vista Public Library",
   "organization": {
    "id": "wc-org-181",
@@ -10824,7 +10824,7 @@
  },
  {
   "id": "wc-co-100182",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Idaho Springs Public Library",
   "organization": {
    "id": "wc-org-182",
@@ -10886,7 +10886,7 @@
  },
  {
   "id": "wc-co-100183",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "John Tomay Memorial Library",
   "organization": {
    "id": "wc-org-182",
@@ -10948,7 +10948,7 @@
  },
  {
   "id": "wc-co-100184",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Local History Archives",
   "organization": {
    "id": "wc-org-182",
@@ -11020,7 +11020,7 @@
  },
  {
   "id": "wc-co-100185",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gilpin County Public Library",
   "organization": {
    "id": "wc-org-185",
@@ -11082,7 +11082,7 @@
  },
  {
   "id": "wc-co-100186",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Montezuma County Department of Social Services",
   "organization": {
    "id": "wc-org-186",
@@ -11150,7 +11150,7 @@
  },
  {
   "id": "wc-co-100187",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services",
   "organization": {
    "id": "wc-org-187",
@@ -11217,7 +11217,7 @@
  },
  {
   "id": "wc-co-100188",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pueblo County Department of Human Services",
   "organization": {
    "id": "wc-org-188",
@@ -11287,7 +11287,7 @@
  },
  {
   "id": "wc-co-100189",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services",
   "organization": {
    "id": "wc-org-189",
@@ -11351,7 +11351,7 @@
  },
  {
   "id": "wc-co-100190",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Greeley Campus (Main Office)",
   "organization": {
    "id": "wc-org-190",
@@ -11420,7 +11420,7 @@
  },
  {
   "id": "wc-co-100191",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Yuma County Department of Human Services",
   "organization": {
    "id": "wc-org-191",
@@ -11486,7 +11486,7 @@
  },
  {
   "id": "wc-co-100192",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PrimeHealth+ Main Clinic",
   "organization": {
    "id": "wc-org-192",
@@ -11538,7 +11538,7 @@
  },
  {
   "id": "wc-co-100193",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PrimeHealth+ 12ᵗʰ Street Clinic",
   "organization": {
    "id": "wc-org-192",
@@ -11600,7 +11600,7 @@
  },
  {
   "id": "wc-co-100194",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Tiger Wellness Center",
   "organization": {
    "id": "wc-org-192",
@@ -11672,7 +11672,7 @@
  },
  {
   "id": "wc-co-100195",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Warrior Wellness Center",
   "organization": {
    "id": "wc-org-192",
@@ -11744,7 +11744,7 @@
  },
  {
   "id": "wc-co-100196",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "988 Colorado Mental Health Line",
   "organization": {
    "id": "wc-org-196",
@@ -11806,7 +11806,7 @@
  },
  {
   "id": "wc-co-100198",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Naturita Library",
   "organization": {
    "id": "wc-org-197",
@@ -11868,7 +11868,7 @@
  },
  {
   "id": "wc-co-100199",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fort Lewis Mesa Library",
   "organization": {
    "id": "wc-org-199",
@@ -11931,7 +11931,7 @@
  },
  {
   "id": "wc-co-100200",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunnyside Library",
   "organization": {
    "id": "wc-org-199",
@@ -11994,7 +11994,7 @@
  },
  {
   "id": "wc-co-100201",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park County Libraries – Bailey",
   "organization": {
    "id": "wc-org-201",
@@ -12057,7 +12057,7 @@
  },
  {
   "id": "wc-co-100202",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park County Libraries – Fairplay Branch",
   "organization": {
    "id": "wc-org-201",
@@ -12120,7 +12120,7 @@
  },
  {
   "id": "wc-co-100203",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mountain Express Free Bus Service",
   "organization": {
    "id": "wc-org-203",
@@ -12182,7 +12182,7 @@
  },
  {
   "id": "wc-co-100204",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RAFT No-Fee Pre-Scheduled Rides",
   "organization": {
    "id": "wc-org-204",
@@ -12280,7 +12280,7 @@
  },
  {
   "id": "wc-co-100205",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Free Bus Rides for PCC Students",
   "organization": {
    "id": "wc-org-205",
@@ -12350,7 +12350,7 @@
  },
  {
   "id": "wc-co-100206",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Arapahoe County Department of Human Services",
   "organization": {
    "id": "wc-org-206",
@@ -12417,7 +12417,7 @@
  },
  {
   "id": "wc-co-100207",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "City and County of Broomfield Department of Health and Human Services",
   "organization": {
    "id": "wc-org-207",
@@ -12486,7 +12486,7 @@
  },
  {
   "id": "wc-co-100208",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clear Creek County Department of Human Services",
   "organization": {
    "id": "wc-org-208",
@@ -12554,7 +12554,7 @@
  },
  {
   "id": "wc-co-100209",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Custer County Human Services",
   "organization": {
    "id": "wc-org-209",
@@ -12622,7 +12622,7 @@
  },
  {
   "id": "wc-co-100210",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services Building",
   "organization": {
    "id": "wc-org-210",
@@ -12687,7 +12687,7 @@
  },
  {
   "id": "wc-co-100211",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mesa County Department of Human Services",
   "organization": {
    "id": "wc-org-211",
@@ -12755,7 +12755,7 @@
  },
  {
   "id": "wc-co-100212",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Montrose County Human Services",
   "organization": {
    "id": "wc-org-212",
@@ -12824,7 +12824,7 @@
  },
  {
   "id": "wc-co-100213",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services",
   "organization": {
    "id": "wc-org-213",
@@ -12890,7 +12890,7 @@
  },
  {
   "id": "wc-co-100214",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Department of Human Services (DHS)",
   "organization": {
    "id": "wc-org-214",
@@ -12957,7 +12957,7 @@
  },
  {
   "id": "wc-co-100215",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Divide Library",
   "organization": {
    "id": "wc-org-215",
@@ -13019,7 +13019,7 @@
  },
  {
   "id": "wc-co-100216",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Florissant Public Library",
   "organization": {
    "id": "wc-org-215",
@@ -13081,7 +13081,7 @@
  },
  {
   "id": "wc-co-100217",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Woodland Park Public Library",
   "organization": {
    "id": "wc-org-215",
@@ -13143,7 +13143,7 @@
  },
  {
   "id": "wc-co-100218",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lake County Public Library",
   "organization": {
    "id": "wc-org-218",
@@ -13205,7 +13205,7 @@
  },
  {
   "id": "wc-co-100219",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Alamosa Public Library",
   "organization": {
    "id": "wc-org-219",
@@ -13267,7 +13267,7 @@
  },
  {
   "id": "wc-co-100220",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ruby M. Sisson Memorial Library",
   "organization": {
    "id": "wc-org-220",
@@ -13329,7 +13329,7 @@
  },
  {
   "id": "wc-co-100221",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Main Library",
   "organization": {
    "id": "wc-org-221",
@@ -13391,7 +13391,7 @@
  },
  {
   "id": "wc-co-100222",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Antonito Branch",
   "organization": {
    "id": "wc-org-221",
@@ -13453,7 +13453,7 @@
  },
  {
   "id": "wc-co-100223",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Capulin Branch",
   "organization": {
    "id": "wc-org-221",
@@ -13515,7 +13515,7 @@
  },
  {
   "id": "wc-co-100224",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "La Veta Public Library",
   "organization": {
    "id": "wc-org-224",
@@ -13577,7 +13577,7 @@
  },
  {
   "id": "wc-co-100225",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Trinidad Carnegie Library",
   "organization": {
    "id": "wc-org-225",
@@ -13639,7 +13639,7 @@
  },
  {
   "id": "wc-co-100226",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Baca County Library",
   "organization": {
    "id": "wc-org-226",
@@ -13701,7 +13701,7 @@
  },
  {
   "id": "wc-co-100227",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lamar Public Library",
   "organization": {
    "id": "wc-org-227",
@@ -13763,7 +13763,7 @@
  },
  {
   "id": "wc-co-100228",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kiowa County Public Library",
   "organization": {
    "id": "wc-org-228",
@@ -13825,7 +13825,7 @@
  },
  {
   "id": "wc-co-100229",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Burlington Public Library",
   "organization": {
    "id": "wc-org-229",
@@ -13887,7 +13887,7 @@
  },
  {
   "id": "wc-co-100230",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Limon Memorial Library",
   "organization": {
    "id": "wc-org-230",
@@ -13949,7 +13949,7 @@
  },
  {
   "id": "wc-co-100231",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Hugo Public Library",
   "organization": {
    "id": "wc-org-231",
@@ -14011,7 +14011,7 @@
  },
  {
   "id": "wc-co-100232",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Akron Public Library",
   "organization": {
    "id": "wc-org-232",
@@ -14073,7 +14073,7 @@
  },
  {
   "id": "wc-co-100233",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Haxtun Public Library",
   "organization": {
    "id": "wc-org-233",
@@ -14135,7 +14135,7 @@
  },
  {
   "id": "wc-co-100234",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Avon Integrated Health Center",
   "organization": {
    "id": "wc-org-234",
@@ -14197,7 +14197,7 @@
  },
  {
   "id": "wc-co-100235",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Basalt Integrated Health Center",
   "organization": {
    "id": "wc-org-234",
@@ -14259,7 +14259,7 @@
  },
  {
   "id": "wc-co-100236",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Glenwood Springs Integrated Health Center",
   "organization": {
    "id": "wc-org-234",
@@ -14321,7 +14321,7 @@
  },
  {
   "id": "wc-co-100237",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gypsum Integrated Health Center",
   "organization": {
    "id": "wc-org-234",
@@ -14383,7 +14383,7 @@
  },
  {
   "id": "wc-co-100238",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rifle Integrated Health Center",
   "organization": {
    "id": "wc-org-234",
@@ -14445,7 +14445,7 @@
  },
  {
   "id": "wc-co-100239",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "High Plains Community Health Center Main Medical Site & Administration",
   "organization": {
    "id": "wc-org-239",
@@ -14507,7 +14507,7 @@
  },
  {
   "id": "wc-co-100240",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "High Plains Family Health Center",
   "organization": {
    "id": "wc-org-239",
@@ -14569,7 +14569,7 @@
  },
  {
   "id": "wc-co-100241",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Holly Clinic",
   "organization": {
    "id": "wc-org-239",
@@ -14631,7 +14631,7 @@
  },
  {
   "id": "wc-co-100242",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lamar Community College Campus Health Center",
   "organization": {
    "id": "wc-org-239",
@@ -14693,7 +14693,7 @@
  },
  {
   "id": "wc-co-100243",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wiley Clinic",
   "organization": {
    "id": "wc-org-239",
@@ -14755,7 +14755,7 @@
  },
  {
   "id": "wc-co-100244",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gilpin County Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -14817,7 +14817,7 @@
  },
  {
   "id": "wc-co-100245",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nederland Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -14879,7 +14879,7 @@
  },
  {
   "id": "wc-co-100246",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lafayette Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -14941,7 +14941,7 @@
  },
  {
   "id": "wc-co-100247",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pecos Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -15003,7 +15003,7 @@
  },
  {
   "id": "wc-co-100248",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Thornton Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -15065,7 +15065,7 @@
  },
  {
   "id": "wc-co-100249",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Westminster Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -15127,7 +15127,7 @@
  },
  {
   "id": "wc-co-100250",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "People's Clinic",
   "organization": {
    "id": "wc-org-244",
@@ -15189,7 +15189,7 @@
  },
  {
   "id": "wc-co-100251",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park County Libraries – Guffey",
   "organization": {
    "id": "wc-org-201",
@@ -15252,7 +15252,7 @@
  },
  {
   "id": "wc-co-100252",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park County Libraries – Lake George",
   "organization": {
    "id": "wc-org-201",
@@ -15314,7 +15314,7 @@
  },
  {
   "id": "wc-co-100254",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Meeker Regional Library District",
   "organization": {
    "id": "wc-org-254",
@@ -15377,7 +15377,7 @@
  },
  {
   "id": "wc-co-100255",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Saguache Public Library",
   "organization": {
    "id": "wc-org-255",
@@ -15439,7 +15439,7 @@
  },
  {
   "id": "wc-co-100256",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Baca Grande Library",
   "organization": {
    "id": "wc-org-255",
@@ -15501,7 +15501,7 @@
  },
  {
   "id": "wc-co-100257",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lake City Public Library",
   "organization": {
    "id": "wc-org-257",
@@ -15564,7 +15564,7 @@
  },
  {
   "id": "wc-co-100258",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ouray Public Library",
   "organization": {
    "id": "wc-org-258",
@@ -15626,7 +15626,7 @@
  },
  {
   "id": "wc-co-100259",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ridgway Public Library",
   "organization": {
    "id": "wc-org-259",
@@ -15688,7 +15688,7 @@
  },
  {
   "id": "wc-co-100260",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wilkinson Public Library",
   "organization": {
    "id": "wc-org-260",
@@ -15751,7 +15751,7 @@
  },
  {
   "id": "wc-co-100261",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Dolores Public Library",
   "organization": {
    "id": "wc-org-261",
@@ -15813,7 +15813,7 @@
  },
  {
   "id": "wc-co-100262",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Alamosa Dental Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -15875,7 +15875,7 @@
  },
  {
   "id": "wc-co-100263",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Alamosa Family Medical Center",
   "organization": {
    "id": "wc-org-262",
@@ -15937,7 +15937,7 @@
  },
  {
   "id": "wc-co-100264",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Center Community Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -15999,7 +15999,7 @@
  },
  {
   "id": "wc-co-100265",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Center Dental Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16061,7 +16061,7 @@
  },
  {
   "id": "wc-co-100266",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Convenient Care Community Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16123,7 +16123,7 @@
  },
  {
   "id": "wc-co-100267",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Edward M. Kennedy Dental Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16185,7 +16185,7 @@
  },
  {
   "id": "wc-co-100268",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Edward M. Kennedy Health Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16247,7 +16247,7 @@
  },
  {
   "id": "wc-co-100269",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Edward M. Kennedy Physical Therapy",
   "organization": {
    "id": "wc-org-262",
@@ -16309,7 +16309,7 @@
  },
  {
   "id": "wc-co-100270",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ernesto Pacheco Dental Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16371,7 +16371,7 @@
  },
  {
   "id": "wc-co-100271",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Guadalupe Health Center",
   "organization": {
    "id": "wc-org-262",
@@ -16433,7 +16433,7 @@
  },
  {
   "id": "wc-co-100272",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "La Jara Dental Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16495,7 +16495,7 @@
  },
  {
   "id": "wc-co-100273",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "La Junta Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16557,7 +16557,7 @@
  },
  {
   "id": "wc-co-100274",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Las Animas Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16619,7 +16619,7 @@
  },
  {
   "id": "wc-co-100275",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Moffat Family Health Center",
   "organization": {
    "id": "wc-org-262",
@@ -16681,7 +16681,7 @@
  },
  {
   "id": "wc-co-100276",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rocky Ford Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16743,7 +16743,7 @@
  },
  {
   "id": "wc-co-100277",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rocky Ford Dental Clinic",
   "organization": {
    "id": "wc-org-262",
@@ -16805,7 +16805,7 @@
  },
  {
   "id": "wc-co-100278",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "San Luis Health Center",
   "organization": {
    "id": "wc-org-262",
@@ -16867,7 +16867,7 @@
  },
  {
   "id": "wc-co-100279",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "San Luis Physical Therapy",
   "organization": {
    "id": "wc-org-262",
@@ -16929,7 +16929,7 @@
  },
  {
   "id": "wc-co-100280",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Pulse – School Based Health Center",
   "organization": {
    "id": "wc-org-262",
@@ -16991,7 +16991,7 @@
  },
  {
   "id": "wc-co-100281",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Buena Vista",
   "organization": {
    "id": "wc-org-262",
@@ -17053,7 +17053,7 @@
  },
  {
   "id": "wc-co-100282",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Cañon City",
   "organization": {
    "id": "wc-org-262",
@@ -17115,7 +17115,7 @@
  },
  {
   "id": "wc-co-100283",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Counseling & Support Center – Eads",
   "organization": {
    "id": "wc-org-262",
@@ -17177,7 +17177,7 @@
  },
  {
   "id": "wc-co-100284",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Counseling & Support Center – Lamar",
   "organization": {
    "id": "wc-org-262",
@@ -17239,7 +17239,7 @@
  },
  {
   "id": "wc-co-100285",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Counseling & Support Center – Rocky Ford",
   "organization": {
    "id": "wc-org-262",
@@ -17301,7 +17301,7 @@
  },
  {
   "id": "wc-co-100286",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Counseling & Support Center – Springfield",
   "organization": {
    "id": "wc-org-262",
@@ -17363,7 +17363,7 @@
  },
  {
   "id": "wc-co-100287",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Health & Wellness Campus",
   "organization": {
    "id": "wc-org-262",
@@ -17425,7 +17425,7 @@
  },
  {
   "id": "wc-co-100288",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Integrated Care Clinic – La Junta",
   "organization": {
    "id": "wc-org-262",
@@ -17487,7 +17487,7 @@
  },
  {
   "id": "wc-co-100289",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Ordway",
   "organization": {
    "id": "wc-org-262",
@@ -17549,7 +17549,7 @@
  },
  {
   "id": "wc-co-100290",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Peer 404",
   "organization": {
    "id": "wc-org-262",
@@ -17611,7 +17611,7 @@
  },
  {
   "id": "wc-co-100291",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Peer 613",
   "organization": {
    "id": "wc-org-262",
@@ -17673,7 +17673,7 @@
  },
  {
   "id": "wc-co-100292",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Pharmacy",
   "organization": {
    "id": "wc-org-262",
@@ -17735,7 +17735,7 @@
  },
  {
   "id": "wc-co-100293",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valley-Wide Regional Assessment Center – La Junta",
   "organization": {
    "id": "wc-org-262",
@@ -17797,7 +17797,7 @@
  },
  {
   "id": "wc-co-100320",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Julesburg Public Library",
   "organization": {
    "id": "wc-org-320",
@@ -17860,7 +17860,7 @@
  },
  {
   "id": "wc-co-100321",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wray Public Library",
   "organization": {
    "id": "wc-org-321",
@@ -17923,7 +17923,7 @@
  },
  {
   "id": "wc-co-100322",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Yuma Public Library",
   "organization": {
    "id": "wc-org-322",
@@ -17985,7 +17985,7 @@
  },
  {
   "id": "wc-co-100323",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fort Morgan Public Library",
   "organization": {
    "id": "wc-org-323",
@@ -18047,7 +18047,7 @@
  },
  {
   "id": "wc-co-100324",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elbert Library",
   "organization": {
    "id": "wc-org-324",
@@ -18109,7 +18109,7 @@
  },
  {
   "id": "wc-co-100325",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elizabeth Library",
   "organization": {
    "id": "wc-org-324",
@@ -18171,7 +18171,7 @@
  },
  {
   "id": "wc-co-100327",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Simla Library",
   "organization": {
    "id": "wc-org-324",
@@ -18233,7 +18233,7 @@
  },
  {
   "id": "wc-co-100328",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Woodruff Memorial Library",
   "organization": {
    "id": "wc-org-328",
@@ -18295,7 +18295,7 @@
  },
  {
   "id": "wc-co-100329",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Combined Community Library",
   "organization": {
    "id": "wc-org-329",
@@ -18357,7 +18357,7 @@
  },
  {
   "id": "wc-co-100330",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Las Animas- Bent County Library District",
   "organization": {
    "id": "wc-org-330",
@@ -18419,7 +18419,7 @@
  },
  {
   "id": "wc-co-100331",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Human Services",
   "organization": {
    "id": "wc-org-331",
@@ -18483,7 +18483,7 @@
  },
  {
   "id": "wc-co-100332",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park County Department of Human Services",
   "organization": {
    "id": "wc-org-332",
@@ -18552,7 +18552,7 @@
  },
  {
   "id": "wc-co-100333",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "San Miguel County Department of Human Services",
   "organization": {
    "id": "wc-org-333",
@@ -18621,7 +18621,7 @@
  },
  {
   "id": "wc-co-100334",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "AURORA CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -18683,7 +18683,7 @@
  },
  {
   "id": "wc-co-100335",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "BRIGHTON CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -18745,7 +18745,7 @@
  },
  {
   "id": "wc-co-100336",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "BRIGHTON WOMEN'S CENTER",
   "organization": {
    "id": "wc-org-334",
@@ -18807,7 +18807,7 @@
  },
  {
   "id": "wc-co-100337",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "COMMERCE CITY CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -18869,7 +18869,7 @@
  },
  {
   "id": "wc-co-100338",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "ESTES PARK CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -18931,7 +18931,7 @@
  },
  {
   "id": "wc-co-100339",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FORT COLLINS CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -18993,7 +18993,7 @@
  },
  {
   "id": "wc-co-100340",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FORT LUPTON CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19055,7 +19055,7 @@
  },
  {
   "id": "wc-co-100341",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FORT MORGAN CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19117,7 +19117,7 @@
  },
  {
   "id": "wc-co-100342",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FREDERICK CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19179,7 +19179,7 @@
  },
  {
   "id": "wc-co-100343",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "LONGMONT CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19241,7 +19241,7 @@
  },
  {
   "id": "wc-co-100344",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STERLING CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19303,7 +19303,7 @@
  },
  {
   "id": "wc-co-100345",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "TRINIDAD CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19365,7 +19365,7 @@
  },
  {
   "id": "wc-co-100346",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "TRINIDAD CLINIC",
   "organization": {
    "id": "wc-org-334",
@@ -19427,7 +19427,7 @@
  },
  {
   "id": "wc-co-100347",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Alameda",
   "organization": {
    "id": "wc-org-347",
@@ -19489,7 +19489,7 @@
  },
  {
   "id": "wc-co-100348",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Englewood",
   "organization": {
    "id": "wc-org-347",
@@ -19551,7 +19551,7 @@
  },
  {
   "id": "wc-co-100349",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Geneva",
   "organization": {
    "id": "wc-org-347",
@@ -19613,7 +19613,7 @@
  },
  {
   "id": "wc-co-100350",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Hampden & Chambers",
   "organization": {
    "id": "wc-org-347",
@@ -19675,7 +19675,7 @@
  },
  {
   "id": "wc-co-100351",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Horizon",
   "organization": {
    "id": "wc-org-347",
@@ -19737,7 +19737,7 @@
  },
  {
   "id": "wc-co-100352",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC-Oneida",
   "organization": {
    "id": "wc-org-347",
@@ -19799,7 +19799,7 @@
  },
  {
   "id": "wc-co-100353",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Overland",
   "organization": {
    "id": "wc-org-347",
@@ -19861,7 +19861,7 @@
  },
  {
   "id": "wc-co-100354",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Peoria",
   "organization": {
    "id": "wc-org-347",
@@ -19923,7 +19923,7 @@
  },
  {
   "id": "wc-co-100355",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Smoky Hill",
   "organization": {
    "id": "wc-org-347",
@@ -19985,7 +19985,7 @@
  },
  {
   "id": "wc-co-100356",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "STRIDE CHC - Wheat Ridge",
   "organization": {
    "id": "wc-org-347",
@@ -20047,7 +20047,7 @@
  },
  {
   "id": "wc-co-100357",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Central Library",
   "organization": {
    "id": "wc-org-3",
@@ -20109,7 +20109,7 @@
  },
  {
   "id": "wc-co-100358",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Athmar Park Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20171,7 +20171,7 @@
  },
  {
   "id": "wc-co-100359",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bear Valley Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20233,7 +20233,7 @@
  },
  {
   "id": "wc-co-100360",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Blair-Caldwell African American Research Library",
   "organization": {
    "id": "wc-org-3",
@@ -20295,7 +20295,7 @@
  },
  {
   "id": "wc-co-100361",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bob Ragland Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20357,7 +20357,7 @@
  },
  {
   "id": "wc-co-100362",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ross-Cherry Creek Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20419,7 +20419,7 @@
  },
  {
   "id": "wc-co-100363",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Decker Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20481,7 +20481,7 @@
  },
  {
   "id": "wc-co-100364",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ford-Warren Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20543,7 +20543,7 @@
  },
  {
   "id": "wc-co-100365",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Green Valley Ranch Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20605,7 +20605,7 @@
  },
  {
   "id": "wc-co-100366",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Hadley Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20667,7 +20667,7 @@
  },
  {
   "id": "wc-co-100367",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "John \"Thunderbird Man\" Emhoolah, Jr. Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20729,7 +20729,7 @@
  },
  {
   "id": "wc-co-100368",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lena Archuleta Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20791,7 +20791,7 @@
  },
  {
   "id": "wc-co-100369",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Montbello Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20853,7 +20853,7 @@
  },
  {
   "id": "wc-co-100370",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park Hill Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20915,7 +20915,7 @@
  },
  {
   "id": "wc-co-100371",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pauline Robinson Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -20977,7 +20977,7 @@
  },
  {
   "id": "wc-co-100372",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ross-Phyllis Bigpond Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21039,7 +21039,7 @@
  },
  {
   "id": "wc-co-100373",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rodolfo \"Corky\" Gonzales Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21101,7 +21101,7 @@
  },
  {
   "id": "wc-co-100374",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sam Gary Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21163,7 +21163,7 @@
  },
  {
   "id": "wc-co-100375",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Smiley Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21225,7 +21225,7 @@
  },
  {
   "id": "wc-co-100376",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Valdez-Perry Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21287,7 +21287,7 @@
  },
  {
   "id": "wc-co-100377",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Virginia Village Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21349,7 +21349,7 @@
  },
  {
   "id": "wc-co-100378",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Westwood Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21411,7 +21411,7 @@
  },
  {
   "id": "wc-co-100379",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Woodbury Branch Library",
   "organization": {
    "id": "wc-org-3",
@@ -21473,7 +21473,7 @@
  },
  {
   "id": "wc-co-100384",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Barkman Library",
   "organization": {
    "id": "wc-org-102",
@@ -21536,7 +21536,7 @@
  },
  {
   "id": "wc-co-100385",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Greenhorn Valley Library",
   "organization": {
    "id": "wc-org-102",
@@ -21599,7 +21599,7 @@
  },
  {
   "id": "wc-co-100386",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lamb Library",
   "organization": {
    "id": "wc-org-102",
@@ -21662,7 +21662,7 @@
  },
  {
   "id": "wc-co-100387",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Library@The Y",
   "organization": {
    "id": "wc-org-102",
@@ -21725,7 +21725,7 @@
  },
  {
   "id": "wc-co-100388",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pueblo West Library",
   "organization": {
    "id": "wc-org-102",
@@ -21788,7 +21788,7 @@
  },
  {
   "id": "wc-co-100389",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Stout Street Health Center",
   "organization": {
    "id": "wc-org-389",
@@ -21850,7 +21850,7 @@
  },
  {
   "id": "wc-co-100390",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "West End Health Center",
   "organization": {
    "id": "wc-org-389",
@@ -21912,7 +21912,7 @@
  },
  {
   "id": "wc-co-100391",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "48th Avenue Health Center",
   "organization": {
    "id": "wc-org-389",
@@ -21974,7 +21974,7 @@
  },
  {
   "id": "wc-co-100392",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fort Lyon Health Center",
   "organization": {
    "id": "wc-org-392",
@@ -22036,7 +22036,7 @@
  },
  {
   "id": "wc-co-100393",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Northwest Colorado Health Community Health Center",
   "organization": {
    "id": "wc-org-393",
@@ -22098,7 +22098,7 @@
  },
  {
   "id": "wc-co-100394",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Northwest Colorado Health Community Health Center",
   "organization": {
    "id": "wc-org-394",
@@ -22160,7 +22160,7 @@
  },
  {
   "id": "wc-co-100395",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Northwest Colorado Health Dental Clinic",
   "organization": {
    "id": "wc-org-393",
@@ -22222,7 +22222,7 @@
  },
  {
   "id": "wc-co-100396",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Clinic",
   "organization": {
    "id": "wc-org-396",
@@ -22284,7 +22284,7 @@
  },
  {
   "id": "wc-co-100397",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wheat Ridge Clinic",
   "organization": {
    "id": "wc-org-397",
@@ -22346,7 +22346,7 @@
  },
  {
   "id": "wc-co-100398",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Tepeyac Community Health Center",
   "organization": {
    "id": "wc-org-398",
@@ -22408,7 +22408,7 @@
  },
  {
   "id": "wc-co-100399",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Indian Health and Family Services",
   "organization": {
    "id": "wc-org-399",
@@ -22470,7 +22470,7 @@
  },
  {
   "id": "wc-co-100400",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -22532,7 +22532,7 @@
  },
  {
   "id": "wc-co-100401",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Pediatric Dental",
   "organization": {
    "id": "wc-org-400",
@@ -22594,7 +22594,7 @@
  },
  {
   "id": "wc-co-100402",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -22656,7 +22656,7 @@
  },
  {
   "id": "wc-co-100403",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Pharmacy",
   "organization": {
    "id": "wc-org-400",
@@ -22718,7 +22718,7 @@
  },
  {
   "id": "wc-co-100404",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Lake County Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -22790,7 +22790,7 @@
  },
  {
   "id": "wc-co-100405",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Lake County Primary Care",
   "organization": {
    "id": "wc-org-400",
@@ -22862,7 +22862,7 @@
  },
  {
   "id": "wc-co-100406",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Lake County Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -22924,7 +22924,7 @@
  },
  {
   "id": "wc-co-100407",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Frisco Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -22986,7 +22986,7 @@
  },
  {
   "id": "wc-co-100408",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Park County Dental",
   "organization": {
    "id": "wc-org-400",
@@ -23048,7 +23048,7 @@
  },
  {
   "id": "wc-co-100409",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Summit High School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -23110,7 +23110,7 @@
  },
  {
   "id": "wc-co-100410",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Summit High School Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -23172,7 +23172,7 @@
  },
  {
   "id": "wc-co-100411",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Summit High School Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -23234,7 +23234,7 @@
  },
  {
   "id": "wc-co-100412",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Summit Middle School Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -23296,7 +23296,7 @@
  },
  {
   "id": "wc-co-100413",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Summit Middle School Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -23358,7 +23358,7 @@
  },
  {
   "id": "wc-co-100414",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Summit Middle School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -23420,7 +23420,7 @@
  },
  {
   "id": "wc-co-100415",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Upper Blue Elementary School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -23482,7 +23482,7 @@
  },
  {
   "id": "wc-co-100416",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Upper Blue Elementary School Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -23544,7 +23544,7 @@
  },
  {
   "id": "wc-co-100417",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Upper Blue Elementary School Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -23606,7 +23606,7 @@
  },
  {
   "id": "wc-co-100418",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Silverthorne Elementary Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -23668,7 +23668,7 @@
  },
  {
   "id": "wc-co-100419",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Silverthorne Elementary Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -23730,7 +23730,7 @@
  },
  {
   "id": "wc-co-100420",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Silverthorne Elementary School Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -23792,7 +23792,7 @@
  },
  {
   "id": "wc-co-100421",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Dillon Valley Elementary School Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -23854,7 +23854,7 @@
  },
  {
   "id": "wc-co-100422",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Dillon Valley Elementary Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -23916,7 +23916,7 @@
  },
  {
   "id": "wc-co-100423",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Dillon Valley Elementary School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -23978,7 +23978,7 @@
  },
  {
   "id": "wc-co-100424",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Lake County High School Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -24040,7 +24040,7 @@
  },
  {
   "id": "wc-co-100425",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Lake County High School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -24102,7 +24102,7 @@
  },
  {
   "id": "wc-co-100426",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Lake County Elementary School Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -24164,7 +24164,7 @@
  },
  {
   "id": "wc-co-100427",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Lake County Elementary School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -24226,7 +24226,7 @@
  },
  {
   "id": "wc-co-100428",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park RE–2 School District Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -24288,7 +24288,7 @@
  },
  {
   "id": "wc-co-100429",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park RE-2 School District Dental Office",
   "organization": {
    "id": "wc-org-400",
@@ -24350,7 +24350,7 @@
  },
  {
   "id": "wc-co-100430",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Summit Cove Elementary School-Based Health Center",
   "organization": {
    "id": "wc-org-400",
@@ -24412,7 +24412,7 @@
  },
  {
   "id": "wc-co-100431",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park RE–2 School District Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -24474,7 +24474,7 @@
  },
  {
   "id": "wc-co-100432",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Frisco Elementary School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -24536,7 +24536,7 @@
  },
  {
   "id": "wc-co-100433",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health – Breck Elementary School Behavioral Health Office",
   "organization": {
    "id": "wc-org-400",
@@ -24598,7 +24598,7 @@
  },
  {
   "id": "wc-co-100434",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Elevated Community Health - Lake County High School Primary Care Office",
   "organization": {
    "id": "wc-org-400",
@@ -24660,7 +24660,7 @@
  },
  {
   "id": "wc-co-100435",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "John C. Fremont Library District",
   "organization": {
    "id": "wc-org-435",
@@ -24723,7 +24723,7 @@
  },
  {
   "id": "wc-co-100436",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Penrose Community Library",
   "organization": {
    "id": "wc-org-436",
@@ -24785,7 +24785,7 @@
  },
  {
   "id": "wc-co-100437",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "West Custer County Library",
   "organization": {
    "id": "wc-org-437",
@@ -24848,7 +24848,7 @@
  },
  {
   "id": "wc-co-100438",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Silverton Public Library",
   "organization": {
    "id": "wc-org-438",
@@ -24911,7 +24911,7 @@
  },
  {
   "id": "wc-co-100439",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Oak Creek Library",
   "organization": {
    "id": "wc-org-439",
@@ -24973,7 +24973,7 @@
  },
  {
   "id": "wc-co-100440",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Yampa Library",
   "organization": {
    "id": "wc-org-439",
@@ -25035,7 +25035,7 @@
  },
  {
   "id": "wc-co-100441",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Longmont Public Library",
   "organization": {
    "id": "wc-org-441",
@@ -25098,7 +25098,7 @@
  },
  {
   "id": "wc-co-100442",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Main Library",
   "organization": {
    "id": "wc-org-442",
@@ -25161,7 +25161,7 @@
  },
  {
   "id": "wc-co-100443",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Twig",
   "organization": {
    "id": "wc-org-442",
@@ -25223,7 +25223,7 @@
  },
  {
   "id": "wc-co-100444",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nederland Community Library",
   "organization": {
    "id": "wc-org-444",
@@ -25286,7 +25286,7 @@
  },
  {
   "id": "wc-co-100445",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Louisville Public Library",
   "organization": {
    "id": "wc-org-445",
@@ -25349,7 +25349,7 @@
  },
  {
   "id": "wc-co-100446",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Boulder Public Library – Main Branch",
   "organization": {
    "id": "wc-org-446",
@@ -25411,7 +25411,7 @@
  },
  {
   "id": "wc-co-100447",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mesa County Libraries",
   "organization": {
    "id": "wc-org-447",
@@ -25473,7 +25473,7 @@
  },
  {
   "id": "wc-co-100448",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mancos Public Library",
   "organization": {
    "id": "wc-org-448",
@@ -25535,7 +25535,7 @@
  },
  {
   "id": "wc-co-100449",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lone Cone Library",
   "organization": {
    "id": "wc-org-449",
@@ -25597,7 +25597,7 @@
  },
  {
   "id": "wc-co-100450",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Walsenburg Library",
   "organization": {
    "id": "wc-org-450",
@@ -25659,7 +25659,7 @@
  },
  {
   "id": "wc-co-100451",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Gardner Library",
   "organization": {
    "id": "wc-org-450",
@@ -25721,7 +25721,7 @@
  },
  {
   "id": "wc-co-100452",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Canon City Public Library",
   "organization": {
    "id": "wc-org-452",
@@ -25783,7 +25783,7 @@
  },
  {
   "id": "wc-co-100453",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Cortez Integrated Healthcare",
   "organization": {
    "id": "wc-org-453",
@@ -25846,7 +25846,7 @@
  },
  {
   "id": "wc-co-100454",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Dove Creek Integrated Healthcare",
   "organization": {
    "id": "wc-org-453",
@@ -25909,7 +25909,7 @@
  },
  {
   "id": "wc-co-100455",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Axis Health System Clinic in Delta, CO",
   "organization": {
    "id": "wc-org-453",
@@ -25971,7 +25971,7 @@
  },
  {
   "id": "wc-co-100456",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Axis Health System Gunnison, CO",
   "organization": {
    "id": "wc-org-453",
@@ -26043,7 +26043,7 @@
  },
  {
   "id": "wc-co-100457",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Axis Health System – Montrose, CO",
   "organization": {
    "id": "wc-org-453",
@@ -26105,7 +26105,7 @@
  },
  {
   "id": "wc-co-100458",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Regional Crisis Center – Montrose",
   "organization": {
    "id": "wc-org-453",
@@ -26167,7 +26167,7 @@
  },
  {
   "id": "wc-co-100459",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Abraham Lincoln Campus",
   "organization": {
    "id": "wc-org-459",
@@ -26229,7 +26229,7 @@
  },
  {
   "id": "wc-co-100460",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bernard F. Gipson Sr. Eastside Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -26291,7 +26291,7 @@
  },
  {
   "id": "wc-co-100461",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bruce Randolph Campus",
   "organization": {
    "id": "wc-org-459",
@@ -26353,7 +26353,7 @@
  },
  {
   "id": "wc-co-100462",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clinical Social Work",
   "organization": {
    "id": "wc-org-459",
@@ -26415,7 +26415,7 @@
  },
  {
   "id": "wc-co-100464",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "East High School",
   "organization": {
    "id": "wc-org-459",
@@ -26477,7 +26477,7 @@
  },
  {
   "id": "wc-co-100465",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Evie Garrett Dennis Campus",
   "organization": {
    "id": "wc-org-459",
@@ -26539,7 +26539,7 @@
  },
  {
   "id": "wc-co-100466",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Federico F. Peña Southwest Family Health Center and Urgent Care",
   "organization": {
    "id": "wc-org-459",
@@ -26601,7 +26601,7 @@
  },
  {
   "id": "wc-co-100467",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Florence Crittenton Campus",
   "organization": {
    "id": "wc-org-459",
@@ -26663,7 +26663,7 @@
  },
  {
   "id": "wc-co-100468",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "George Washington Campus",
   "organization": {
    "id": "wc-org-459",
@@ -26725,7 +26725,7 @@
  },
  {
   "id": "wc-co-100469",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "John F. Kennedy High School",
   "organization": {
    "id": "wc-org-459",
@@ -26787,7 +26787,7 @@
  },
  {
   "id": "wc-co-100470",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kepner Campus",
   "organization": {
    "id": "wc-org-459",
@@ -26849,7 +26849,7 @@
  },
  {
   "id": "wc-co-100471",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kids Care Clinic",
   "organization": {
    "id": "wc-org-459",
@@ -26911,7 +26911,7 @@
  },
  {
   "id": "wc-co-100472",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kunsmiller Creative Arts Academy",
   "organization": {
    "id": "wc-org-459",
@@ -26973,7 +26973,7 @@
  },
  {
   "id": "wc-co-100473",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "La Casa-Quigg Newton Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -27035,7 +27035,7 @@
  },
  {
   "id": "wc-co-100474",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lake Campus",
   "organization": {
    "id": "wc-org-459",
@@ -27097,7 +27097,7 @@
  },
  {
   "id": "wc-co-100475",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lowry Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -27159,7 +27159,7 @@
  },
  {
   "id": "wc-co-100476",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Martin Luther King, Jr. Early College Campus",
   "organization": {
    "id": "wc-org-459",
@@ -27221,7 +27221,7 @@
  },
  {
   "id": "wc-co-100477",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Montbello Campus",
   "organization": {
    "id": "wc-org-459",
@@ -27283,7 +27283,7 @@
  },
  {
   "id": "wc-co-100478",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Montbello Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -27345,7 +27345,7 @@
  },
  {
   "id": "wc-co-100479",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "North Campus",
   "organization": {
    "id": "wc-org-459",
@@ -27407,7 +27407,7 @@
  },
  {
   "id": "wc-co-100480",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Obstetrics and Gynecology",
   "organization": {
    "id": "wc-org-459",
@@ -27469,7 +27469,7 @@
  },
  {
   "id": "wc-co-100481",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Park Hill Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -27531,7 +27531,7 @@
  },
  {
   "id": "wc-co-100482",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sam Sandos Westside Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -27593,7 +27593,7 @@
  },
  {
   "id": "wc-co-100483",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sloan's Lake Primary Care Center",
   "organization": {
    "id": "wc-org-459",
@@ -27655,7 +27655,7 @@
  },
  {
   "id": "wc-co-100484",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "South High School",
   "organization": {
    "id": "wc-org-459",
@@ -27717,7 +27717,7 @@
  },
  {
   "id": "wc-co-100485",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Thomas Jefferson High School",
   "organization": {
    "id": "wc-org-459",
@@ -27779,7 +27779,7 @@
  },
  {
   "id": "wc-co-100486",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Webb Center for Primary Care",
   "organization": {
    "id": "wc-org-459",
@@ -27841,7 +27841,7 @@
  },
  {
   "id": "wc-co-100487",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "West Campus",
   "organization": {
    "id": "wc-org-459",
@@ -27903,7 +27903,7 @@
  },
  {
   "id": "wc-co-100488",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Westwood Family Health Center",
   "organization": {
    "id": "wc-org-459",
@@ -27965,7 +27965,7 @@
  },
  {
   "id": "wc-co-100491",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Convenient Care Center",
   "organization": {
    "id": "wc-org-491",
@@ -28027,7 +28027,7 @@
  },
  {
   "id": "wc-co-100492",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Dental Health Center at International Circle",
   "organization": {
    "id": "wc-org-491",
@@ -28089,7 +28089,7 @@
  },
  {
   "id": "wc-co-100493",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Developmental Disabilities Health Center",
   "organization": {
    "id": "wc-org-491",
@@ -28151,7 +28151,7 @@
  },
  {
   "id": "wc-co-100494",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Behavioral Health Center at Wahsatch",
   "organization": {
    "id": "wc-org-491",
@@ -28213,7 +28213,7 @@
  },
  {
   "id": "wc-co-100495",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Health Center at Mitchell High School",
   "organization": {
    "id": "wc-org-491",
@@ -28275,7 +28275,7 @@
  },
  {
   "id": "wc-co-100496",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Academy",
   "organization": {
    "id": "wc-org-491",
@@ -28337,7 +28337,7 @@
  },
  {
   "id": "wc-co-100497",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Jet Wing",
   "organization": {
    "id": "wc-org-491",
@@ -28399,7 +28399,7 @@
  },
  {
   "id": "wc-co-100498",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Myron Stratton",
   "organization": {
    "id": "wc-org-491",
@@ -28461,7 +28461,7 @@
  },
  {
   "id": "wc-co-100499",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Logan Health Center",
   "organization": {
    "id": "wc-org-491",
@@ -28523,7 +28523,7 @@
  },
  {
   "id": "wc-co-100500",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Printers Parkway, 340 – APP Primary Care Fellowships",
   "organization": {
    "id": "wc-org-491",
@@ -28585,7 +28585,7 @@
  },
  {
   "id": "wc-co-100501",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Wahsatch",
   "organization": {
    "id": "wc-org-491",
@@ -28647,7 +28647,7 @@
  },
  {
   "id": "wc-co-100502",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lane Family Health Center",
   "organization": {
    "id": "wc-org-491",
@@ -28709,7 +28709,7 @@
  },
  {
   "id": "wc-co-100503",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pediatric Health Center at International Circle",
   "organization": {
    "id": "wc-org-491",
@@ -28771,7 +28771,7 @@
  },
  {
   "id": "wc-co-100504",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Women’s Health Center",
   "organization": {
    "id": "wc-org-491",
@@ -28833,7 +28833,7 @@
  },
  {
   "id": "wc-co-100505",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Divide",
   "organization": {
    "id": "wc-org-491",
@@ -28895,7 +28895,7 @@
  },
  {
   "id": "wc-co-100506",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center Downtown",
   "organization": {
    "id": "wc-org-491",
@@ -28957,7 +28957,7 @@
  },
  {
   "id": "wc-co-100507",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Fountain",
   "organization": {
    "id": "wc-org-491",
@@ -29019,7 +29019,7 @@
  },
  {
   "id": "wc-co-100508",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Limon",
   "organization": {
    "id": "wc-org-491",
@@ -29081,7 +29081,7 @@
  },
  {
   "id": "wc-co-100509",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Center at Strasburg",
   "organization": {
    "id": "wc-org-491",
@@ -29143,7 +29143,7 @@
  },
  {
   "id": "wc-co-100510",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Peak Vista Pharmacy at Union",
   "organization": {
    "id": "wc-org-491",
@@ -29205,7 +29205,7 @@
  },
  {
   "id": "wc-co-100511",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pediatric Walk-In Center",
   "organization": {
    "id": "wc-org-491",
@@ -29267,7 +29267,7 @@
  },
  {
   "id": "wc-co-100512",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Peak Vista Pharmacy at Academy",
   "organization": {
    "id": "wc-org-491",
@@ -29329,7 +29329,7 @@
  },
  {
   "id": "wc-co-100514",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "River Valley FHC of Montrose",
   "organization": {
    "id": "wc-org-514",
@@ -29391,7 +29391,7 @@
  },
  {
   "id": "wc-co-100515",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Montrose Convenient Care",
   "organization": {
    "id": "wc-org-514",
@@ -29453,7 +29453,7 @@
  },
  {
   "id": "wc-co-100516",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "River Valley FHC Pharmacy in Montrose",
   "organization": {
    "id": "wc-org-514",
@@ -29515,7 +29515,7 @@
  },
  {
   "id": "wc-co-100517",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "River Valley FHC of Delta",
   "organization": {
    "id": "wc-org-517",
@@ -29577,7 +29577,7 @@
  },
  {
   "id": "wc-co-100518",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Delta Convenient Care",
   "organization": {
    "id": "wc-org-517",
@@ -29639,7 +29639,7 @@
  },
  {
   "id": "wc-co-100519",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "River Valley FHC Pharmacy in Delta",
   "organization": {
    "id": "wc-org-517",
@@ -29701,7 +29701,7 @@
  },
  {
   "id": "wc-co-100520",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sheridan Health Services + Pharmacy",
   "organization": {
    "id": "wc-org-520",
@@ -29753,7 +29753,7 @@
  },
  {
   "id": "wc-co-100521",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "North Loveland Community Health Center",
   "organization": {
    "id": "wc-org-521",
@@ -29815,7 +29815,7 @@
  },
  {
   "id": "wc-co-100522",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Monfort Children's Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -29877,7 +29877,7 @@
  },
  {
   "id": "wc-co-100523",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Monfort Family Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -29939,7 +29939,7 @@
  },
  {
   "id": "wc-co-100524",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise Adelante Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30001,7 +30001,7 @@
  },
  {
   "id": "wc-co-100525",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise Centennial Children's Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30063,7 +30063,7 @@
  },
  {
   "id": "wc-co-100526",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise Madison Children's Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30125,7 +30125,7 @@
  },
  {
   "id": "wc-co-100527",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise Windsor Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30187,7 +30187,7 @@
  },
  {
   "id": "wc-co-100528",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Aims Student Health & Wellness Center",
   "organization": {
    "id": "wc-org-521",
@@ -30249,7 +30249,7 @@
  },
  {
   "id": "wc-co-100529",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bond Children's Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30311,7 +30311,7 @@
  },
  {
   "id": "wc-co-100530",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "South Loveland Community Health Center",
   "organization": {
    "id": "wc-org-521",
@@ -30373,7 +30373,7 @@
  },
  {
   "id": "wc-co-100531",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise Family Dental",
   "organization": {
    "id": "wc-org-521",
@@ -30435,7 +30435,7 @@
  },
  {
   "id": "wc-co-100532",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise North Range Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30497,7 +30497,7 @@
  },
  {
   "id": "wc-co-100533",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise SummitStone Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30559,7 +30559,7 @@
  },
  {
   "id": "wc-co-100534",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Sunrise Thompson Health Clinic",
   "organization": {
    "id": "wc-org-521",
@@ -30621,7 +30621,7 @@
  },
  {
   "id": "wc-co-100535",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Bruner Family Medicine",
   "organization": {
    "id": "wc-org-535",
@@ -30683,7 +30683,7 @@
  },
  {
   "id": "wc-co-100536",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Caritas Internal Medicine",
   "organization": {
    "id": "wc-org-535",
@@ -30745,7 +30745,7 @@
  },
  {
   "id": "wc-co-100537",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Seton Women’s Center",
   "organization": {
    "id": "wc-org-535",
@@ -30807,7 +30807,7 @@
  },
  {
   "id": "wc-co-100538",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Uptown Midwifery Center",
   "organization": {
    "id": "wc-org-535",
@@ -30869,7 +30869,7 @@
  },
  {
   "id": "wc-co-100541",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Durango Integrated Healthcare",
   "organization": {
    "id": "wc-org-453",
@@ -30932,7 +30932,7 @@
  },
  {
   "id": "wc-co-100542",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fresh Foods Market",
   "organization": {
    "id": "wc-org-1082",
@@ -31004,7 +31004,7 @@
  },
  {
   "id": "wc-co-100543",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Grab & Go",
   "organization": {
    "id": "wc-org-1082",
@@ -31068,7 +31068,7 @@
  },
  {
   "id": "wc-co-100544",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lawrence Street Shelter",
   "organization": {
    "id": "wc-org-1084",
@@ -31142,7 +31142,7 @@
  },
  {
   "id": "wc-co-100545",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Day Center Services",
   "organization": {
    "id": "wc-org-1085",
@@ -31196,7 +31196,7 @@
  },
  {
   "id": "wc-co-100546",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Showers",
   "organization": {
    "id": "wc-org-1085",
@@ -31250,7 +31250,7 @@
  },
  {
   "id": "wc-co-100547",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mail",
   "organization": {
    "id": "wc-org-1085",
@@ -31312,7 +31312,7 @@
  },
  {
   "id": "wc-co-100548",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Storage",
   "organization": {
    "id": "wc-org-1085",
@@ -31366,7 +31366,7 @@
  },
  {
   "id": "wc-co-100549",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clothing",
   "organization": {
    "id": "wc-org-1085",
@@ -31420,7 +31420,7 @@
  },
  {
   "id": "wc-co-100550",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Assistance in procuring ID’s and Birth Certificates",
   "organization": {
    "id": "wc-org-1085",
@@ -31474,7 +31474,7 @@
  },
  {
   "id": "wc-co-100551",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Securing bus fare to get to a medical appointment",
   "organization": {
    "id": "wc-org-1085",
@@ -31528,7 +31528,7 @@
  },
  {
   "id": "wc-co-100552",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Employment Services",
   "organization": {
    "id": "wc-org-1085",
@@ -31581,7 +31581,7 @@
  },
  {
   "id": "wc-co-100553",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Off-Site Storage",
   "organization": {
    "id": "wc-org-1085",
@@ -31635,7 +31635,7 @@
  },
  {
   "id": "wc-co-100554",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wellness",
   "organization": {
    "id": "wc-org-1085",
@@ -31700,7 +31700,7 @@
  },
  {
   "id": "wc-co-100555",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Financial Coaching",
   "organization": {
    "id": "wc-org-1095",
@@ -31773,7 +31773,7 @@
  },
  {
   "id": "wc-co-100556",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "EXTENDED STAY PROGRAM",
   "organization": {
    "id": "wc-org-1096",
@@ -31863,7 +31863,7 @@
  },
  {
   "id": "wc-co-100557",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "EMERGENCY OVERNIGHT SHELTER FOR SINGLE WOMEN",
   "organization": {
    "id": "wc-org-1096",
@@ -31937,7 +31937,7 @@
  },
  {
   "id": "wc-co-100558",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "SAMARITAN HOUSE 48TH",
   "organization": {
    "id": "wc-org-1096",
@@ -32013,7 +32013,7 @@
  },
  {
   "id": "wc-co-100559",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "SAMARITAN HOUSE SMITH ROAD",
   "organization": {
    "id": "wc-org-1096",
@@ -32089,7 +32089,7 @@
  },
  {
   "id": "wc-co-100560",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "EMERGENCY ASSISTANCE",
   "organization": {
    "id": "wc-org-1096",
@@ -32142,7 +32142,7 @@
  },
  {
   "id": "wc-co-100561",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver",
   "organization": {
    "id": "wc-org-1101",
@@ -32194,7 +32194,7 @@
  },
  {
   "id": "wc-co-100562",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "In-Person Eviction Clinics",
   "organization": {
    "id": "wc-org-1101",
@@ -32266,7 +32266,7 @@
  },
  {
   "id": "wc-co-100563",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Glass Lawler Mental Health",
   "organization": {
    "id": "wc-org-1103",
@@ -32338,7 +32338,7 @@
  },
  {
   "id": "wc-co-100564",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rainbow Alley (Youth)",
   "organization": {
    "id": "wc-org-1103",
@@ -32419,7 +32419,7 @@
  },
  {
   "id": "wc-co-100565",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "West of 50",
   "organization": {
    "id": "wc-org-1103",
@@ -32490,7 +32490,7 @@
  },
  {
   "id": "wc-co-100566",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Young Adult Program",
   "organization": {
    "id": "wc-org-1103",
@@ -32570,7 +32570,7 @@
  },
  {
   "id": "wc-co-100567",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transgender Program",
   "organization": {
    "id": "wc-org-1103",
@@ -32632,7 +32632,7 @@
  },
  {
   "id": "wc-co-100568",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "HIV/STI screenings",
   "organization": {
    "id": "wc-org-1103",
@@ -32694,7 +32694,7 @@
  },
  {
   "id": "wc-co-100569",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Career Preparation",
   "organization": {
    "id": "wc-org-1109",
@@ -32757,7 +32757,7 @@
  },
  {
   "id": "wc-co-100570",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mental Health Counseling",
   "organization": {
    "id": "wc-org-1109",
@@ -32809,7 +32809,7 @@
  },
  {
   "id": "wc-co-100571",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24/7 Shelter",
   "organization": {
    "id": "wc-org-1111",
@@ -32893,7 +32893,7 @@
  },
  {
   "id": "wc-co-100572",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Work Readiness English (AELA)",
   "organization": {
    "id": "wc-org-1112",
@@ -32958,7 +32958,7 @@
  },
  {
   "id": "wc-co-100573",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Career Readiness ESL (CRESL)",
   "organization": {
    "id": "wc-org-1112",
@@ -33039,7 +33039,7 @@
  },
  {
   "id": "wc-co-100574",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Career Readiness ESL (CRESL)",
   "organization": {
    "id": "wc-org-1112",
@@ -33120,7 +33120,7 @@
  },
  {
   "id": "wc-co-100575",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Supported Employment",
   "organization": {
    "id": "wc-org-1115",
@@ -33193,7 +33193,7 @@
  },
  {
   "id": "wc-co-100576",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FREE Online Spanish Classes",
   "organization": {
    "id": "wc-org-1115",
@@ -33257,7 +33257,7 @@
  },
  {
   "id": "wc-co-100577",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mi Casa Resource Center",
   "organization": {
    "id": "wc-org-1117",
@@ -33309,7 +33309,7 @@
  },
  {
   "id": "wc-co-100578",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community College of Denver",
   "organization": {
    "id": "wc-org-1117",
@@ -33361,7 +33361,7 @@
  },
  {
   "id": "wc-co-100579",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Day Services",
   "organization": {
    "id": "wc-org-1119",
@@ -33430,7 +33430,7 @@
  },
  {
   "id": "wc-co-100580",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Shelter",
   "organization": {
    "id": "wc-org-1119",
@@ -33504,7 +33504,7 @@
  },
  {
   "id": "wc-co-100581",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Support Services",
   "organization": {
    "id": "wc-org-1119",
@@ -33567,7 +33567,7 @@
  },
  {
   "id": "wc-co-100582",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Outreach",
   "organization": {
    "id": "wc-org-1119",
@@ -33641,7 +33641,7 @@
  },
  {
   "id": "wc-co-100583",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Housing",
   "organization": {
    "id": "wc-org-1119",
@@ -33705,7 +33705,7 @@
  },
  {
   "id": "wc-co-100584",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24-Hour Crisis & Information Line",
   "organization": {
    "id": "wc-org-1124",
@@ -33751,7 +33751,7 @@
  },
  {
   "id": "wc-co-100585",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency Shelter",
   "organization": {
    "id": "wc-org-1124",
@@ -33799,7 +33799,7 @@
  },
  {
   "id": "wc-co-100586",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Non-Residential Counseling & Advocacy",
   "organization": {
    "id": "wc-org-1124",
@@ -33845,7 +33845,7 @@
  },
  {
   "id": "wc-co-100587",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Extended Stay Program",
   "organization": {
    "id": "wc-org-1124",
@@ -33921,7 +33921,7 @@
  },
  {
   "id": "wc-co-100588",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Career Pathways",
   "organization": {
    "id": "wc-org-1128",
@@ -33974,7 +33974,7 @@
  },
  {
   "id": "wc-co-100589",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mental Health Services",
   "organization": {
    "id": "wc-org-1129",
@@ -34026,7 +34026,7 @@
  },
  {
   "id": "wc-co-100590",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Opioid Addiction Walk-In Clinic",
   "organization": {
    "id": "wc-org-1129",
@@ -34089,7 +34089,7 @@
  },
  {
   "id": "wc-co-100591",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Walk-In Center",
   "organization": {
    "id": "wc-org-1129",
@@ -34141,7 +34141,7 @@
  },
  {
   "id": "wc-co-100593",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Food Pantry",
   "organization": {
    "id": "wc-org-1132",
@@ -34205,7 +34205,7 @@
  },
  {
   "id": "wc-co-100594",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Food Pantry",
   "organization": {
    "id": "wc-org-1132",
@@ -34269,7 +34269,7 @@
  },
  {
   "id": "wc-co-100595",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Material Resources",
   "organization": {
    "id": "wc-org-1132",
@@ -34333,7 +34333,7 @@
  },
  {
   "id": "wc-co-100596",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "SNAP",
   "organization": {
    "id": "wc-org-1132",
@@ -34389,7 +34389,7 @@
  },
  {
   "id": "wc-co-100597",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RTD Light Rail/Bus passes",
   "organization": {
    "id": "wc-org-1132",
@@ -34441,7 +34441,7 @@
  },
  {
   "id": "wc-co-100598",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Older Adult Support",
   "organization": {
    "id": "wc-org-1132",
@@ -34524,7 +34524,7 @@
  },
  {
   "id": "wc-co-100599",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1139",
@@ -34598,7 +34598,7 @@
  },
  {
   "id": "wc-co-100600",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Market",
   "organization": {
    "id": "wc-org-1139",
@@ -34662,7 +34662,7 @@
  },
  {
   "id": "wc-co-100601",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Care Services",
   "organization": {
    "id": "wc-org-1141",
@@ -34725,7 +34725,7 @@
  },
  {
   "id": "wc-co-100602",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "HIV Support Services",
   "organization": {
    "id": "wc-org-1141",
@@ -34791,7 +34791,7 @@
  },
  {
   "id": "wc-co-100603",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Eviction Legal Defense",
   "organization": {
    "id": "wc-org-1143",
@@ -34855,7 +34855,7 @@
  },
  {
   "id": "wc-co-100604",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Benefits Assistance Program",
   "organization": {
    "id": "wc-org-1143",
@@ -34930,7 +34930,7 @@
  },
  {
   "id": "wc-co-100605",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1145",
@@ -34995,7 +34995,7 @@
  },
  {
   "id": "wc-co-100606",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resources & Referral Services",
   "organization": {
    "id": "wc-org-1146",
@@ -35066,7 +35066,7 @@
  },
  {
   "id": "wc-co-100607",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Indian Child Welfare Services",
   "organization": {
    "id": "wc-org-1146",
@@ -35137,7 +35137,7 @@
  },
  {
   "id": "wc-co-100608",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "MY Denver Card",
   "organization": {
    "id": "wc-org-3",
@@ -35200,7 +35200,7 @@
  },
  {
   "id": "wc-co-100609",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Shelter",
   "organization": {
    "id": "wc-org-1149",
@@ -35275,7 +35275,7 @@
  },
  {
   "id": "wc-co-100610",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rental Assistance",
   "organization": {
    "id": "wc-org-1149",
@@ -35339,7 +35339,7 @@
  },
  {
   "id": "wc-co-100611",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Move-in/Deposit Assistance",
   "organization": {
    "id": "wc-org-1149",
@@ -35403,7 +35403,7 @@
  },
  {
   "id": "wc-co-100612",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Syringe Access",
   "organization": {
    "id": "wc-org-1152",
@@ -35455,7 +35455,7 @@
  },
  {
   "id": "wc-co-100613",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "HIV/HCV/STI testing",
   "organization": {
    "id": "wc-org-1152",
@@ -35507,7 +35507,7 @@
  },
  {
   "id": "wc-co-100614",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Syringe Access",
   "organization": {
    "id": "wc-org-1152",
@@ -35559,7 +35559,7 @@
  },
  {
   "id": "wc-co-100615",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Legal Representation",
   "organization": {
    "id": "wc-org-1155",
@@ -35624,7 +35624,7 @@
  },
  {
   "id": "wc-co-100616",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Harry and Jeanette Weinberg Food Pantry",
   "organization": {
    "id": "wc-org-1156",
@@ -35696,7 +35696,7 @@
  },
  {
   "id": "wc-co-100617",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lunchbox Express",
   "organization": {
    "id": "wc-org-1156",
@@ -35769,7 +35769,7 @@
  },
  {
   "id": "wc-co-100618",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Day Program",
   "organization": {
    "id": "wc-org-1158",
@@ -35850,7 +35850,7 @@
  },
  {
   "id": "wc-co-100619",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Laradon Individual Employment",
   "organization": {
    "id": "wc-org-1158",
@@ -35923,7 +35923,7 @@
  },
  {
   "id": "wc-co-100620",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Weekly Food Distribution",
   "organization": {
    "id": "wc-org-1160",
@@ -35990,7 +35990,7 @@
  },
  {
   "id": "wc-co-100621",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Homeless Outreach",
   "organization": {
    "id": "wc-org-1160",
@@ -36048,7 +36048,7 @@
  },
  {
   "id": "wc-co-100622",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Case Management Agency (CMA) Services",
   "organization": {
    "id": "wc-org-1162",
@@ -36137,7 +36137,7 @@
  },
  {
   "id": "wc-co-100623",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver START",
   "organization": {
    "id": "wc-org-1162",
@@ -36226,7 +36226,7 @@
  },
  {
   "id": "wc-co-100624",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Early Intervention / Behavioral Health",
   "organization": {
    "id": "wc-org-1162",
@@ -36299,7 +36299,7 @@
  },
  {
   "id": "wc-co-100625",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Support Services Program",
   "organization": {
    "id": "wc-org-1162",
@@ -36380,7 +36380,7 @@
  },
  {
   "id": "wc-co-100626",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Homes for All Veterans",
   "organization": {
    "id": "wc-org-1162",
@@ -36454,7 +36454,7 @@
  },
  {
   "id": "wc-co-100627",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community-Based English Classes",
   "organization": {
    "id": "wc-org-1167",
@@ -36516,7 +36516,7 @@
  },
  {
   "id": "wc-co-100628",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Career Pathways",
   "organization": {
    "id": "wc-org-1167",
@@ -36597,7 +36597,7 @@
  },
  {
   "id": "wc-co-100629",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "MEALS",
   "organization": {
    "id": "wc-org-1169",
@@ -36677,7 +36677,7 @@
  },
  {
   "id": "wc-co-100630",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "BETSY'S CUPBOARD",
   "organization": {
    "id": "wc-org-1169",
@@ -36757,7 +36757,7 @@
  },
  {
   "id": "wc-co-100631",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FAMILY PROGRAM",
   "organization": {
    "id": "wc-org-1169",
@@ -36837,7 +36837,7 @@
  },
  {
   "id": "wc-co-100632",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "SHOWERS",
   "organization": {
    "id": "wc-org-1169",
@@ -36915,7 +36915,7 @@
  },
  {
   "id": "wc-co-100633",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Laundry Facilities",
   "organization": {
    "id": "wc-org-1169",
@@ -37003,7 +37003,7 @@
  },
  {
   "id": "wc-co-100634",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "MAIL ACCESS",
   "organization": {
    "id": "wc-org-1169",
@@ -37081,7 +37081,7 @@
  },
  {
   "id": "wc-co-100635",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "BRIDGET'S BOUTIQUE",
   "organization": {
    "id": "wc-org-1169",
@@ -37169,7 +37169,7 @@
  },
  {
   "id": "wc-co-100636",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "JOB READINESS",
   "organization": {
    "id": "wc-org-1169",
@@ -37248,7 +37248,7 @@
  },
  {
   "id": "wc-co-100637",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "COMPUTER LAB",
   "organization": {
    "id": "wc-org-1169",
@@ -37326,7 +37326,7 @@
  },
  {
   "id": "wc-co-100638",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PEER RECOVERY",
   "organization": {
    "id": "wc-org-1169",
@@ -37404,7 +37404,7 @@
  },
  {
   "id": "wc-co-100639",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "CASE MANAGEMENT PROGRAM",
   "organization": {
    "id": "wc-org-1169",
@@ -37500,7 +37500,7 @@
  },
  {
   "id": "wc-co-100640",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PHYSICAL & MENTAL HEALTH",
   "organization": {
    "id": "wc-org-1169",
@@ -37579,7 +37579,7 @@
  },
  {
   "id": "wc-co-100641",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lawrence Street Community Center",
   "organization": {
    "id": "wc-org-1084",
@@ -37634,7 +37634,7 @@
  },
  {
   "id": "wc-co-100642",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ministry Outreach Center",
   "organization": {
    "id": "wc-org-1084",
@@ -37687,7 +37687,7 @@
  },
  {
   "id": "wc-co-100643",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Crossing",
   "organization": {
    "id": "wc-org-1084",
@@ -37763,7 +37763,7 @@
  },
  {
   "id": "wc-co-100644",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Housing Navigation Center",
   "organization": {
    "id": "wc-org-1184",
@@ -37822,7 +37822,7 @@
  },
  {
   "id": "wc-co-100645",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Housing Stability Program",
   "organization": {
    "id": "wc-org-1184",
@@ -37888,7 +37888,7 @@
  },
  {
   "id": "wc-co-100646",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency Family Shelter",
   "organization": {
    "id": "wc-org-1184",
@@ -37962,7 +37962,7 @@
  },
  {
   "id": "wc-co-100647",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rapid Re-Housing Programs",
   "organization": {
    "id": "wc-org-1184",
@@ -38033,7 +38033,7 @@
  },
  {
   "id": "wc-co-100648",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Street Outreach Program",
   "organization": {
    "id": "wc-org-1184",
@@ -38085,7 +38085,7 @@
  },
  {
   "id": "wc-co-100649",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veteran Service Office",
   "organization": {
    "id": "wc-org-1189",
@@ -38167,7 +38167,7 @@
  },
  {
   "id": "wc-co-100651",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Home Initiative",
   "organization": {
    "id": "wc-org-1191",
@@ -38231,7 +38231,7 @@
  },
  {
   "id": "wc-co-100653",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "School-Based Food Pantries",
   "organization": {
    "id": "wc-org-1193",
@@ -38314,7 +38314,7 @@
  },
  {
   "id": "wc-co-100654",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Weekend Nutrition",
   "organization": {
    "id": "wc-org-1193",
@@ -38403,7 +38403,7 @@
  },
  {
   "id": "wc-co-100655",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "School Fuel Snacks",
   "organization": {
    "id": "wc-org-1193",
@@ -38492,7 +38492,7 @@
  },
  {
   "id": "wc-co-100656",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Presbyterian Church Food Pantry",
   "organization": {
    "id": "wc-org-1196",
@@ -38546,7 +38546,7 @@
  },
  {
   "id": "wc-co-100657",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Outpatient Behavioral Health Services",
   "organization": {
    "id": "wc-org-1197",
@@ -38617,7 +38617,7 @@
  },
  {
   "id": "wc-co-100658",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Walk-in Crisis & Resource Center (WCRC)",
   "organization": {
    "id": "wc-org-1197",
@@ -38669,7 +38669,7 @@
  },
  {
   "id": "wc-co-100661",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Housing Navigation",
   "organization": {
    "id": "wc-org-1201",
@@ -38721,7 +38721,7 @@
  },
  {
   "id": "wc-co-100662",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Distribution",
   "organization": {
    "id": "wc-org-1201",
@@ -38786,7 +38786,7 @@
  },
  {
   "id": "wc-co-100663",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Services Closet",
   "organization": {
    "id": "wc-org-1201",
@@ -38840,7 +38840,7 @@
  },
  {
   "id": "wc-co-100664",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Basic Needs Assistance",
   "organization": {
    "id": "wc-org-1201",
@@ -38904,7 +38904,7 @@
  },
  {
   "id": "wc-co-100665",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "RTD Vouchers",
   "organization": {
    "id": "wc-org-1201",
@@ -38956,7 +38956,7 @@
  },
  {
   "id": "wc-co-100666",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resource Network",
   "organization": {
    "id": "wc-org-1206",
@@ -39039,7 +39039,7 @@
  },
  {
   "id": "wc-co-100673",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC at Bennett Community Center",
   "organization": {
    "id": "wc-org-1213",
@@ -39129,7 +39129,7 @@
  },
  {
   "id": "wc-co-100674",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Westminster WIC Clinic",
   "organization": {
    "id": "wc-org-1213",
@@ -39219,7 +39219,7 @@
  },
  {
   "id": "wc-co-100675",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC at Brighton Clinic",
   "organization": {
    "id": "wc-org-1213",
@@ -39317,7 +39317,7 @@
  },
  {
   "id": "wc-co-100676",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC at Commerce City Clinic",
   "organization": {
    "id": "wc-org-1213",
@@ -39407,7 +39407,7 @@
  },
  {
   "id": "wc-co-100678",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Good Shepherd Food Pantry",
   "organization": {
    "id": "wc-org-1218",
@@ -39471,7 +39471,7 @@
  },
  {
   "id": "wc-co-100679",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Resource Navigation",
   "organization": {
    "id": "wc-org-1219",
@@ -39552,7 +39552,7 @@
  },
  {
   "id": "wc-co-100680",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Childhood Mental Health Consultation",
   "organization": {
    "id": "wc-org-1219",
@@ -39633,7 +39633,7 @@
  },
  {
   "id": "wc-co-100681",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1221",
@@ -39689,7 +39689,7 @@
  },
  {
   "id": "wc-co-100682",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Head Start Enrollment",
   "organization": {
    "id": "wc-org-1222",
@@ -39786,7 +39786,7 @@
  },
  {
   "id": "wc-co-100683",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transportation",
   "organization": {
    "id": "wc-org-1223",
@@ -39848,7 +39848,7 @@
  },
  {
   "id": "wc-co-100684",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Partners Office",
   "organization": {
    "id": "wc-org-1224",
@@ -39904,7 +39904,7 @@
  },
  {
   "id": "wc-co-100685",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "A-Lift",
   "organization": {
    "id": "wc-org-1225",
@@ -39986,7 +39986,7 @@
  },
  {
   "id": "wc-co-100686",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Via Mobility",
   "organization": {
    "id": "wc-org-1226",
@@ -40068,7 +40068,7 @@
  },
  {
   "id": "wc-co-100687",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Denver Regional Council of Governments (DRCOG)",
   "organization": {
    "id": "wc-org-1227",
@@ -40150,7 +40150,7 @@
  },
  {
   "id": "wc-co-100688",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Homeless Navigators",
   "organization": {
    "id": "wc-org-1228",
@@ -40212,7 +40212,7 @@
  },
  {
   "id": "wc-co-100689",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Parents as Teachers",
   "organization": {
    "id": "wc-org-1221",
@@ -40302,7 +40302,7 @@
  },
  {
   "id": "wc-co-100690",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Stability Support Services",
   "organization": {
    "id": "wc-org-1221",
@@ -40365,7 +40365,7 @@
  },
  {
   "id": "wc-co-100691",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Respite Housing Program",
   "organization": {
    "id": "wc-org-1184",
@@ -40418,7 +40418,7 @@
  },
  {
   "id": "wc-co-100692",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Severe Weather Activation Program (SWAP)",
   "organization": {
    "id": "wc-org-1184",
@@ -40481,7 +40481,7 @@
  },
  {
   "id": "wc-co-100693",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Advocacy for Individuals with IDD",
   "organization": {
    "id": "wc-org-1233",
@@ -40562,7 +40562,7 @@
  },
  {
   "id": "wc-co-100694",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Legal Advocacy",
   "organization": {
    "id": "wc-org-1234",
@@ -40605,7 +40605,7 @@
  },
  {
   "id": "wc-co-100695",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Volunteer Child Advocacy",
   "organization": {
    "id": "wc-org-1235",
@@ -40685,7 +40685,7 @@
  },
  {
   "id": "wc-co-100696",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "ADAMS COUNTY HOMELESSNESS RESOLUTION TEAM",
   "organization": {
    "id": "wc-org-1236",
@@ -40753,7 +40753,7 @@
  },
  {
   "id": "wc-co-100697",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "ADAMS COUNTY DAY WORKS",
   "organization": {
    "id": "wc-org-1237",
@@ -40815,7 +40815,7 @@
  },
  {
   "id": "wc-co-100702",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency family shelter",
   "organization": {
    "id": "wc-org-1242",
@@ -40899,7 +40899,7 @@
  },
  {
   "id": "wc-co-100703",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transitional family shelter",
   "organization": {
    "id": "wc-org-1242",
@@ -40974,7 +40974,7 @@
  },
  {
   "id": "wc-co-100704",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transitional VA shelter",
   "organization": {
    "id": "wc-org-1242",
@@ -41055,7 +41055,7 @@
  },
  {
   "id": "wc-co-100705",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Cold weather activation",
   "organization": {
    "id": "wc-org-1242",
@@ -41118,7 +41118,7 @@
  },
  {
   "id": "wc-co-100706",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24/7 Crisis Line",
   "organization": {
    "id": "wc-org-1246",
@@ -41161,7 +41161,7 @@
  },
  {
   "id": "wc-co-100707",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency Shelter and Extended Stay Care",
   "organization": {
    "id": "wc-org-1246",
@@ -41217,7 +41217,7 @@
  },
  {
   "id": "wc-co-100708",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Court Advocacy Program",
   "organization": {
    "id": "wc-org-1246",
@@ -41260,7 +41260,7 @@
  },
  {
   "id": "wc-co-100709",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Brick and Mortar Pantry",
   "organization": {
    "id": "wc-org-1249",
@@ -41324,7 +41324,7 @@
  },
  {
   "id": "wc-co-100710",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Fresh Food Market",
   "organization": {
    "id": "wc-org-1249",
@@ -41378,7 +41378,7 @@
  },
  {
   "id": "wc-co-100711",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Utility Bill Payment Assistance",
   "organization": {
    "id": "wc-org-1249",
@@ -41431,7 +41431,7 @@
  },
  {
   "id": "wc-co-100712",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "IFCS Food Market",
   "organization": {
    "id": "wc-org-1252",
@@ -41495,7 +41495,7 @@
  },
  {
   "id": "wc-co-100713",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Utility Assistance",
   "organization": {
    "id": "wc-org-1252",
@@ -41558,7 +41558,7 @@
  },
  {
   "id": "wc-co-100714",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rec Center Passes",
   "organization": {
    "id": "wc-org-1252",
@@ -41629,7 +41629,7 @@
  },
  {
   "id": "wc-co-100716",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Full-Service Health Care",
   "organization": {
    "id": "wc-org-1256",
@@ -41702,7 +41702,7 @@
  },
  {
   "id": "wc-co-100717",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Health Insurance Assistance",
   "organization": {
    "id": "wc-org-1256",
@@ -41767,7 +41767,7 @@
  },
  {
   "id": "wc-co-100718",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Immunizations",
   "organization": {
    "id": "wc-org-1256",
@@ -41829,7 +41829,7 @@
  },
  {
   "id": "wc-co-100722",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Legal Advocacy Assistance",
   "organization": {
    "id": "wc-org-1262",
@@ -41881,7 +41881,7 @@
  },
  {
   "id": "wc-co-100723",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Via Mobility Services Paratransit",
   "organization": {
    "id": "wc-org-1263",
@@ -41961,7 +41961,7 @@
  },
  {
   "id": "wc-co-100724",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Via Mobility Services Family & Friends Mileage Reimbursement program",
   "organization": {
    "id": "wc-org-1263",
@@ -42031,7 +42031,7 @@
  },
  {
   "id": "wc-co-100725",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Workshops & Educational Opportunities",
   "organization": {
    "id": "wc-org-1265",
@@ -42102,7 +42102,7 @@
  },
  {
   "id": "wc-co-100729",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Yu Meh Food Market",
   "organization": {
    "id": "wc-org-1269",
@@ -42174,7 +42174,7 @@
  },
  {
   "id": "wc-co-100730",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Crisis Walk-In Clinic",
   "organization": {
    "id": "wc-org-1270",
@@ -42229,7 +42229,7 @@
  },
  {
   "id": "wc-co-100731",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Crisis Stabilization Unit",
   "organization": {
    "id": "wc-org-1270",
@@ -42294,7 +42294,7 @@
  },
  {
   "id": "wc-co-100732",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Withdrawal Management",
   "organization": {
    "id": "wc-org-1270",
@@ -42350,7 +42350,7 @@
  },
  {
   "id": "wc-co-100733",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mental Health & Behavioral Health Services",
   "organization": {
    "id": "wc-org-1270",
@@ -42412,7 +42412,7 @@
  },
  {
   "id": "wc-co-100734",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "English as a Second Language (ESL) classes",
   "organization": {
    "id": "wc-org-1274",
@@ -42483,7 +42483,7 @@
  },
  {
   "id": "wc-co-100735",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "English as a Second Language (ESL) classes",
   "organization": {
    "id": "wc-org-1274",
@@ -42554,7 +42554,7 @@
  },
  {
   "id": "wc-co-100736",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "English as a Second Language (ESL) classes",
   "organization": {
    "id": "wc-org-1274",
@@ -42625,7 +42625,7 @@
  },
  {
   "id": "wc-co-100744",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Advocacy",
   "organization": {
    "id": "wc-org-1265",
@@ -42696,7 +42696,7 @@
  },
  {
   "id": "wc-co-100745",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Early Intervention",
   "organization": {
    "id": "wc-org-1285",
@@ -42797,7 +42797,7 @@
  },
  {
   "id": "wc-co-100746",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Long-Term Care Case Management",
   "organization": {
    "id": "wc-org-1285",
@@ -42887,7 +42887,7 @@
  },
  {
   "id": "wc-co-100747",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "English Language Program",
   "organization": {
    "id": "wc-org-1269",
@@ -42940,7 +42940,7 @@
  },
  {
   "id": "wc-co-100748",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Tuesday and Thursday Services",
   "organization": {
    "id": "wc-org-1288",
@@ -43007,7 +43007,7 @@
  },
  {
   "id": "wc-co-100749",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mailing Site",
   "organization": {
    "id": "wc-org-1288",
@@ -43069,7 +43069,7 @@
  },
  {
   "id": "wc-co-100750",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Resources",
   "organization": {
    "id": "wc-org-1288",
@@ -43124,7 +43124,7 @@
  },
  {
   "id": "wc-co-100751",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Connection Center",
   "organization": {
    "id": "wc-org-1291",
@@ -43188,7 +43188,7 @@
  },
  {
   "id": "wc-co-100752",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "IMPACT Program",
   "organization": {
    "id": "wc-org-1291",
@@ -43242,7 +43242,7 @@
  },
  {
   "id": "wc-co-100754",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Courthouse eviction clinic",
   "organization": {
    "id": "wc-org-1294",
@@ -43306,7 +43306,7 @@
  },
  {
   "id": "wc-co-100755",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "ID Project",
   "organization": {
    "id": "wc-org-1295",
@@ -43369,7 +43369,7 @@
  },
  {
   "id": "wc-co-100783",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "General Assistance",
   "organization": {
    "id": "wc-org-175",
@@ -43435,7 +43435,7 @@
  },
  {
   "id": "wc-co-100784",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Severe Weather Hotline",
   "organization": {
    "id": "wc-org-175",
@@ -43498,7 +43498,7 @@
  },
  {
   "id": "wc-co-100785",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clinic Services",
   "organization": {
    "id": "wc-org-1325",
@@ -43568,7 +43568,7 @@
  },
  {
   "id": "wc-co-100786",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Weekend Food Delivery",
   "organization": {
    "id": "wc-org-1326",
@@ -43651,7 +43651,7 @@
  },
  {
   "id": "wc-co-100787",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veterans Services",
   "organization": {
    "id": "wc-org-1327",
@@ -43724,7 +43724,7 @@
  },
  {
   "id": "wc-co-100788",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Birth & Death Certificates",
   "organization": {
    "id": "wc-org-1328",
@@ -43796,7 +43796,7 @@
  },
  {
   "id": "wc-co-100789",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Outreach Court",
   "organization": {
    "id": "wc-org-1329",
@@ -43860,7 +43860,7 @@
  },
  {
   "id": "wc-co-100790",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Student Food Pantry",
   "organization": {
    "id": "wc-org-1330",
@@ -43925,7 +43925,7 @@
  },
  {
   "id": "wc-co-100791",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Student Project Center",
   "organization": {
    "id": "wc-org-1330",
@@ -43988,7 +43988,7 @@
  },
  {
   "id": "wc-co-100792",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult High School Diploma (AHSD) Program",
   "organization": {
    "id": "wc-org-1330",
@@ -44051,7 +44051,7 @@
  },
  {
   "id": "wc-co-100793",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Case Management",
   "organization": {
    "id": "wc-org-1333",
@@ -44127,7 +44127,7 @@
  },
  {
   "id": "wc-co-100794",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veteran Support",
   "organization": {
    "id": "wc-org-1333",
@@ -44190,7 +44190,7 @@
  },
  {
   "id": "wc-co-100795",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "How to Access Services",
   "organization": {
    "id": "wc-org-1335",
@@ -44261,7 +44261,7 @@
  },
  {
   "id": "wc-co-100796",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Individual Advocacy",
   "organization": {
    "id": "wc-org-1336",
@@ -44341,7 +44341,7 @@
  },
  {
   "id": "wc-co-100797",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Self-Sufficiency",
   "organization": {
    "id": "wc-org-1337",
@@ -44423,7 +44423,7 @@
  },
  {
   "id": "wc-co-100798",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1338",
@@ -44487,7 +44487,7 @@
  },
  {
   "id": "wc-co-100799",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transportation",
   "organization": {
    "id": "wc-org-1339",
@@ -44560,7 +44560,7 @@
  },
  {
   "id": "wc-co-100801",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Home Care Allowance",
   "organization": {
    "id": "wc-org-175",
@@ -44652,7 +44652,7 @@
  },
  {
   "id": "wc-co-100802",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC Arvada",
   "organization": {
    "id": "wc-org-1342",
@@ -44742,7 +44742,7 @@
  },
  {
   "id": "wc-co-100803",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC Lakewood",
   "organization": {
    "id": "wc-org-1342",
@@ -44832,7 +44832,7 @@
  },
  {
   "id": "wc-co-100804",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC Littleton",
   "organization": {
    "id": "wc-org-1342",
@@ -44922,7 +44922,7 @@
  },
  {
   "id": "wc-co-100805",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC Wheat Ridge",
   "organization": {
    "id": "wc-org-1342",
@@ -45012,7 +45012,7 @@
  },
  {
   "id": "wc-co-100806",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Arvada Head Start",
   "organization": {
    "id": "wc-org-1346",
@@ -45093,7 +45093,7 @@
  },
  {
   "id": "wc-co-100807",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Wheat Ridge Head Start",
   "organization": {
    "id": "wc-org-1346",
@@ -45174,7 +45174,7 @@
  },
  {
   "id": "wc-co-100808",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Jefferson County Head Start",
   "organization": {
    "id": "wc-org-1346",
@@ -45255,7 +45255,7 @@
  },
  {
   "id": "wc-co-100809",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Jefferson County Head Start",
   "organization": {
    "id": "wc-org-1346",
@@ -45336,7 +45336,7 @@
  },
  {
   "id": "wc-co-100810",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lakewood Clinic",
   "organization": {
    "id": "wc-org-1350",
@@ -45417,7 +45417,7 @@
  },
  {
   "id": "wc-co-100811",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ralston House Child Advocacy Center",
   "organization": {
    "id": "wc-org-1351",
@@ -45489,7 +45489,7 @@
  },
  {
   "id": "wc-co-100812",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "North Wadsworth Office",
   "organization": {
    "id": "wc-org-1352",
@@ -45561,7 +45561,7 @@
  },
  {
   "id": "wc-co-100813",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Evergreen Office",
   "organization": {
    "id": "wc-org-1352",
@@ -45633,7 +45633,7 @@
  },
  {
   "id": "wc-co-100814",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Independence Office",
   "organization": {
    "id": "wc-org-1352",
@@ -45705,7 +45705,7 @@
  },
  {
   "id": "wc-co-100815",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Alameda Office",
   "organization": {
    "id": "wc-org-1352",
@@ -45777,7 +45777,7 @@
  },
  {
   "id": "wc-co-100816",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Union Square Health Plaza",
   "organization": {
    "id": "wc-org-1352",
@@ -45849,7 +45849,7 @@
  },
  {
   "id": "wc-co-100817",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "West Colfax Office",
   "organization": {
    "id": "wc-org-1352",
@@ -45921,7 +45921,7 @@
  },
  {
   "id": "wc-co-100818",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Crisis & Recovery Center",
   "organization": {
    "id": "wc-org-1352",
@@ -45983,7 +45983,7 @@
  },
  {
   "id": "wc-co-100819",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Residential Recovery",
   "organization": {
    "id": "wc-org-1352",
@@ -46054,7 +46054,7 @@
  },
  {
   "id": "wc-co-100820",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "BGOLDN Fresh Food Pantry",
   "organization": {
    "id": "wc-org-1360",
@@ -46134,7 +46134,7 @@
  },
  {
   "id": "wc-co-100821",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Home Delivery",
   "organization": {
    "id": "wc-org-1360",
@@ -46198,7 +46198,7 @@
  },
  {
   "id": "wc-co-100822",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Shower and Laundry Services",
   "organization": {
    "id": "wc-org-1362",
@@ -46260,7 +46260,7 @@
  },
  {
   "id": "wc-co-100823",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Shower and Laundry Services",
   "organization": {
    "id": "wc-org-1362",
@@ -46322,7 +46322,7 @@
  },
  {
   "id": "wc-co-100824",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "PorchLight Navigation",
   "organization": {
    "id": "wc-org-1364",
@@ -46379,7 +46379,7 @@
  },
  {
   "id": "wc-co-100825",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Application Assistance",
   "organization": {
    "id": "wc-org-1365",
@@ -46446,7 +46446,7 @@
  },
  {
   "id": "wc-co-100826",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Application Assistance",
   "organization": {
    "id": "wc-org-1365",
@@ -46513,7 +46513,7 @@
  },
  {
   "id": "wc-co-100827",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Youth Alliance at avi",
   "organization": {
    "id": "wc-org-1367",
@@ -46576,7 +46576,7 @@
  },
  {
   "id": "wc-co-100828",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Stepping Stone Support Center",
   "organization": {
    "id": "wc-org-1368",
@@ -46640,7 +46640,7 @@
  },
  {
   "id": "wc-co-100829",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nourishing Success School Program",
   "organization": {
    "id": "wc-org-1360",
@@ -46721,7 +46721,7 @@
  },
  {
   "id": "wc-co-100830",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Court appointed special advocates",
   "organization": {
    "id": "wc-org-1367",
@@ -46802,7 +46802,7 @@
  },
  {
   "id": "wc-co-100831",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1371",
@@ -46866,7 +46866,7 @@
  },
  {
   "id": "wc-co-100832",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1371",
@@ -46930,7 +46930,7 @@
  },
  {
   "id": "wc-co-100834",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1374",
@@ -47008,7 +47008,7 @@
  },
  {
   "id": "wc-co-100835",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Homeless Engagement, Assistance and Resource Team (HEART)",
   "organization": {
    "id": "wc-org-1375",
@@ -47071,7 +47071,7 @@
  },
  {
   "id": "wc-co-100836",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "DC Cares",
   "organization": {
    "id": "wc-org-1376",
@@ -47159,7 +47159,7 @@
  },
  {
   "id": "wc-co-100837",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Link On Demand",
   "organization": {
    "id": "wc-org-1377",
@@ -47237,7 +47237,7 @@
  },
  {
   "id": "wc-co-100838",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Health Resource Navigation",
   "organization": {
    "id": "wc-org-1378",
@@ -47300,7 +47300,7 @@
  },
  {
   "id": "wc-co-100839",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1379",
@@ -47380,7 +47380,7 @@
  },
  {
   "id": "wc-co-100840",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clothing & Essentials",
   "organization": {
    "id": "wc-org-1379",
@@ -47459,7 +47459,7 @@
  },
  {
   "id": "wc-co-100841",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency Financial Assistance",
   "organization": {
    "id": "wc-org-1379",
@@ -47540,7 +47540,7 @@
  },
  {
   "id": "wc-co-100842",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Old Age Pension (OAP)",
   "organization": {
    "id": "wc-org-111",
@@ -47631,7 +47631,7 @@
  },
  {
   "id": "wc-co-100843",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Free Food Market",
   "organization": {
    "id": "wc-org-1383",
@@ -47715,7 +47715,7 @@
  },
  {
   "id": "wc-co-100844",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Parker Behavioral Health Services",
   "organization": {
    "id": "wc-org-1384",
@@ -47788,7 +47788,7 @@
  },
  {
   "id": "wc-co-100845",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Tutoring",
   "organization": {
    "id": "wc-org-48",
@@ -47861,7 +47861,7 @@
  },
  {
   "id": "wc-co-100846",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Tech Tutoring",
   "organization": {
    "id": "wc-org-48",
@@ -47934,7 +47934,7 @@
  },
  {
   "id": "wc-co-100847",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Basic Education/GED",
   "organization": {
    "id": "wc-org-12",
@@ -48005,7 +48005,7 @@
  },
  {
   "id": "wc-co-100848",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transportation",
   "organization": {
    "id": "wc-org-1388",
@@ -48095,7 +48095,7 @@
  },
  {
   "id": "wc-co-100849",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Help at Home",
   "organization": {
    "id": "wc-org-1388",
@@ -48175,7 +48175,7 @@
  },
  {
   "id": "wc-co-100850",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Companionship",
   "organization": {
    "id": "wc-org-1388",
@@ -48255,7 +48255,7 @@
  },
  {
   "id": "wc-co-100851",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Equipment Loan Closet",
   "organization": {
    "id": "wc-org-1388",
@@ -48336,7 +48336,7 @@
  },
  {
   "id": "wc-co-100852",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resource Navigation",
   "organization": {
    "id": "wc-org-1388",
@@ -48425,7 +48425,7 @@
  },
  {
   "id": "wc-co-100853",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Self Help Center",
   "organization": {
    "id": "wc-org-1393",
@@ -48487,7 +48487,7 @@
  },
  {
   "id": "wc-co-100854",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veterans Benefits and Services",
   "organization": {
    "id": "wc-org-1394",
@@ -48551,7 +48551,7 @@
  },
  {
   "id": "wc-co-100855",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WrapAround Program",
   "organization": {
    "id": "wc-org-1395",
@@ -48648,7 +48648,7 @@
  },
  {
   "id": "wc-co-100856",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Help & Hope Center's Mobile Food Pantry",
   "organization": {
    "id": "wc-org-1379",
@@ -48731,7 +48731,7 @@
  },
  {
   "id": "wc-co-100857",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Manna Care - Food Pantry",
   "organization": {
    "id": "wc-org-1397",
@@ -48805,7 +48805,7 @@
  },
  {
   "id": "wc-co-100858",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Rock Food Bank",
   "organization": {
    "id": "wc-org-1398",
@@ -48872,7 +48872,7 @@
  },
  {
   "id": "wc-co-100859",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24-Hour Crisis Line",
   "organization": {
    "id": "wc-org-1399",
@@ -48925,7 +48925,7 @@
  },
  {
   "id": "wc-co-100860",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency Shelter",
   "organization": {
    "id": "wc-org-1399",
@@ -48980,7 +48980,7 @@
  },
  {
   "id": "wc-co-100861",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Legal Advocacy",
   "organization": {
    "id": "wc-org-1399",
@@ -49033,7 +49033,7 @@
  },
  {
   "id": "wc-co-100862",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Advocacy",
   "organization": {
    "id": "wc-org-1402",
@@ -49107,7 +49107,7 @@
  },
  {
   "id": "wc-co-100863",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Therapy",
   "organization": {
    "id": "wc-org-1399",
@@ -49160,7 +49160,7 @@
  },
  {
   "id": "wc-co-100864",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "I Need a Ride",
   "organization": {
    "id": "wc-org-1404",
@@ -49250,7 +49250,7 @@
  },
  {
   "id": "wc-co-100865",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Castle Rock Mental Health Services",
   "organization": {
    "id": "wc-org-1405",
@@ -49323,7 +49323,7 @@
  },
  {
   "id": "wc-co-100866",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resource Coordination Program",
   "organization": {
    "id": "wc-org-1406",
@@ -49420,7 +49420,7 @@
  },
  {
   "id": "wc-co-100867",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Long-Term Care Case Management",
   "organization": {
    "id": "wc-org-1406",
@@ -49493,7 +49493,7 @@
  },
  {
   "id": "wc-co-100868",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)",
   "organization": {
    "id": "wc-org-1378",
@@ -49612,7 +49612,7 @@
  },
  {
   "id": "wc-co-100870",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Protective Services (APS)",
   "organization": {
    "id": "wc-org-111",
@@ -49693,7 +49693,7 @@
  },
  {
   "id": "wc-co-100871",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Colorado Child Care Assistance Program (CCCAP)",
   "organization": {
    "id": "wc-org-111",
@@ -49798,7 +49798,7 @@
  },
  {
   "id": "wc-co-100873",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Naloxone and Fentanyl Test Strip Requests",
   "organization": {
    "id": "wc-org-1378",
@@ -49860,7 +49860,7 @@
  },
  {
   "id": "wc-co-100876",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Housing Counseling",
   "organization": {
    "id": "wc-org-1414",
@@ -49932,7 +49932,7 @@
  },
  {
   "id": "wc-co-100877",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Student Weekend Bags",
   "organization": {
    "id": "wc-org-1417",
@@ -50031,7 +50031,7 @@
  },
  {
   "id": "wc-co-100878",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Grocery Program",
   "organization": {
    "id": "wc-org-1417",
@@ -50114,7 +50114,7 @@
  },
  {
   "id": "wc-co-100879",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Douglas County Young Adult Employment Program",
   "organization": {
    "id": "wc-org-12",
@@ -50203,7 +50203,7 @@
  },
  {
   "id": "wc-co-100880",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Manna Connect",
   "organization": {
    "id": "wc-org-1420",
@@ -50277,7 +50277,7 @@
  },
  {
   "id": "wc-co-100881",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Advocacy and Safeline Support",
   "organization": {
    "id": "wc-org-1421",
@@ -50331,7 +50331,7 @@
  },
  {
   "id": "wc-co-100882",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Personal Finance",
   "organization": {
    "id": "wc-org-1420",
@@ -50394,7 +50394,7 @@
  },
  {
   "id": "wc-co-100883",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Parent Café",
   "organization": {
    "id": "wc-org-1420",
@@ -50466,7 +50466,7 @@
  },
  {
   "id": "wc-co-100884",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nancy’s Market",
   "organization": {
    "id": "wc-org-1424",
@@ -50538,7 +50538,7 @@
  },
  {
   "id": "wc-co-100885",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Limited Financial Assistance",
   "organization": {
    "id": "wc-org-1424",
@@ -50612,7 +50612,7 @@
  },
  {
   "id": "wc-co-100886",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Meet with Social Worker",
   "organization": {
    "id": "wc-org-1383",
@@ -50683,7 +50683,7 @@
  },
  {
   "id": "wc-co-100888",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nutrition Programs",
   "organization": {
    "id": "wc-org-1427",
@@ -50748,7 +50748,7 @@
  },
  {
   "id": "wc-co-100889",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Aid to the Needy Disabled (AND) and Aid to the Blind (AB)",
   "organization": {
    "id": "wc-org-111",
@@ -50839,7 +50839,7 @@
  },
  {
   "id": "wc-co-100890",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Home Care Allowance (HCA)",
   "organization": {
    "id": "wc-org-111",
@@ -50912,7 +50912,7 @@
  },
  {
   "id": "wc-co-100891",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Marketplace Shopping",
   "organization": {
    "id": "wc-org-1431",
@@ -50982,7 +50982,7 @@
  },
  {
   "id": "wc-co-100892",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Keeping Seniors Housed",
   "organization": {
    "id": "wc-org-1431",
@@ -51064,7 +51064,7 @@
  },
  {
   "id": "wc-co-100893",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Keeping Families Housed",
   "organization": {
    "id": "wc-org-1431",
@@ -51137,7 +51137,7 @@
  },
  {
   "id": "wc-co-100894",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Energy/Utilities Assistance",
   "organization": {
    "id": "wc-org-1431",
@@ -51200,7 +51200,7 @@
  },
  {
   "id": "wc-co-100895",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resource Bridge",
   "organization": {
    "id": "wc-org-1435",
@@ -51283,7 +51283,7 @@
  },
  {
   "id": "wc-co-100896",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "FRIENDS Unlimited Day Program",
   "organization": {
    "id": "wc-org-1436",
@@ -51346,7 +51346,7 @@
  },
  {
   "id": "wc-co-100897",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "UPK",
   "organization": {
    "id": "wc-org-1437",
@@ -51417,7 +51417,7 @@
  },
  {
   "id": "wc-co-100898",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Housing Choice Vouchers",
   "organization": {
    "id": "wc-org-1438",
@@ -51496,7 +51496,7 @@
  },
  {
   "id": "wc-co-100900",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transportation Assistance",
   "organization": {
    "id": "wc-org-1431",
@@ -51566,7 +51566,7 @@
  },
  {
   "id": "wc-co-100901",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pathways",
   "organization": {
    "id": "wc-org-1435",
@@ -51639,7 +51639,7 @@
  },
  {
   "id": "wc-co-100902",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Meals on Wheels",
   "organization": {
    "id": "wc-org-1442",
@@ -51730,7 +51730,7 @@
  },
  {
   "id": "wc-co-100903",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Easyride Transportation",
   "organization": {
    "id": "wc-org-1443",
@@ -51820,7 +51820,7 @@
  },
  {
   "id": "wc-co-100904",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Senior Services Loan Closet",
   "organization": {
    "id": "wc-org-1443",
@@ -51909,7 +51909,7 @@
  },
  {
   "id": "wc-co-100905",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Broomfield Reproductive Health Clinic",
   "organization": {
    "id": "wc-org-1445",
@@ -52005,7 +52005,7 @@
  },
  {
   "id": "wc-co-100906",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Project Homecoming",
   "organization": {
    "id": "wc-org-1442",
@@ -52088,7 +52088,7 @@
  },
  {
   "id": "wc-co-100907",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Broomfield County WIC Clinic",
   "organization": {
    "id": "wc-org-1447",
@@ -52142,7 +52142,7 @@
  },
  {
   "id": "wc-co-100908",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Severe Weather Activation Program (SWAP)",
   "organization": {
    "id": "wc-org-1448",
@@ -52205,7 +52205,7 @@
  },
  {
   "id": "wc-co-100909",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Centennial Elementary School Mobile Pantry",
   "organization": {
    "id": "wc-org-1449",
@@ -52277,7 +52277,7 @@
  },
  {
   "id": "wc-co-100910",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "For Families",
   "organization": {
    "id": "wc-org-1450",
@@ -52348,7 +52348,7 @@
  },
  {
   "id": "wc-co-100911",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Cash Programs",
   "organization": {
    "id": "wc-org-1451",
@@ -52402,7 +52402,7 @@
  },
  {
   "id": "wc-co-100912",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Medical Programs",
   "organization": {
    "id": "wc-org-1451",
@@ -52465,7 +52465,7 @@
  },
  {
   "id": "wc-co-100913",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Supplemental Nutrition Assistance Program (Food Assistance)",
   "organization": {
    "id": "wc-org-1451",
@@ -52530,7 +52530,7 @@
  },
  {
   "id": "wc-co-100914",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Employment First (EF)",
   "organization": {
    "id": "wc-org-1451",
@@ -52583,7 +52583,7 @@
  },
  {
   "id": "wc-co-100915",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Colorado Child Care Assistance Program (CCCAP)",
   "organization": {
    "id": "wc-org-1451",
@@ -52664,7 +52664,7 @@
  },
  {
   "id": "wc-co-100916",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Broomfield Veteran Service Office",
   "organization": {
    "id": "wc-org-1456",
@@ -52735,7 +52735,7 @@
  },
  {
   "id": "wc-co-100917",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veteran Employment Services",
   "organization": {
    "id": "wc-org-155",
@@ -52807,7 +52807,7 @@
  },
  {
   "id": "wc-co-100918",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Programs & Services",
   "organization": {
    "id": "wc-org-1458",
@@ -52869,7 +52869,7 @@
  },
  {
   "id": "wc-co-100919",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "North Denver Cares food pantry",
   "organization": {
    "id": "wc-org-1459",
@@ -52941,7 +52941,7 @@
  },
  {
   "id": "wc-co-100920",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "CASA of Adams & Broomfield Counties",
   "organization": {
    "id": "wc-org-1460",
@@ -53012,7 +53012,7 @@
  },
  {
   "id": "wc-co-100921",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "In-Person Eviction Clinics",
   "organization": {
    "id": "wc-org-1207",
@@ -53066,7 +53066,7 @@
  },
  {
   "id": "wc-co-100922",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Supported Employment",
   "organization": {
    "id": "wc-org-1436",
@@ -53129,7 +53129,7 @@
  },
  {
   "id": "wc-co-100923",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Independent Living Services",
   "organization": {
    "id": "wc-org-1436",
@@ -53192,7 +53192,7 @@
  },
  {
   "id": "wc-co-100924",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Behavioral Support Services",
   "organization": {
    "id": "wc-org-1436",
@@ -53255,7 +53255,7 @@
  },
  {
   "id": "wc-co-100925",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Refuge Cafe",
   "organization": {
    "id": "wc-org-1465",
@@ -53310,7 +53310,7 @@
  },
  {
   "id": "wc-co-100926",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Job Readiness and Employment Resources",
   "organization": {
    "id": "wc-org-155",
@@ -53363,7 +53363,7 @@
  },
  {
   "id": "wc-co-100927",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Coordinated Entry",
   "organization": {
    "id": "wc-org-1467",
@@ -53433,7 +53433,7 @@
  },
  {
   "id": "wc-co-100928",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "All Roads Shelter",
   "organization": {
    "id": "wc-org-1467",
@@ -53505,7 +53505,7 @@
  },
  {
   "id": "wc-co-100929",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "All Roads Shelter Day Services",
   "organization": {
    "id": "wc-org-1467",
@@ -53573,7 +53573,7 @@
  },
  {
   "id": "wc-co-100930",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Nurse-Family Partnership (NFP)",
   "organization": {
    "id": "wc-org-1470",
@@ -53636,7 +53636,7 @@
  },
  {
   "id": "wc-co-100931",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "GENESIS",
   "organization": {
    "id": "wc-org-1470",
@@ -53707,7 +53707,7 @@
  },
  {
   "id": "wc-co-100932",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Children with Special Needs (CSN)",
   "organization": {
    "id": "wc-org-1470",
@@ -53786,7 +53786,7 @@
  },
  {
   "id": "wc-co-100933",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "A la Raíz/To the Root",
   "organization": {
    "id": "wc-org-1470",
@@ -53866,7 +53866,7 @@
  },
  {
   "id": "wc-co-100934",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Healthy Futures Youth Coalition (HFYC)",
   "organization": {
    "id": "wc-org-1470",
@@ -53939,7 +53939,7 @@
  },
  {
   "id": "wc-co-100935",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Financial Skills & Budget Counseling",
   "organization": {
    "id": "wc-org-1475",
@@ -53992,7 +53992,7 @@
  },
  {
   "id": "wc-co-100936",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Leadership Training Institute",
   "organization": {
    "id": "wc-org-1475",
@@ -54063,7 +54063,7 @@
  },
  {
   "id": "wc-co-100937",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Getting Ahead",
   "organization": {
    "id": "wc-org-1475",
@@ -54116,7 +54116,7 @@
  },
  {
   "id": "wc-co-100938",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Circle of Parents",
   "organization": {
    "id": "wc-org-1475",
@@ -54178,7 +54178,7 @@
  },
  {
   "id": "wc-co-100939",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Emergency Shelter",
   "organization": {
    "id": "wc-org-1479",
@@ -54233,7 +54233,7 @@
  },
  {
   "id": "wc-co-100940",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Street Outreach",
   "organization": {
    "id": "wc-org-1479",
@@ -54287,7 +54287,7 @@
  },
  {
   "id": "wc-co-100941",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Navigation Shelter",
   "organization": {
    "id": "wc-org-1479",
@@ -54354,7 +54354,7 @@
  },
  {
   "id": "wc-co-100942",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Coordinated Entry",
   "organization": {
    "id": "wc-org-1479",
@@ -54406,7 +54406,7 @@
  },
  {
   "id": "wc-co-100943",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Outreach Center",
   "organization": {
    "id": "wc-org-1479",
@@ -54464,7 +54464,7 @@
  },
  {
   "id": "wc-co-100944",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Case Management",
   "organization": {
    "id": "wc-org-1479",
@@ -54519,7 +54519,7 @@
  },
  {
   "id": "wc-co-100945",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Medical Assistance",
   "organization": {
    "id": "wc-org-1479",
@@ -54571,7 +54571,7 @@
  },
  {
   "id": "wc-co-100953",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mediation Services",
   "organization": {
    "id": "wc-org-1493",
@@ -54634,7 +54634,7 @@
  },
  {
   "id": "wc-co-100954",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "All Roads Shelter Bus Access",
   "organization": {
    "id": "wc-org-1467",
@@ -54686,7 +54686,7 @@
  },
  {
   "id": "wc-co-100955",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Tobacco Education and Prevention Partnership (TEPP)",
   "organization": {
    "id": "wc-org-1470",
@@ -54738,7 +54738,7 @@
  },
  {
   "id": "wc-co-100956",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Youth Opioid Overdose Prevention (YOOP)",
   "organization": {
    "id": "wc-org-1470",
@@ -54801,7 +54801,7 @@
  },
  {
   "id": "wc-co-100957",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Communities That Care (CTC) of Lafayette",
   "organization": {
    "id": "wc-org-1470",
@@ -54872,7 +54872,7 @@
  },
  {
   "id": "wc-co-100958",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Bank",
   "organization": {
    "id": "wc-org-1498",
@@ -54944,7 +54944,7 @@
  },
  {
   "id": "wc-co-100959",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Financial Assistance",
   "organization": {
    "id": "wc-org-1498",
@@ -55019,7 +55019,7 @@
  },
  {
   "id": "wc-co-100960",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Housing",
   "organization": {
    "id": "wc-org-1498",
@@ -55081,7 +55081,7 @@
  },
  {
   "id": "wc-co-100961",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Economic Empowerment",
   "organization": {
    "id": "wc-org-1498",
@@ -55134,7 +55134,7 @@
  },
  {
   "id": "wc-co-100962",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Harvest of Hope Pantry",
   "organization": {
    "id": "wc-org-1502",
@@ -55209,7 +55209,7 @@
  },
  {
   "id": "wc-co-100963",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55273,7 +55273,7 @@
  },
  {
   "id": "wc-co-100964",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55337,7 +55337,7 @@
  },
  {
   "id": "wc-co-100965",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55401,7 +55401,7 @@
  },
  {
   "id": "wc-co-100966",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55465,7 +55465,7 @@
  },
  {
   "id": "wc-co-100967",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55529,7 +55529,7 @@
  },
  {
   "id": "wc-co-100968",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55593,7 +55593,7 @@
  },
  {
   "id": "wc-co-100969",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantry Services",
   "organization": {
    "id": "wc-org-1502",
@@ -55657,7 +55657,7 @@
  },
  {
   "id": "wc-co-100970",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Feeding Families",
   "organization": {
    "id": "wc-org-1510",
@@ -55729,7 +55729,7 @@
  },
  {
   "id": "wc-co-100971",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mobile Pantries",
   "organization": {
    "id": "wc-org-1510",
@@ -55784,7 +55784,7 @@
  },
  {
   "id": "wc-co-100972",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Blue Spruce Neighbors",
   "organization": {
    "id": "wc-org-1510",
@@ -55849,7 +55849,7 @@
  },
  {
   "id": "wc-co-100973",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "SNAP Application Assistance",
   "organization": {
    "id": "wc-org-1510",
@@ -55904,7 +55904,7 @@
  },
  {
   "id": "wc-co-100974",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Bank",
   "organization": {
    "id": "wc-org-1514",
@@ -55976,7 +55976,7 @@
  },
  {
   "id": "wc-co-100975",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Financial Assistance & Resources",
   "organization": {
    "id": "wc-org-1514",
@@ -56041,7 +56041,7 @@
  },
  {
   "id": "wc-co-100976",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Walk-In Support",
   "organization": {
    "id": "wc-org-1514",
@@ -56106,7 +56106,7 @@
  },
  {
   "id": "wc-co-100977",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Computer kiosk access",
   "organization": {
    "id": "wc-org-1514",
@@ -56158,7 +56158,7 @@
  },
  {
   "id": "wc-co-100978",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pathways to Economic Stability",
   "organization": {
    "id": "wc-org-1514",
@@ -56231,7 +56231,7 @@
  },
  {
   "id": "wc-co-100979",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Legal Services",
   "organization": {
    "id": "wc-org-1519",
@@ -56311,7 +56311,7 @@
  },
  {
   "id": "wc-co-100980",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Eviction Legal Defense",
   "organization": {
    "id": "wc-org-1520",
@@ -56375,7 +56375,7 @@
  },
  {
   "id": "wc-co-100981",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Healthcare and Food Assistance",
   "organization": {
    "id": "wc-org-1520",
@@ -56448,7 +56448,7 @@
  },
  {
   "id": "wc-co-100982",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Law",
   "organization": {
    "id": "wc-org-1520",
@@ -56510,7 +56510,7 @@
  },
  {
   "id": "wc-co-100983",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Free Legal Help",
   "organization": {
    "id": "wc-org-1523",
@@ -56582,7 +56582,7 @@
  },
  {
   "id": "wc-co-100984",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Immunization Clinics",
   "organization": {
    "id": "wc-org-1470",
@@ -56644,7 +56644,7 @@
  },
  {
   "id": "wc-co-100985",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Immunization Clinics",
   "organization": {
    "id": "wc-org-1470",
@@ -56706,7 +56706,7 @@
  },
  {
   "id": "wc-co-100986",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Anonymous/Confidential HIV Testing & Hepatitis C Testing",
   "organization": {
    "id": "wc-org-1470",
@@ -56768,7 +56768,7 @@
  },
  {
   "id": "wc-co-100987",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Works Program",
   "organization": {
    "id": "wc-org-1470",
@@ -56831,7 +56831,7 @@
  },
  {
   "id": "wc-co-100988",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Works Program",
   "organization": {
    "id": "wc-org-1470",
@@ -56894,7 +56894,7 @@
  },
  {
   "id": "wc-co-100989",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Works Program",
   "organization": {
    "id": "wc-org-1470",
@@ -56957,7 +56957,7 @@
  },
  {
   "id": "wc-co-100990",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Works Program",
   "organization": {
    "id": "wc-org-1470",
@@ -57020,7 +57020,7 @@
  },
  {
   "id": "wc-co-100991",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Women, Infants and Children (WIC)",
   "organization": {
    "id": "wc-org-1470",
@@ -57118,7 +57118,7 @@
  },
  {
   "id": "wc-co-100992",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Women, Infants and Children (WIC)",
   "organization": {
    "id": "wc-org-1470",
@@ -57216,7 +57216,7 @@
  },
  {
   "id": "wc-co-100993",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Women, Infants and Children (WIC)",
   "organization": {
    "id": "wc-org-1470",
@@ -57314,7 +57314,7 @@
  },
  {
   "id": "wc-co-100994",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Via Paratransit",
   "organization": {
    "id": "wc-org-1534",
@@ -57386,7 +57386,7 @@
  },
  {
   "id": "wc-co-100995",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family & Friends Mileage Reimbursement program",
   "organization": {
    "id": "wc-org-1534",
@@ -57439,7 +57439,7 @@
  },
  {
   "id": "wc-co-100996",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Carry-Out Caravan",
   "organization": {
    "id": "wc-org-1536",
@@ -57515,7 +57515,7 @@
  },
  {
   "id": "wc-co-100997",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Carry-Out Caravan",
   "organization": {
    "id": "wc-org-1536",
@@ -57591,7 +57591,7 @@
  },
  {
   "id": "wc-co-100998",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "VetsGo",
   "organization": {
    "id": "wc-org-1536",
@@ -57680,7 +57680,7 @@
  },
  {
   "id": "wc-co-100999",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fix-It",
   "organization": {
    "id": "wc-org-1536",
@@ -57751,7 +57751,7 @@
  },
  {
   "id": "wc-co-101000",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "File of Life",
   "organization": {
    "id": "wc-org-1536",
@@ -57814,7 +57814,7 @@
  },
  {
   "id": "wc-co-101001",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resources and Information",
   "organization": {
    "id": "wc-org-1541",
@@ -57920,7 +57920,7 @@
  },
  {
   "id": "wc-co-101002",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Healthy Aging",
   "organization": {
    "id": "wc-org-1541",
@@ -57993,7 +57993,7 @@
  },
  {
   "id": "wc-co-101003",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veteran Services",
   "organization": {
    "id": "wc-org-1543",
@@ -58082,7 +58082,7 @@
  },
  {
   "id": "wc-co-101004",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Veteran Financial Assistance Program",
   "organization": {
    "id": "wc-org-1543",
@@ -58162,7 +58162,7 @@
  },
  {
   "id": "wc-co-101005",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Crisis Line & Shelter",
   "organization": {
    "id": "wc-org-1545",
@@ -58222,7 +58222,7 @@
  },
  {
   "id": "wc-co-101007",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Basic Needs Assistance",
   "organization": {
    "id": "wc-org-1547",
@@ -58306,7 +58306,7 @@
  },
  {
   "id": "wc-co-101008",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Vital Documents Assistance",
   "organization": {
    "id": "wc-org-1547",
@@ -58378,7 +58378,7 @@
  },
  {
   "id": "wc-co-101009",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Independent Living Advisors",
   "organization": {
    "id": "wc-org-1549",
@@ -58440,7 +58440,7 @@
  },
  {
   "id": "wc-co-101010",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Independent Living Skills Training",
   "organization": {
    "id": "wc-org-1549",
@@ -58503,7 +58503,7 @@
  },
  {
   "id": "wc-co-101011",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "In-Person Group Classes",
   "organization": {
    "id": "wc-org-1551",
@@ -58565,7 +58565,7 @@
  },
  {
   "id": "wc-co-101012",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Online Group Classes",
   "organization": {
    "id": "wc-org-1551",
@@ -58628,7 +58628,7 @@
  },
  {
   "id": "wc-co-101013",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Citizenship Classes",
   "organization": {
    "id": "wc-org-1551",
@@ -58700,7 +58700,7 @@
  },
  {
   "id": "wc-co-101014",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Online One-on-One Classes",
   "organization": {
    "id": "wc-org-1551",
@@ -58763,7 +58763,7 @@
  },
  {
   "id": "wc-co-101015",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Market",
   "organization": {
    "id": "wc-org-1475",
@@ -58834,7 +58834,7 @@
  },
  {
   "id": "wc-co-101016",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Café",
   "organization": {
    "id": "wc-org-1475",
@@ -58906,7 +58906,7 @@
  },
  {
   "id": "wc-co-101017",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resource Now",
   "organization": {
    "id": "wc-org-1475",
@@ -58970,7 +58970,7 @@
  },
  {
   "id": "wc-co-101018",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pathways Program",
   "organization": {
    "id": "wc-org-1475",
@@ -59043,7 +59043,7 @@
  },
  {
   "id": "wc-co-101019",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Aspen Center",
   "organization": {
    "id": "wc-org-1475",
@@ -59115,7 +59115,7 @@
  },
  {
   "id": "wc-co-101020",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Ready to Work Program",
   "organization": {
    "id": "wc-org-1560",
@@ -59182,7 +59182,7 @@
  },
  {
   "id": "wc-co-101021",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "NEDERLAND FOOD PANTRY",
   "organization": {
    "id": "wc-org-1561",
@@ -59236,7 +59236,7 @@
  },
  {
   "id": "wc-co-101022",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Clothing Closet",
   "organization": {
    "id": "wc-org-1561",
@@ -59288,7 +59288,7 @@
  },
  {
   "id": "wc-co-101023",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lyons Community Food Pantry",
   "organization": {
    "id": "wc-org-1563",
@@ -59352,7 +59352,7 @@
  },
  {
   "id": "wc-co-101024",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Meals on Wheels",
   "organization": {
    "id": "wc-org-1563",
@@ -59415,7 +59415,7 @@
  },
  {
   "id": "wc-co-101025",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Project Homecoming",
   "organization": {
    "id": "wc-org-1563",
@@ -59485,7 +59485,7 @@
  },
  {
   "id": "wc-co-101026",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Home Delivered Meals",
   "organization": {
    "id": "wc-org-1566",
@@ -59550,7 +59550,7 @@
  },
  {
   "id": "wc-co-101027",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Coal Creek Café",
   "organization": {
    "id": "wc-org-1566",
@@ -59625,7 +59625,7 @@
  },
  {
   "id": "wc-co-101028",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Grab and Go Meals",
   "organization": {
    "id": "wc-org-1566",
@@ -59689,7 +59689,7 @@
  },
  {
   "id": "wc-co-101029",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Grab and Go Meals",
   "organization": {
    "id": "wc-org-1566",
@@ -59754,7 +59754,7 @@
  },
  {
   "id": "wc-co-101030",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Grab and Go Meals",
   "organization": {
    "id": "wc-org-1566",
@@ -59818,7 +59818,7 @@
  },
  {
   "id": "wc-co-101031",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Grab and Go Meals",
   "organization": {
    "id": "wc-org-1566",
@@ -59882,7 +59882,7 @@
  },
  {
   "id": "wc-co-101032",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Kids Summer Meals",
   "organization": {
    "id": "wc-org-1566",
@@ -59953,7 +59953,7 @@
  },
  {
   "id": "wc-co-101033",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Home Delivery",
   "organization": {
    "id": "wc-org-1573",
@@ -60025,7 +60025,7 @@
  },
  {
   "id": "wc-co-101034",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Lunch Break",
   "organization": {
    "id": "wc-org-1573",
@@ -60100,7 +60100,7 @@
  },
  {
   "id": "wc-co-101035",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Meal Delivery",
   "organization": {
    "id": "wc-org-1575",
@@ -60170,7 +60170,7 @@
  },
  {
   "id": "wc-co-101036",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Eat Well Café",
   "organization": {
    "id": "wc-org-1575",
@@ -60225,7 +60225,7 @@
  },
  {
   "id": "wc-co-101037",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Care Management",
   "organization": {
    "id": "wc-org-1577",
@@ -60290,7 +60290,7 @@
  },
  {
   "id": "wc-co-101038",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Therapeutic Services",
   "organization": {
    "id": "wc-org-1577",
@@ -60352,7 +60352,7 @@
  },
  {
   "id": "wc-co-101039",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resources",
   "organization": {
    "id": "wc-org-1577",
@@ -60416,7 +60416,7 @@
  },
  {
   "id": "wc-co-101040",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Everyday Advocacy & Support",
   "organization": {
    "id": "wc-org-1580",
@@ -60483,7 +60483,7 @@
  },
  {
   "id": "wc-co-101041",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Legal & Justice Services",
   "organization": {
    "id": "wc-org-1580",
@@ -60556,7 +60556,7 @@
  },
  {
   "id": "wc-co-101042",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Education",
   "organization": {
    "id": "wc-org-1580",
@@ -60611,7 +60611,7 @@
  },
  {
   "id": "wc-co-101043",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Promotoras de Salud",
   "organization": {
    "id": "wc-org-1583",
@@ -60673,7 +60673,7 @@
  },
  {
   "id": "wc-co-101044",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Raíces Vivas",
   "organization": {
    "id": "wc-org-1583",
@@ -60744,7 +60744,7 @@
  },
  {
   "id": "wc-co-101045",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Compañeras",
   "organization": {
    "id": "wc-org-1583",
@@ -60807,7 +60807,7 @@
  },
  {
   "id": "wc-co-101046",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mother House at Haven Ridge",
   "organization": {
    "id": "wc-org-1586",
@@ -60878,7 +60878,7 @@
  },
  {
   "id": "wc-co-101047",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "The Lodge at Haven Ridge",
   "organization": {
    "id": "wc-org-1586",
@@ -60950,7 +60950,7 @@
  },
  {
   "id": "wc-co-101048",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family Donation Program",
   "organization": {
    "id": "wc-org-1586",
@@ -61014,7 +61014,7 @@
  },
  {
   "id": "wc-co-101049",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Outreach and peer-support",
   "organization": {
    "id": "wc-org-1586",
@@ -61067,7 +61067,7 @@
  },
  {
   "id": "wc-co-101050",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Transitional Housing",
   "organization": {
    "id": "wc-org-1590",
@@ -61157,7 +61157,7 @@
  },
  {
   "id": "wc-co-101051",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Recovery Café Longmont",
   "organization": {
    "id": "wc-org-1591",
@@ -61211,7 +61211,7 @@
  },
  {
   "id": "wc-co-101052",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "1440 Pine Supportive Housing",
   "organization": {
    "id": "wc-org-1592",
@@ -61296,7 +61296,7 @@
  },
  {
   "id": "wc-co-101053",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Street Outreach",
   "organization": {
    "id": "wc-org-1592",
@@ -61372,7 +61372,7 @@
  },
  {
   "id": "wc-co-101054",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Low-barrier emergency shelter",
   "organization": {
    "id": "wc-org-1594",
@@ -61455,7 +61455,7 @@
  },
  {
   "id": "wc-co-101055",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Daily Feeding Program",
   "organization": {
    "id": "wc-org-1594",
@@ -61519,7 +61519,7 @@
  },
  {
   "id": "wc-co-101056",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Showers and laundry",
   "organization": {
    "id": "wc-org-1594",
@@ -61581,7 +61581,7 @@
  },
  {
   "id": "wc-co-101057",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Marian House Kitchen",
   "organization": {
    "id": "wc-org-1597",
@@ -61645,7 +61645,7 @@
  },
  {
   "id": "wc-co-101058",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Marketplace Pantry",
   "organization": {
    "id": "wc-org-1597",
@@ -61709,7 +61709,7 @@
  },
  {
   "id": "wc-co-101059",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Adult Services and case management (Marian House)",
   "organization": {
    "id": "wc-org-1597",
@@ -61772,7 +61772,7 @@
  },
  {
   "id": "wc-co-101060",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mail service (Marian House)",
   "organization": {
    "id": "wc-org-1597",
@@ -61834,7 +61834,7 @@
  },
  {
   "id": "wc-co-101061",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Hanifen Employment Center",
   "organization": {
    "id": "wc-org-1597",
@@ -61887,7 +61887,7 @@
  },
  {
   "id": "wc-co-101062",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Family emergency shelter hotline",
   "organization": {
    "id": "wc-org-1597",
@@ -61961,7 +61961,7 @@
  },
  {
   "id": "wc-co-101063",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Food Pantry",
   "organization": {
    "id": "wc-org-1603",
@@ -62036,7 +62036,7 @@
  },
  {
   "id": "wc-co-101064",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Meals on Wheels",
   "organization": {
    "id": "wc-org-1603",
@@ -62125,7 +62125,7 @@
  },
  {
   "id": "wc-co-101065",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Connections Cafés",
   "organization": {
    "id": "wc-org-1603",
@@ -62191,7 +62191,7 @@
  },
  {
   "id": "wc-co-101066",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Senior rides",
   "organization": {
    "id": "wc-org-1603",
@@ -62254,7 +62254,7 @@
  },
  {
   "id": "wc-co-101067",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Resource navigation",
   "organization": {
    "id": "wc-org-1603",
@@ -62318,7 +62318,7 @@
  },
  {
   "id": "wc-co-101068",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Convenient Care Center (after-hours care)",
   "organization": {
    "id": "wc-org-1608",
@@ -62380,7 +62380,7 @@
  },
  {
   "id": "wc-co-101069",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Behavioral Health Center at Wahsatch",
   "organization": {
    "id": "wc-org-1608",
@@ -62442,7 +62442,7 @@
  },
  {
   "id": "wc-co-101070",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24-hour walk-in crisis center",
   "organization": {
    "id": "wc-org-1610",
@@ -62505,7 +62505,7 @@
  },
  {
   "id": "wc-co-101071",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC (Women, Infants & Children) – Fountain",
   "organization": {
    "id": "wc-org-1611",
@@ -62594,7 +62594,7 @@
  },
  {
   "id": "wc-co-101072",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "WIC (Women, Infants & Children) – Valley Hi",
   "organization": {
    "id": "wc-org-1611",
@@ -62683,7 +62683,7 @@
  },
  {
   "id": "wc-co-101073",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Assistance programs (SNAP, Medicaid, child care, LEAP)",
   "organization": {
    "id": "wc-org-1613",
@@ -62750,7 +62750,7 @@
  },
  {
   "id": "wc-co-101075",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Murphy Center (day resource center)",
   "organization": {
    "id": "wc-org-1615",
@@ -62816,7 +62816,7 @@
  },
  {
   "id": "wc-co-101076",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Murphy Center health clinic",
   "organization": {
    "id": "wc-org-1615",
@@ -62878,7 +62878,7 @@
  },
  {
   "id": "wc-co-101077",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Mental Health Connections",
   "organization": {
    "id": "wc-org-1617",
@@ -62930,7 +62930,7 @@
  },
  {
   "id": "wc-co-101078",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Child, Adolescent, and Young Adult Connections (CAYAC)",
   "organization": {
    "id": "wc-org-1617",
@@ -63001,7 +63001,7 @@
  },
  {
   "id": "wc-co-101080",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Larimer Health Connect",
   "organization": {
    "id": "wc-org-1617",
@@ -63056,7 +63056,7 @@
  },
  {
   "id": "wc-co-101083",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Outreach Center",
   "organization": {
    "id": "wc-org-1623",
@@ -63121,7 +63121,7 @@
  },
  {
   "id": "wc-co-101084",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Pueblo Community Soup Kitchen",
   "organization": {
    "id": "wc-org-1624",
@@ -63185,7 +63185,7 @@
  },
  {
   "id": "wc-co-101085",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Posada housing and homeless services",
   "organization": {
    "id": "wc-org-1625",
@@ -63247,7 +63247,7 @@
  },
  {
   "id": "wc-co-101086",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Soup Kitchen",
   "organization": {
    "id": "wc-org-1626",
@@ -63311,7 +63311,7 @@
  },
  {
   "id": "wc-co-101089",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Samaritan House Fort Collins shelter",
   "organization": {
    "id": "wc-org-1656",
@@ -63383,7 +63383,7 @@
  },
  {
   "id": "wc-co-101090",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rent Assistance",
   "organization": {
    "id": "wc-org-1657",
@@ -63455,7 +63455,7 @@
  },
  {
   "id": "wc-co-101091",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Rent Assistance (Loveland office)",
   "organization": {
    "id": "wc-org-1657",
@@ -63510,7 +63510,7 @@
  },
  {
   "id": "wc-co-101092",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Fresh Start move-in help",
   "organization": {
    "id": "wc-org-1657",
@@ -63583,7 +63583,7 @@
  },
  {
   "id": "wc-co-101093",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Berthoud Life Center",
   "organization": {
    "id": "wc-org-1660",
@@ -63636,7 +63636,7 @@
  },
  {
   "id": "wc-co-101095",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24/7 SAFELINE",
   "organization": {
    "id": "wc-org-1714",
@@ -63691,7 +63691,7 @@
  },
  {
   "id": "wc-co-101096",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "24/7 domestic violence helpline and safehouse",
   "organization": {
    "id": "wc-org-1728",
@@ -63748,7 +63748,7 @@
  },
  {
   "id": "wc-co-101097",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Overnight Shelter",
   "organization": {
    "id": "wc-org-1731",
@@ -63813,7 +63813,7 @@
  },
  {
   "id": "wc-co-101098",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Community Meal Service",
   "organization": {
    "id": "wc-org-1731",
@@ -63877,7 +63877,7 @@
  },
  {
   "id": "wc-co-101099",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Peer-led Residence Program",
   "organization": {
    "id": "wc-org-1731",
@@ -63932,7 +63932,7 @@
  },
  {
   "id": "wc-co-101100",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Catholic Charities office (Pueblo)",
   "organization": {
    "id": "wc-org-1734",
@@ -63986,7 +63986,7 @@
  },
  {
   "id": "wc-co-101101",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "HomewardBound Shelter",
   "organization": {
    "id": "wc-org-1738",
@@ -64076,7 +64076,7 @@
  },
  {
   "id": "wc-co-101102",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "name": "Public Food Pantry",
   "organization": {
    "id": "wc-org-1739",

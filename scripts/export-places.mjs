@@ -9,7 +9,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join, dirname } from "node:path";
-import { PLACE_SCHEMA, check, placeSafety, OPEN_LICENCE, placeToRow, PLACE_COLUMNS, csvLine, toFeature, SCHEMA_VERSION } from "./lib.mjs";
+import { PLACE_SCHEMA, check, placeSafety, OPEN_LICENCE, placeToRow, PLACE_COLUMNS, csvLine, toFeature, PLACE_SCHEMA_VERSION } from "./lib.mjs";
 
 // Dataset -> state, county and the licence's canonical URL. Adding a dataset here is a licence decision: see docs/PLACES.md.
 export const ALLOWED = {
@@ -46,7 +46,7 @@ for (const r of rows) {
   if (!s) { dropped.licence = (dropped.licence || 0) + 1; continue; }
   const terms = (s.license.match(/use constraints[^.]*:\s*([^.]+)/i) || [])[1];
   const rec = {
-    id: `wc-place-${r.source_id}-${String(r.source_key).replace(/[^A-Za-z0-9._-]/g, "_")}`, schema_version: SCHEMA_VERSION, kind: r.kind, name: r.name,
+    id: `wc-place-${r.source_id}-${String(r.source_key).replace(/[^A-Za-z0-9._-]/g, "_")}`, schema_version: PLACE_SCHEMA_VERSION, kind: r.kind, name: r.name,
     address: r.address || null, city: r.attrs?.city || (a.county === "Denver" ? "Denver" : null), county: a.county, county_fips: a.fips, state: a.state,
     lat: round(r.lat), lng: round(r.lng), details: clean(r.attrs),
     source: { dataset_id: r.source_id, name: s.name, provider: s.provider, url: s.docs_url || s.url, licence: s.license.split(/\.\s|\)\./)[0].replace(/\s*\(.*$/, "").trim() || s.license,
@@ -69,7 +69,7 @@ for (const [st, list] of Object.entries(Object.groupBy(recs, r => r.state))) {
 }
 const count = (k) => recs.reduce((m, r) => (m[r[k]] = (m[r[k]] || 0) + 1, m), {});
 const bySource = recs.reduce((m, r) => (m[r.source.dataset_id] = (m[r.source.dataset_id] || 0) + 1, m), {});
-const manifest = { dataset: "Williams Compass public places (official open data)", schema_version: SCHEMA_VERSION, generated_at: new Date().toISOString(),
+const manifest = { dataset: "Williams Compass public places (official open data)", schema_version: PLACE_SCHEMA_VERSION, generated_at: new Date().toISOString(),
   records: recs.length, by_kind: count("kind"), by_dataset: bySource, excluded: dropped,
   datasets: [...src.values()].map(s => ({ id: s.id, name: s.name, provider: s.provider, url: s.docs_url || s.url, licence: s.license, licence_url: ALLOWED[s.id].licence_url, attribution: s.attribution })),
   files };

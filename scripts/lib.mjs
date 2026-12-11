@@ -8,7 +8,8 @@ const US_STATE_CODES = new Set(Object.keys(US_STATES));
 const load = f => JSON.parse(readFileSync(fileURLToPath(new URL(`../schema/${f}`, import.meta.url)), "utf8"));
 export const SCHEMA = load("resource.schema.json");
 export const PLACE_SCHEMA = load("place.schema.json");
-export const SCHEMA_VERSION = SCHEMA.properties.schema_version.const;
+export const SCHEMA_VERSION = SCHEMA.properties.schema_version.const; // resources
+export const PLACE_SCHEMA_VERSION = PLACE_SCHEMA.properties.schema_version.const; // places: versioned separately
 
 const typeOf = v => v === null ? "null" : Array.isArray(v) ? "array" : Number.isInteger(v) ? "integer" : typeof v;
 const fits = (v, t) => t === "number" ? typeof v === "number" : t === "integer" ? Number.isInteger(v) : typeOf(v) === t;
